@@ -1,0 +1,309 @@
+{"fn": "Lerp", "args": [0, 1, 0.5]}
+{"fn": "Lerp", "args": [0, 1, 0]}
+{"fn": "Lerp", "args": [0, 1, 1]}
+{"fn": "Lerp", "args": [0, 1, -0.5]}
+{"fn": "Lerp", "args": [0, 1, 2]}
+{"fn": "Lerp", "args": [10, 20, 0.333333]}
+{"fn": "Lerp", "args": [-5, 5, 0.25]}
+{"fn": "Lerp", "args": [0, 0, 0.5]}
+{"fn": "Lerp", "args": [1000000000000000.0, 1000000000000001.0, 0.5]}
+{"fn": "Lerp", "args": [1e+16, 2e+16, 0.5]}
+{"fn": "Lerp", "args": [1e-09, 2e-09, 0.5]}
+{"fn": "Lerp", "args": [0.1, 0.2, 0.5]}
+{"fn": "Lerp", "args": [0.1, 0.2, 0.3333333333333333]}
+{"fn": "Lerp", "args": [1.005, 2.005, 0.5]}
+{"fn": "Lerp", "args": [0, 1, 0.123456789012345]}
+{"fn": "Lerp", "args": [123456789.123, 987654321.987, 0.7777777]}
+{"fn": "Lerp", "args": [-1e+20, 1e+20, 0.5]}
+{"fn": "Lerp", "args": [-1000000000000000.0, 1000000000000000.0, 0.3]}
+{"fn": "Lerp", "args": [0, 1, {"$num": "NaN"}]}
+{"fn": "Lerp", "args": [{"$num": "NaN"}, 1, 0.5]}
+{"fn": "Lerp", "args": [0, {"$num": "NaN"}, 0.5]}
+{"fn": "Lerp", "args": [0, 1, {"$num": "Infinity"}]}
+{"fn": "Lerp", "args": [{"$num": "Infinity"}, 0, 0.5]}
+{"fn": "Lerp", "args": [0, 1, {"$num": "-Infinity"}]}
+{"fn": "Lerp", "args": [1, 0, 0.5]}
+{"fn": "Lerp", "args": [0.3333333, 0.6666666, 0.5]}
+{"fn": "Lerp", "args": [0.0, 1.0, {"$num": "-0"}]}
+{"fn": "Lerp", "args": [1.5, 2.5, 0.5000000001]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [-1.0, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [{"$num": "-0"}, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.0, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [5e-08, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [1e-07, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [1.1e-07, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.1, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.25, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.3333333, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.5, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.6666667, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.75, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.9, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.99999989, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.9999999, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [0.99999991, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [1.0, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [1.5, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [{"$num": "NaN"}, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [{"$num": "Infinity"}, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, 0.01]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, 0.0]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, 1e-09]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, 1.0]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, -1.0]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, {"$num": "NaN"}]}
+{"fn": "Bezier", "args": [{"$num": "-Infinity"}, 0.0, 0.0, 1.0, 1.0, {"$num": "Infinity"}]}
+{"fn": "Bezier", "args": [0.1, 0.1, 0.9, 0.9, 0.1, 0.01]}
+{"fn": "Bezier", "args": [0.1, 0.1, 0.9, 0.9, 0.1, 1e-06]}
+{"fn": "Bezier", "args": [0.1, 0.25, 0.1, 0.75, 0.9, 0.01]}
+{"fn": "Bezier", "args": [0.1, 0.25, 0.1, 0.75, 0.9, 1e-06]}
+{"fn": "Bezier", "args": [0.1, -1, 2, 3, -4, 0.01]}
+{"fn": "Bezier", "args": [0.1, -1, 2, 3, -4, 1e-06]}
+{"fn": "Bezier", "args": [0.1, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 0.01]}
+{"fn": "Bezier", "args": [0.1, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 1e-06]}
+{"fn": "Bezier", "args": [0.1, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 0.01]}
+{"fn": "Bezier", "args": [0.1, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 1e-06]}
+{"fn": "Bezier", "args": [0.1, {"$num": "NaN"}, 0.5, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.1, {"$num": "NaN"}, 0.5, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.1, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.1, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.3, 0.1, 0.9, 0.9, 0.1, 0.01]}
+{"fn": "Bezier", "args": [0.3, 0.1, 0.9, 0.9, 0.1, 1e-06]}
+{"fn": "Bezier", "args": [0.3, 0.25, 0.1, 0.75, 0.9, 0.01]}
+{"fn": "Bezier", "args": [0.3, 0.25, 0.1, 0.75, 0.9, 1e-06]}
+{"fn": "Bezier", "args": [0.3, -1, 2, 3, -4, 0.01]}
+{"fn": "Bezier", "args": [0.3, -1, 2, 3, -4, 1e-06]}
+{"fn": "Bezier", "args": [0.3, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 0.01]}
+{"fn": "Bezier", "args": [0.3, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 1e-06]}
+{"fn": "Bezier", "args": [0.3, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 0.01]}
+{"fn": "Bezier", "args": [0.3, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 1e-06]}
+{"fn": "Bezier", "args": [0.3, {"$num": "NaN"}, 0.5, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.3, {"$num": "NaN"}, 0.5, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.3, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.3, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.5, 0.1, 0.9, 0.9, 0.1, 0.01]}
+{"fn": "Bezier", "args": [0.5, 0.1, 0.9, 0.9, 0.1, 1e-06]}
+{"fn": "Bezier", "args": [0.5, 0.25, 0.1, 0.75, 0.9, 0.01]}
+{"fn": "Bezier", "args": [0.5, 0.25, 0.1, 0.75, 0.9, 1e-06]}
+{"fn": "Bezier", "args": [0.5, -1, 2, 3, -4, 0.01]}
+{"fn": "Bezier", "args": [0.5, -1, 2, 3, -4, 1e-06]}
+{"fn": "Bezier", "args": [0.5, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 0.01]}
+{"fn": "Bezier", "args": [0.5, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 1e-06]}
+{"fn": "Bezier", "args": [0.5, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 0.01]}
+{"fn": "Bezier", "args": [0.5, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 1e-06]}
+{"fn": "Bezier", "args": [0.5, {"$num": "NaN"}, 0.5, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.5, {"$num": "NaN"}, 0.5, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.5, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.5, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.7, 0.1, 0.9, 0.9, 0.1, 0.01]}
+{"fn": "Bezier", "args": [0.7, 0.1, 0.9, 0.9, 0.1, 1e-06]}
+{"fn": "Bezier", "args": [0.7, 0.25, 0.1, 0.75, 0.9, 0.01]}
+{"fn": "Bezier", "args": [0.7, 0.25, 0.1, 0.75, 0.9, 1e-06]}
+{"fn": "Bezier", "args": [0.7, -1, 2, 3, -4, 0.01]}
+{"fn": "Bezier", "args": [0.7, -1, 2, 3, -4, 1e-06]}
+{"fn": "Bezier", "args": [0.7, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 0.01]}
+{"fn": "Bezier", "args": [0.7, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 1e-06]}
+{"fn": "Bezier", "args": [0.7, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 0.01]}
+{"fn": "Bezier", "args": [0.7, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 1e-06]}
+{"fn": "Bezier", "args": [0.7, {"$num": "NaN"}, 0.5, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.7, {"$num": "NaN"}, 0.5, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.7, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.7, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.9, 0.1, 0.9, 0.9, 0.1, 0.01]}
+{"fn": "Bezier", "args": [0.9, 0.1, 0.9, 0.9, 0.1, 1e-06]}
+{"fn": "Bezier", "args": [0.9, 0.25, 0.1, 0.75, 0.9, 0.01]}
+{"fn": "Bezier", "args": [0.9, 0.25, 0.1, 0.75, 0.9, 1e-06]}
+{"fn": "Bezier", "args": [0.9, -1, 2, 3, -4, 0.01]}
+{"fn": "Bezier", "args": [0.9, -1, 2, 3, -4, 1e-06]}
+{"fn": "Bezier", "args": [0.9, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 0.01]}
+{"fn": "Bezier", "args": [0.9, 0.33333333, 0.66666667, 0.66666667, 0.33333333, 1e-06]}
+{"fn": "Bezier", "args": [0.9, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 0.01]}
+{"fn": "Bezier", "args": [0.9, 1e-09, 1000000000.0, -1000000000.0, 1e-09, 1e-06]}
+{"fn": "Bezier", "args": [0.9, {"$num": "NaN"}, 0.5, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.9, {"$num": "NaN"}, 0.5, 0.5, 0.5, 1e-06]}
+{"fn": "Bezier", "args": [0.9, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 0.01]}
+{"fn": "Bezier", "args": [0.9, 0.5, {"$num": "Infinity"}, 0.5, 0.5, 1e-06]}
+{"fn": "IsNear", "args": [1, 1, 1e-06]}
+{"fn": "IsNear", "args": [1, 1.0000001, 1e-06]}
+{"fn": "IsNear", "args": [1, 1.000001, 1e-06]}
+{"fn": "IsNear", "args": [1, 1, 0]}
+{"fn": "IsNear", "args": [{"$num": "NaN"}, 1, 1]}
+{"fn": "IsNear", "args": [1, {"$num": "NaN"}, 1]}
+{"fn": "IsNear", "args": [1, 1, {"$num": "NaN"}]}
+{"fn": "IsNear", "args": [{"$num": "Infinity"}, {"$num": "Infinity"}, 1]}
+{"fn": "IsNear", "args": [{"$num": "Infinity"}, {"$num": "-Infinity"}, 1]}
+{"fn": "IsNear", "args": [{"$num": "-0"}, 0.0, 1e-06]}
+{"fn": "IsNear", "args": [1000000000000000.0, 1000000000000001.0, 2]}
+{"fn": "IsNear", "args": [1000000000000000.0, 1000000000000001.0, 1]}
+{"fn": "IsNear", "args": [0, 0, -1]}
+{"fn": "GetPrimeFactors", "args": [0]}
+{"fn": "GetPrimeFactors", "args": [1]}
+{"fn": "GetPrimeFactors", "args": [2]}
+{"fn": "GetPrimeFactors", "args": [3]}
+{"fn": "GetPrimeFactors", "args": [4]}
+{"fn": "GetPrimeFactors", "args": [5]}
+{"fn": "GetPrimeFactors", "args": [6]}
+{"fn": "GetPrimeFactors", "args": [7]}
+{"fn": "GetPrimeFactors", "args": [8]}
+{"fn": "GetPrimeFactors", "args": [9]}
+{"fn": "GetPrimeFactors", "args": [10]}
+{"fn": "GetPrimeFactors", "args": [12]}
+{"fn": "GetPrimeFactors", "args": [16]}
+{"fn": "GetPrimeFactors", "args": [17]}
+{"fn": "GetPrimeFactors", "args": [25]}
+{"fn": "GetPrimeFactors", "args": [30]}
+{"fn": "GetPrimeFactors", "args": [36]}
+{"fn": "GetPrimeFactors", "args": [49]}
+{"fn": "GetPrimeFactors", "args": [97]}
+{"fn": "GetPrimeFactors", "args": [100]}
+{"fn": "GetPrimeFactors", "args": [121]}
+{"fn": "GetPrimeFactors", "args": [169]}
+{"fn": "GetPrimeFactors", "args": [210]}
+{"fn": "GetPrimeFactors", "args": [256]}
+{"fn": "GetPrimeFactors", "args": [360]}
+{"fn": "GetPrimeFactors", "args": [997]}
+{"fn": "GetPrimeFactors", "args": [1000]}
+{"fn": "GetPrimeFactors", "args": [1024]}
+{"fn": "GetPrimeFactors", "args": [7919]}
+{"fn": "GetPrimeFactors", "args": [65536]}
+{"fn": "GetPrimeFactors", "args": [99991]}
+{"fn": "GetPrimeFactors", "args": [999983]}
+{"fn": "GetPrimeFactors", "args": [1000000]}
+{"fn": "GetPrimeFactors", "args": [2147483647]}
+{"fn": "GetPrimeFactors", "args": [2147483646]}
+{"fn": "GetPrimeFactors", "args": [2147483640]}
+{"fn": "GetPrimeFactors", "args": [1073741824]}
+{"fn": "GetPrimeFactors", "args": [1610612736]}
+{"fn": "GetPrimeFactors", "args": [2147117569]}
+{"fn": "GetPrimeFactors", "args": [2148229801]}
+{"fn": "GetPrimeFactors", "args": [-1]}
+{"fn": "GetPrimeFactors", "args": [-2]}
+{"fn": "GetPrimeFactors", "args": [-7]}
+{"fn": "GetPrimeFactors", "args": [-12]}
+{"fn": "GetPrimeFactors", "args": [-360]}
+{"fn": "GetPrimeFactors", "args": [-997]}
+{"fn": "GetPrimeFactors", "args": [-2147483647]}
+{"fn": "GetPrimeFactors", "args": [-2147483648]}
+{"fn": "GetPrimeFactors", "args": [2147483648]}
+{"fn": "GetPrimeFactors", "args": [-2147483649]}
+{"fn": "GetPrimeFactors", "args": [1099511627776]}

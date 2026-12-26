@@ -1,0 +1,180 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "MeloongCore/Shared/Utils/MathUtils.cs",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "mathutils-rs",
+  "exports": [
+    {
+      "name": "Lerp",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 92,
+      "params": [
+        {
+          "name": "start",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "end",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "percentage",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "MeloongCore.MathUtils.Lerp(double start, double end, double percentage)"
+    },
+    {
+      "name": "Bezier",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 98,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "x1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "y1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "x2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "y2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "accuracy",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.01",
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "MeloongCore.MathUtils.Bezier(double t, double x1, double y1, double x2, double y2, double accuracy)"
+    },
+    {
+      "name": "IsNear",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 116,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "target",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "tolerance",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "1e-6",
+          "native_type": "double"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "MeloongCore.MathUtils.IsNear(double value, double target, double tolerance)"
+    },
+    {
+      "name": "GetPrimeFactors",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 122,
+      "params": [
+        {
+          "name": "num",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "IEnumerable<int>",
+      "prototype": "MeloongCore.MathUtils.GetPrimeFactors(int num)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "ConvertRadix",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 13,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "Clamp",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 82,
+      "reason": "generic"
+    },
+    {
+      "name": "Gcd",
+      "file": "MeloongCore/Shared/Utils/MathUtils.cs",
+      "line": 144,
+      "reason": "overloaded: one name, several signatures"
+    }
+  ]
+}

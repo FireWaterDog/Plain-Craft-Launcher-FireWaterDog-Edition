@@ -32,6 +32,7 @@
     <Using Include="Newtonsoft.Json" />
     <Using Include="Newtonsoft.Json.Linq" />
     <Using Include="MeloongCore" />
+    <Using Include="ThrottleDebounce" />
     <Using Include="MeloongCore.Extensions" />
   </ItemGroup>
 </Project>

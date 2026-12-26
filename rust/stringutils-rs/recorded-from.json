@@ -1,0 +1,49 @@
+{
+  "unit": "MeloongCore/Shared/Utils/StringUtils.cs",
+  "files": 1,
+  "fingerprint": "b9a93bdf29a5733a",
+  "file_sha256": {
+    "MeloongCore/Shared/Utils/StringUtils.cs": "eab3c3b19d4581d3df7714eeeb45c4fbc4d92ea07219a86c156c1ce9b640ed82"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "aa9bef42bea8ddb7b91e6052068a2d4cd7385f6d3fc79d64517d0a0e70aa6bc3",
+    "target": "x86_64-windows"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 2764,
+  "cases_hash": "55607385617251dd",
+  "generated": 2764,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "dotnet",
+    "version": "10.0.402"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "D:\\PCL-FE\\rust\\stringutils-rs",
+      "--inputs",
+      "D:\\PCL-FE\\rust\\stringutils-rs\\extra-inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

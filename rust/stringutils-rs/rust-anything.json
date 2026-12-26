@@ -1,0 +1,256 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "MeloongCore/Shared/Utils/StringUtils.cs",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "stringutils-rs",
+  "exports": [
+    {
+      "name": "XmlEscape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 12,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.XmlEscape(string str)"
+    },
+    {
+      "name": "LikePatternEscape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 22,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.LikePatternEscape(string input)"
+    },
+    {
+      "name": "RegexEscape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 38,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.RegexEscape(string value)"
+    },
+    {
+      "name": "RegexUnescape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 46,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.RegexUnescape(string value)"
+    },
+    {
+      "name": "UrlEscape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 54,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.UrlEscape(string value)"
+    },
+    {
+      "name": "UrlUnescape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 62,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.UrlUnescape(string value)"
+    },
+    {
+      "name": "FormUrlEscape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 70,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.FormUrlEscape(string value)"
+    },
+    {
+      "name": "FormUrlUnescape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 78,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.FormUrlUnescape(string value)"
+    },
+    {
+      "name": "HtmlEscape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 86,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.HtmlEscape(string value)"
+    },
+    {
+      "name": "HtmlUnescape",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 94,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.HtmlUnescape(string value)"
+    },
+    {
+      "name": "FormatByteSize",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 105,
+      "params": [
+        {
+          "name": "byteSize",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "long"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.StringUtils.FormatByteSize(long byteSize)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "FormatTimeSpan",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 126,
+      "reason": "uses the type `TimeSpan`"
+    },
+    {
+      "name": "ParseVersionWithDefaults",
+      "file": "MeloongCore/Shared/Utils/StringUtils.cs",
+      "line": 200,
+      "reason": "uses the type `Version`"
+    }
+  ]
+}
