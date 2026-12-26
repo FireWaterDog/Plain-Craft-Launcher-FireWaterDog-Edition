@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    VB 启动器薄封装单元：只包含一个 C# 包装文件，实际逻辑通过引用
+    `Plain Craft Launcher 2.exe`（net48 程序集）调用原始 VB 实现。
+    供 rust-anything 做 record / diff / gate。
+  -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Library</OutputType>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>12.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="LauncherShim.cs" />
+  </ItemGroup>
+</Project>

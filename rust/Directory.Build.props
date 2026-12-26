@@ -4,6 +4,17 @@
     PCLCS.csproj 里的全局 Using、Newtonsoft.Json 引用与 MeloongCore 项目引用不会带过去。
     该文件位于 rust/ 下，只影响 rust-anything 生成的 Driver 工程，不影响启动器本体（VB）与其它 C# 项目。
   -->
+  <PropertyGroup>
+    <!-- VB 启动器本体程序集（仅本地/CI 已构建时存在）；用于 vb-shim 单元的薄封装引用 -->
+    <PclVbExe Condition="'$(PclVbExe)' == '' and Exists('$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\bin\Plain Craft Launcher 2.exe')">$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\bin\Plain Craft Launcher 2.exe</PclVbExe>
+    <PclVbExe Condition="'$(PclVbExe)' == '' and Exists('$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\obj\Release\Plain Craft Launcher 2.exe')">$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\obj\Release\Plain Craft Launcher 2.exe</PclVbExe>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(PclVbExe)' != ''">
+    <Reference Include="PlainCraftLauncher2">
+      <HintPath>$(PclVbExe)</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <ProjectReference Include="$(MSBuildThisFileDirectory)..\MeloongCore\Shared\MeloongCore.csproj" />

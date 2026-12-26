@@ -1,0 +1,49 @@
+{
+  "unit": "rust/vb-shim/LauncherShim.cs",
+  "files": 1,
+  "fingerprint": "983cc7c2f479cc89",
+  "file_sha256": {
+    "rust/vb-shim/LauncherShim.cs": "314d75f92e9b811b6e395fb849a3adcffc8a358a805aba0d35931362d3876219"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "aa9bef42bea8ddb7b91e6052068a2d4cd7385f6d3fc79d64517d0a0e70aa6bc3",
+    "target": "x86_64-windows"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 1123,
+  "cases_hash": "6ef93ccffe12fa21",
+  "generated": 1123,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "dotnet",
+    "version": "10.0.402"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "D:\\PCL-FE\\rust\\launchershim-rs",
+      "--inputs",
+      "D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

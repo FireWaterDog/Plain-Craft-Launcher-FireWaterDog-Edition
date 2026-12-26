@@ -1,0 +1,1123 @@
+{"fn":"Val","args":["ΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["src/a/b.ts"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語のテキスト"],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparatedhello"],"ok":0,"post":true}
+{"fn":"Val","args":["straße"],"ok":0,"post":true}
+{"fn":"Val","args":["{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":["é"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["hello"],"ok":0,"post":true}
+{"fn":"Val","args":["trailing."],"ok":0,"post":true}
+{"fn":"Val","args":["line1\nline2"],"ok":0,"post":true}
+{"fn":"Val","args":["Hello World"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["  padded  straße"],"ok":0,"post":true}
+{"fn":"Val","args":["ünïcödésrc/a/b.ts"],"ok":0,"post":true}
+{"fn":"Val","args":[":a\uD83D\uDE00b\uD83D\uDE00c"],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparatedstraße"],"ok":0,"post":true}
+{"fn":"Val","args":["a:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":[""],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1"],"ok":0,"post":true}
+{"fn":"Val","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"ok":0,"post":true}
+{"fn":"Val","args":["  padded  "],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparated"],"ok":0,"post":true}
+{"fn":"Val","args":["Hello Worldabc"],"ok":0,"post":true}
+{"fn":"Val","args":["ab"],"ok":0,"post":true}
+{"fn":"Val","args":["a"],"ok":0,"post":true}
+{"fn":"Val","args":["./x/**/*.json\uFEFFbom"],"ok":0,"post":true}
+{"fn":"Val","args":["a..b"],"ok":0,"post":true}
+{"fn":"Val","args":[".leading"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":0,"post":true}
+{"fn":"Val","args":["HELLO"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFbom"],"ok":0,"post":true}
+{"fn":"Val","args":["hello world"],"ok":0,"post":true}
+{"fn":"Val","args":["ns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":[":"],"ok":0,"post":true}
+{"fn":"Val","args":["HELLOsrc/a/b.ts"],"ok":0,"post":true}
+{"fn":"Val","args":["  padded  :"],"ok":0,"post":true}
+{"fn":"Val","args":["abcstraße"],"ok":0,"post":true}
+{"fn":"Val","args":["éé"],"ok":0,"post":true}
+{"fn":"Val","args":["abc./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":["abc"],"ok":0,"post":true}
+{"fn":"Val","args":["src/a/b.ts.leading"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00abc"],"ok":0,"post":true}
+{"fn":"Val","args":["a\uD83D\uDE00b\uD83D\uDE00cns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparatedİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixHELLO"],"ok":0,"post":true}
+{"fn":"Val","args":[":  padded  "],"ok":0,"post":true}
+{"fn":"Val","args":["éhello"],"ok":0,"post":true}
+{"fn":"Val","args":["ünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["a:b:c\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["ünïcödéünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFbom  padded  "],"ok":0,"post":true}
+{"fn":"Val","args":["éab"],"ok":0,"post":true}
+{"fn":"Val","args":["src/a/b.tstrailing."],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.ca:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix  padded  "],"ok":0,"post":true}
+{"fn":"Val","args":[":trailing."],"ok":0,"post":true}
+{"fn":"Val","args":["line1\nline2straße"],"ok":0,"post":true}
+{"fn":"Val","args":["straßea"],"ok":0,"post":true}
+{"fn":"Val","args":["Hello Worldhello world"],"ok":0,"post":true}
+{"fn":"Val","args":["ns:key.pathab"],"ok":0,"post":true}
+{"fn":"Val","args":["line1\nline2line1\nline2"],"ok":0,"post":true}
+{"fn":"Val","args":["trailing.a"],"ok":0,"post":true}
+{"fn":"Val","args":["hello.leading"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1é"],"ok":0,"post":true}
+{"fn":"Val","args":["hello world{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":[".leading{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["hello worlda..b"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00ns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["abc\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語のテキストtrailing."],"ok":0,"post":true}
+{"fn":"Val","args":["src/a/b.tsa.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語のテキストtab\tseparated"],"ok":0,"post":true}
+{"fn":"Val","args":["hello world:"],"ok":0,"post":true}
+{"fn":"Val","args":["éstraße"],"ok":0,"post":true}
+{"fn":"Val","args":["trailing.İstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbulhello"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFbom{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparatedns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFboma:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["helloünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["a\uD83D\uDE00b\uD83D\uDE00c\uFEFFbom"],"ok":0,"post":true}
+{"fn":"Val","args":["trailing.{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["{name} has {count} itemsİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["a..ba:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["a..b日本語のテキスト"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.cİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":[":line1\nline2"],"ok":0,"post":true}
+{"fn":"Val","args":["a..bΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["straßetrailing."],"ok":0,"post":true}
+{"fn":"Val","args":["line1\nline2key_name-1"],"ok":0,"post":true}
+{"fn":"Val","args":["abca..b"],"ok":0,"post":true}
+{"fn":"Val","args":["./x/**/*.jsonünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1a..b"],"ok":0,"post":true}
+{"fn":"Val","args":["ΣΊΣΥΦΟΣa..b"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.cstraße"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":["éhello world"],"ok":0,"post":true}
+{"fn":"Val","args":["./x/**/*.jsonstraße"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1a.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbulHello World"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語のテキストsrc/a/b.ts"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1  padded  "],"ok":0,"post":true}
+{"fn":"Val","args":["a..b:"],"ok":0,"post":true}
+{"fn":"Val","args":["HELLOhello world"],"ok":0,"post":true}
+{"fn":"Val","args":["helloa:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["ünïcödé\uFEFFbom"],"ok":0,"post":true}
+{"fn":"Val","args":["trailing.a:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["straßeünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語のテキストline1\nline2"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.c./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":[":ΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":[":ab"],"ok":0,"post":true}
+{"fn":"Val","args":["aa.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["{name} has {count} itemsHello World"],"ok":0,"post":true}
+{"fn":"Val","args":["straßeabc"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00ünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["a:b:cns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["ns:key.patha.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["straßekey_name-1"],"ok":0,"post":true}
+{"fn":"Val","args":["Hello Worldhello"],"ok":0,"post":true}
+{"fn":"Val","args":["ns:key.pathİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["  padded  ns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00İstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["abab"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.cline1\nline2"],"ok":0,"post":true}
+{"fn":"Val","args":["a..ba.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixkey_name-1"],"ok":0,"post":true}
+{"fn":"Val","args":["line1\nline2./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":["hello worldİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFbomkey_name-1"],"ok":0,"post":true}
+{"fn":"Val","args":["  padded  a..b"],"ok":0,"post":true}
+{"fn":"Val","args":["ns:key.pathΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["straßea:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["Hello World{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["straße\uFEFFbom"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":0,"post":true}
+{"fn":"Val","args":["abHello World"],"ok":0,"post":true}
+{"fn":"Val","args":["a..ba..b"],"ok":0,"post":true}
+{"fn":"Val","args":["abHELLO"],"ok":0,"post":true}
+{"fn":"Val","args":["a..babc"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFbomé"],"ok":0,"post":true}
+{"fn":"Val","args":["a\uD83D\uDE00b\uD83D\uDE00cHELLO"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.ctrailing."],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparatedHELLO"],"ok":0,"post":true}
+{"fn":"Val","args":["éa.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["line1\nline2ns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["straßeΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.c:"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語のテキスト{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["abca:b:c"],"ok":0,"post":true}
+{"fn":"Val","args":["ΣΊΣΥΦΟΣa"],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparateda..b"],"ok":0,"post":true}
+{"fn":"Val","args":["a..bemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":0,"post":true}
+{"fn":"Val","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixabc"],"ok":0,"post":true}
+{"fn":"Val","args":["a..b./x/**/*.json"],"ok":0,"post":true}
+{"fn":"Val","args":["hellotrailing."],"ok":0,"post":true}
+{"fn":"Val","args":["abcΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["éa..b"],"ok":0,"post":true}
+{"fn":"Val","args":["{name} has {count} items\uFEFFbom"],"ok":0,"post":true}
+{"fn":"Val","args":["ΣΊΣΥΦΟΣtab\tseparated"],"ok":0,"post":true}
+{"fn":"Val","args":["straßesrc/a/b.ts"],"ok":0,"post":true}
+{"fn":"Val","args":["a.b.c.leading"],"ok":0,"post":true}
+{"fn":"Val","args":["{name} has {count} items\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["Hello World\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["éns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["abcHello World"],"ok":0,"post":true}
+{"fn":"Val","args":["trailing.ΣΊΣΥΦΟΣ"],"ok":0,"post":true}
+{"fn":"Val","args":["abc  padded  "],"ok":0,"post":true}
+{"fn":"Val","args":["abcab"],"ok":0,"post":true}
+{"fn":"Val","args":["\uFEFFbomünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["a:b:cİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbulabc"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1hello"],"ok":0,"post":true}
+{"fn":"Val","args":["ns:key.pathline1\nline2"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00a\uD83D\uDE00b\uD83D\uDE00c"],"ok":0,"post":true}
+{"fn":"Val","args":["ünïcödéhello world"],"ok":0,"post":true}
+{"fn":"Val","args":["src/a/b.tsİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["abctab\tseparated"],"ok":0,"post":true}
+{"fn":"Val","args":["asrc/a/b.ts"],"ok":0,"post":true}
+{"fn":"Val","args":["key_name-1trailing."],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbulİstanbul"],"ok":0,"post":true}
+{"fn":"Val","args":["tab\tseparatedünïcödé"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDE00a.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["straßetab\tseparated"],"ok":0,"post":true}
+{"fn":"Val","args":["HELLOa.b.c"],"ok":0,"post":true}
+{"fn":"Val","args":["abca"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbul{name} has {count} items"],"ok":0,"post":true}
+{"fn":"Val","args":["abtrailing."],"ok":0,"post":true}
+{"fn":"Val","args":["ΣΊΣΥΦΟΣHello World"],"ok":0,"post":true}
+{"fn":"Val","args":["straßeHello World"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbul\uD83D\uDE00"],"ok":0,"post":true}
+{"fn":"Val","args":["ékey_name-1"],"ok":0,"post":true}
+{"fn":"Val","args":["aemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":0,"post":true}
+{"fn":"Val","args":["İstanbulns:key.path"],"ok":0,"post":true}
+{"fn":"Val","args":["héllo wörld"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"ok":0,"post":true}
+{"fn":"Val","args":["日本語"],"ok":0,"post":true}
+{"fn":"Val","args":["ılık ırmak"],"ok":0,"post":true}
+{"fn":"Val","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"ok":0,"post":true}
+{"fn":"Val","args":["a\u00A0b"],"ok":0,"post":true}
+{"fn":"Val","args":["a\uD83D\uDE00b"],"ok":0,"post":true}
+{"fn":"Val","args":["a²b x½ y①"],"ok":0,"post":true}
+{"fn":"Val","args":["aⅠb Ⅻ"],"ok":0,"post":true}
+{"fn":"Val","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":0,"post":true}
+{"fn":"Val","args":["कि ٣٤"],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[{"$num":"Infinity"}],"ok":255,"post":true}
+{"fn":"ClampToByte","args":[2147483648.0],"ok":255,"post":true}
+{"fn":"ClampToByte","args":[1000000.0],"ok":255,"post":true}
+{"fn":"ClampToByte","args":[-2.5],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[1000.0],"ok":255,"post":true}
+{"fn":"ClampToByte","args":[2.0],"ok":2,"post":true}
+{"fn":"ClampToByte","args":[42.0],"ok":42,"post":true}
+{"fn":"ClampToByte","args":[3.0],"ok":3,"post":true}
+{"fn":"ClampToByte","args":[0.5],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[0.0],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[100.0],"ok":100,"post":true}
+{"fn":"ClampToByte","args":[{"$num":"-Infinity"}],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[10.0],"ok":10,"post":true}
+{"fn":"ClampToByte","args":[{"$num":"-0"}],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[-1.0],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[9007199254740992.0],"ok":255,"post":true}
+{"fn":"ClampToByte","args":[1.0],"ok":1,"post":true}
+{"fn":"ClampToByte","args":[{"$num":"NaN"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ClampToByte","args":[-7.5],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[0.1],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[0.30000000000000004],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[1e+21],"ok":255,"post":true}
+{"fn":"ClampToByte","args":[1e-7],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[5e-324],"ok":0,"post":true}
+{"fn":"ClampToByte","args":[1.7976931348623157e+308],"ok":255,"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,1000.0],"ok":[255,2572.95,2527.05,2528.9625],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,10.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},{"$num":"-0"},-2.5],"ok":[255,-6.375,-6.375,-6.375],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,-1.0,10.0],"ok":[255,25.585000000000004,25.245,25.755000000000003],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,1000000.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,1.0,2.0],"ok":[255,5.151,5.049,5.05325],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,{"$num":"NaN"},1000000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1000.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1000000.0,2147483648.0],"ok":[255,-54755354390697.59,54766306557302.4,54766306557302.4],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},{"$num":"-0"},2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,100.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,2.0,10.0],"ok":[255,26.01,25.704,24.990000000000002],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},2.0,2.0],"ok":[255,4.998,4.998,4.998],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,3.0,1000.0],"ok":[255,2618.85,2618.85,2618.85],"post":true}
+{"fn":"ColorFromHsl","args":[1000.0,-1.0,1000.0],"ok":[255,2527.05,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,10.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},10.0,-1.0],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,{"$num":"-0"},2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,{"$num":"NaN"},3.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},{"$num":"-0"},-1.0],"ok":[255,-2.55,-2.55,-2.55],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},1000.0,{"$num":"-0"}],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,1000.0,1000.0],"ok":[255,25500,25500,25500],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,{"$num":"-0"},2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,9007199254740992.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,{"$num":"Infinity"},42.0],"ok":[255,{"$num":"NaN"},{"$num":"Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,100.0,9007199254740992.0],"ok":[255,255,43639880389219870,45936716199178810],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,9007199254740992.0,2.0],"ok":[255,459367161991795.75,183746864796721.38,-459367161991785.5],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,0.0,3.0],"ok":[255,7.6499999999999995,7.6499999999999995,7.6499999999999995],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,10.0,1000000.0],"ok":[255,2295025.5,2804974.5,2804974.5],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},{"$num":"NaN"},3.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,{"$num":"-0"},{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,3.0,3.0],"ok":[255,7.8795,7.4205,7.428149999999999],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,-1.0,1000000.0],"ok":[255,2541500.85,2575497.4499999997,2524502.5500000003],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,{"$num":"NaN"},9007199254740992.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},2.0,3.0],"ok":[255,7.497,7.497,7.497],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,1000000.0,2147483648.0],"ok":[255,-54755354390697.59,49290223509902.4,54766306557302.4],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,100.0,0.5],"ok":[255,2.5500000000000003,0,0.04249999999999872],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},1.0,2147483648.0],"ok":[255,5530844132.874001,5530844132.874001,5530844132.874001],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,0.5,0.5],"ok":[255,1.281375,1.2686250000000001,1.2688375],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,-1.0,42.0],"ok":[255,106.029,108.17099999999999,108.1353],"post":true}
+{"fn":"ColorFromHsl","args":[2147483648.0,100.0,1000.0],"ok":[255,4845,4845,4845],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,{"$num":"Infinity"},0.5],"ok":[255,{"$num":"Infinity"},{"$num":"NaN"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,-2.5,{"$num":"-0"}],"ok":[255,0,0,{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},3.0,1000000.0],"ok":[255,2473507.6500000004,2626492.3499999996,2626492.3499999996],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,1000.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},{"$num":"NaN"},1000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,{"$num":"-Infinity"},2147483648.0],"ok":[255,{"$num":"NaN"},{"$num":"Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,-1.0,2.0],"ok":[255,5.049,5.151,5.1493],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},{"$num":"Infinity"},9007199254740992.0],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,1.0,1.0],"ok":[255,2.5755,2.5602,2.5245],"post":true}
+{"fn":"ColorFromHsl","args":[1000.0,{"$num":"NaN"},-1.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,10.0,3.0],"ok":[255,8.415000000000001,6.884999999999999,6.884999999999999],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,9007199254740992.0,-2.5],"ok":[255,-574208952489744.6,574208952489731.9,574208952489731.9],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,{"$num":"-0"},{"$num":"-0"}],"ok":[255,{"$num":"-0"},{"$num":"-0"},{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,9007199254740992.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},9007199254740992.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,1000.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},2.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,{"$num":"-0"},10.0],"ok":[255,25.5,25.5,25.5],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,1000000.0,1.0],"ok":[255,25502.550000000003,10202.549999999997,-25497.45],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,2147483648.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,0.0,3.0],"ok":[255,7.6499999999999995,7.6499999999999995,7.6499999999999995],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,{"$num":"Infinity"},{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,-1.0,-2.5],"ok":[255,-6.31125,-6.4345,-6.438750000000001],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,9007199254740992.0,2147483648.0],"ok":[255,-4.932417114344051E+23,4.603589306721221E+23,4.932417114344161E+23],"post":true}
+{"fn":"ColorFromHsl","args":[2147483648.0,2.0,1.0],"ok":[255,2.499,2.499,2.499],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,3.0,0.5],"ok":[255,1.23675,1.23675,1.23675],"post":true}
+{"fn":"ColorFromHsl","args":[1000.0,{"$num":"-Infinity"},100.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,100.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,0.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,42.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},100.0,2.0],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,-2.5,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[1000.0,100.0,-1.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,1000000.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,-1.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},{"$num":"-0"},{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},2147483648.0,2.0],"ok":[255,-109521660.94800001,-109521660.94800001,-109521660.94800001],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,100.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,0.0,1.0],"ok":[255,2.55,2.55,2.55],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,42.0,9007199254740992.0],"ok":[255,32615068501417024,32615068501417024,32615068501417024],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,1000000.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,42.0,1000.0],"ok":[255,1586.1000000000001,3192.6,3513.8999999999996],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,1.0,42.0],"ok":[255,108.17099999999999,106.38600000000001,106.029],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},3.0,9007199254740992.0],"ok":[255,23657408842577210,23657408842577210,23657408842577210],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,9007199254740992.0,{"$num":"-0"}],"ok":[255,0,{"$num":"-0"},0],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,2.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,{"$num":"NaN"},1000000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[2147483648.0,-1.0,1000000.0],"ok":[255,2524502.5500000003,2524502.5500000003,2524502.5500000003],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,0.0,-2.5],"ok":[255,-6.375,-6.375,-6.375],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},-2.5,{"$num":"-0"}],"ok":[255,{"$num":"-0"},{"$num":"-0"},{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},-2.5,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,{"$num":"-0"},{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,10.0,2.0],"ok":[255,5.609999999999999,4.590000000000001,4.590000000000001],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,1000.0,-2.5],"ok":[255,-70.125,57.37500000000001,55.25000000000007],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},{"$num":"-Infinity"},9007199254740992.0],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,-2.5,{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},{"$num":"-0"},1000.0],"ok":[255,2550,2550,2550],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1.0,0.5],"ok":[255,1.28775,1.26225,1.26225],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,1000000.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[1000.0,-2.5,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,{"$num":"Infinity"},0.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,0.0,2.0],"ok":[255,5.1,5.1,5.1],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,{"$num":"Infinity"},{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,{"$num":"Infinity"},100.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,0.0,2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,2.0,10.0],"ok":[255,26.01,24.990000000000002,25.0325],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,9007199254740992.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,9007199254740992.0,1.0],"ok":[255,229683580995897.88,-206715222896303.22,-229683580995892.75],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,2147483648.0,42.0],"ok":[255,2299955094.108,-2299954879.908,-2223289713.674402],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,2147483648.0,2147483648.0],"ok":[255,-1.1759798251773178E+17,1.1759799346989838E+17,1.1367806053677133E+17],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,0.5,{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,2.0,9007199254740992.0],"ok":[255,22508990937597748,23420069142214784,23427725261581310],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,-1.0,9007199254740992.0],"ok":[255,23198041680585424,23060231531987890,22738674518593636],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,{"$num":"NaN"},100.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,10.0,10.0],"ok":[255,28.050000000000004,22.95,22.95],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,9007199254740992.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},1000.0,2147483648.0],"ok":[255,-49284747171.600006,60236913776.40001,60236913776.40001],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,-1.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,-1.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1000000.0,1000000.0],"ok":[255,-25494900000,25500000000,25500000000],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,-2.5,{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},{"$num":"-Infinity"},3.0],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,10.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,-2.5,3.0],"ok":[255,7.84125,7.84125,7.84125],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,-1.0,1.0],"ok":[255,2.5245,2.5750749999999996,2.5755],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},2.0,1000.0],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1000.0,-1.0],"ok":[255,-28.05,22.95,22.95],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,10.0,10.0],"ok":[255,28.050000000000004,22.95,23.034999999999997],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-2.5,2.0],"ok":[255,4.9725,5.2275,5.216875000000001],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,2147483648.0,-2.5],"ok":[255,-136902088.935,134620374.80900002,136902076.185],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},-2.5,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,{"$num":"NaN"},100.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,9007199254740992.0,-1.0],"ok":[255,-229683580995897.88,229683580995892.75,210543282579568.4],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,10.0,1.0],"ok":[255,2.8049999999999997,2.2950000000000004,2.2950000000000004],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},{"$num":"NaN"},1.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1000.0,1.0],"ok":[255,28.05,-22.95,-22.95],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},0.0,42.0],"ok":[255,107.1,107.1,107.1],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,1000000.0,1.0],"ok":[255,-8497.450000000019,25502.550000000003,-25497.45],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},{"$num":"NaN"},10.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},{"$num":"-Infinity"},0.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,2147483648.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,42.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl","args":[2.0,1000000.0,10.0],"ok":[255,255025.5,-237974.5,-254974.5],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,{"$num":"-0"},2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl","args":[2147483648.0,{"$num":"Infinity"},0.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,3.0,-1.0],"ok":[255,-2.6265,-2.5806,-2.4735],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,-2.5,-1.0],"ok":[255,-2.48625,-2.61375,-2.61375],"post":true}
+{"fn":"ColorFromHsl","args":[-1.0,{"$num":"Infinity"},1000.0],"ok":[255,{"$num":"-Infinity"},{"$num":"Infinity"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},1000000.0,10.0],"ok":[255,-254974.5,-254974.5,-254974.5],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},{"$num":"Infinity"},0.5],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,10.0,1000.0],"ok":[255,2779.5,2779.5,2779.5],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,3.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,-1.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,10.0,-1.0],"ok":[255,-2.8049999999999997,-2.3205,-2.2950000000000004],"post":true}
+{"fn":"ColorFromHsl","args":[2147483648.0,42.0,10.0],"ok":[255,14.79,14.79,14.79],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},0.5,3.0],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,0.0,9007199254740992.0],"ok":[255,22968358099589530,22968358099589530,22968358099589530],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,2147483648.0,1.0],"ok":[255,54760835.57400001,21904335.7596,-54760830.47400001],"post":true}
+{"fn":"ColorFromHsl","args":[2147483648.0,10.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},0.5,0.5],"ok":[255,1.281375,1.2686250000000001,1.2686250000000001],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,42.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},2147483648.0,100.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,{"$num":"-0"},1000000.0],"ok":[255,2550000,2550000,2550000],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},2147483648.0,2147483648.0],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},{"$num":"-Infinity"},-2.5],"ok":[255,{"$num":"Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},{"$num":"NaN"},2147483648.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,1000000.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},-1.0,10.0],"ok":[255,25.755000000000003,25.755000000000003,25.755000000000003],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},0.5,-1.0],"ok":[255,-2.56275,-2.5372500000000002,-2.5372500000000002],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,-2.5,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},-1.0,1000.0],"ok":[255,2527.05,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},9007199254740992.0,1000.0],"ok":[255,-2.067152228963032E+17,2.0671522289630832E+17,2.0671522289630832E+17],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,3.0,-2.5],"ok":[255,-6.31125,-6.56625,-6.18375],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},100.0,1.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,1000.0,42.0],"ok":[255,1178.1000000000001,-963.9000000000001,-874.6500000000013],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,{"$num":"NaN"},9007199254740992.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,42.0,1000000.0],"ok":[255,1479107.1,3585196.4699999997,3620892.9],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,{"$num":"NaN"},{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.5,-2.5,3.0],"ok":[255,7.458749999999999,7.8380625,7.84125],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},-1.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},{"$num":"-0"},{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"Infinity"},-2.5,9007199254740992.0],"ok":[255,22394149147099800,22394149147099800,22394149147099800],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,1000.0,42.0],"ok":[255,1178.1000000000001,-856.8000000000001,-963.9000000000001],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,1.0,1000000.0],"ok":[255,2524502.5500000003,2574647.5349999997,2575497.4499999997],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},10.0,10.0],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},{"$num":"-0"},42.0],"ok":[255,107.1,107.1,107.1],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,9007199254740992.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[1000000.0,{"$num":"NaN"},{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,100.0,2.0],"ok":[255,10.200000000000001,7.140000000000001,0],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,{"$num":"NaN"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1000.0,{"$num":"-Infinity"},-1.0],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-Infinity"},1000.0,9007199254740992.0],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[0.0,{"$num":"-Infinity"},{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,{"$num":"NaN"},{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,10.0,-2.5],"ok":[255,-5.7375,-5.7375,-5.7375],"post":true}
+{"fn":"ColorFromHsl","args":[3.0,-2.5,0.5],"ok":[255,1.243125,1.3036874999999999,1.306875],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,{"$num":"-Infinity"},1.0],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[100.0,0.5,1.0],"ok":[255,2.54575,2.56275,2.5372500000000002],"post":true}
+{"fn":"ColorFromHsl","args":[10.0,9007199254740992.0,9007199254740992.0],"ok":[255,-2.0688057795724244E+30,1.3792038530483216E+30,2.0688057795724705E+30],"post":true}
+{"fn":"ColorFromHsl","args":[1.0,1000000.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl","args":[42.0,2147483648.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl","args":[-7.5,-1.0,1000.0],"ok":[255,2572.95,2527.05,2532.7875000000004],"post":true}
+{"fn":"ColorFromHsl","args":[0.1,-1.0,1000.0],"ok":[255,2572.95,2527.1265,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[0.30000000000000004,-1.0,1000.0],"ok":[255,2572.95,2527.2795,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[1e+21,-1.0,1000.0],"ok":[255,2527.05,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[1e-7,-1.0,1000.0],"ok":[255,2572.95,2527.0500000765,2527.0499999235],"post":true}
+{"fn":"ColorFromHsl","args":[5e-324,-1.0,1000.0],"ok":[255,2572.95,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[1.7976931348623157e+308,-1.0,1000.0],"ok":[255,2527.05,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[9007199254740992.0,-1.0,1000.0],"ok":[255,2527.05,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[{"$num":"-0"},-1.0,1000.0],"ok":[255,2572.95,2527.05,2527.05],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-7.5,1000.0],"ok":[255,2722.125,2377.875,2392.2187499999995],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,0.1,1000.0],"ok":[255,2547.705,2552.295,2552.10375],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,0.30000000000000004,1000.0],"ok":[255,2543.1150000000002,2556.8849999999998,2556.3112499999997],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,1e+21,1000.0],"ok":[255,-2.295E+22,2.295E+22,2.1037500000000025E+22],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,1e-7,1000.0],"ok":[255,2549.9999977049997,2550.0000022950003,2550.0000021037504],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,5e-324,1000.0],"ok":[255,2550,2550,2550],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,1.7976931348623157e+308,1000.0],"ok":[255,{"$num":"-Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,9007199254740992.0,1000.0],"ok":[255,-2.067152228963032E+17,2.0671522289630832E+17,1.8948895432161642E+17],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,{"$num":"-0"},1000.0],"ok":[255,2550,2550,2550],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,-7.5],"ok":[255,-18.93375,-19.31625,-19.3003125],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,0.1],"ok":[255,0.25245,0.25755,0.2573375],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,0.30000000000000004],"ok":[255,0.7573500000000001,0.7726500000000002,0.7720125000000002],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,1e+21],"ok":[255,2.5755E+21,2.5245E+21,2.526625E+21],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,1e-7],"ok":[255,2.5244999999999996E-07,2.5755E-07,2.5733749999999993E-07],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,5e-324],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,1.7976931348623157e+308],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,9007199254740992.0],"ok":[255,23198041680585424,22738674518593636,22757814817009960],"post":true}
+{"fn":"ColorFromHsl","args":[-2.5,-1.0,{"$num":"-0"}],"ok":[255,0,{"$num":"-0"},0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},42.0,1.0],"ok":[255,3.953056768558952,1.6146288209606992,1.6146288209606992],"post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,10.0,0.5],"ok":[255,1.4282077393075359,1.1685336048879837,1.1793533604887982],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},{"$num":"Infinity"},2147483648.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},-1.0,3.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,2147483648.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,2147483648.0,1000000.0],"ok":[255,-13466704.088894686,13018316.685903084,13467215.343103046],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,0.5,2.0],"ok":[255,5.082520879779057,5.116460919043024,5.0655508601470745],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},{"$num":"-Infinity"},100.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,0.0,100.0],"ok":[255,254.99999999999997,254.99999999999997,254.99999999999997],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},9007199254740992.0,100.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},0.0,{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},3.0,-1.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},0.0,-2.5],"ok":[255,-6.375,-6.375,-6.375],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},42.0,0.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},{"$num":"NaN"},3.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[2.0,1000.0,1000.0],"ok":[255,-7157.0813397129195,8765.167464114833,9314.21052631579],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},100.0,2147483648.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,9007199254740992.0,{"$num":"-0"}],"ok":[255,0,0,{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,9007199254740992.0,1000.0],"ok":[255,63749.999999948224,-191249.9999998358,191249.99999984005],"post":true}
+{"fn":"ColorFromHsl2","args":[0.0,0.0,10.0],"ok":[255,25.5,25.5,25.5],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,2.0,3.0],"ok":[255,7.817592839967942,7.5621159497729105,7.511020571733904],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,2147483648.0,2.0],"ok":[255,-14.655169770339722,14.65517113520883,-10.747124316266575],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,-2.5,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},2147483648.0,1000000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[100.0,1000000.0,{"$num":"-0"}],"ok":[255,0,{"$num":"-0"},0],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,{"$num":"-0"},3.0],"ok":[255,7.6499999999999995,7.6499999999999995,7.6499999999999995],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,100.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},3.0,10.0],"ok":[255,26.42354124748491,24.884305835010057,24.884305835010057],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,2.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},0.5,42.0],"ok":[255,107.74324324324324,106.67117117117118,106.67117117117118],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,100.0,1.0],"ok":[255,0,3.783382789317507,0.5044510385756683],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,3.0,9007199254740992.0],"ok":[255,22151713486917212,23521922568582176,23499085750554428],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},2.0,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},{"$num":"-0"},{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,2147483648.0,42.0],"ok":[255,2677.49102301302,-8032.471572874556,8032.472320956802],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},3.0,{"$num":"-Infinity"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,42.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,2147483648.0,2.0],"ok":[255,33.552622862312504,2.236842982408803,-33.552619737481145],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,2.0,10.0],"ok":[255,24.81727178835306,25.830221657265433,24.95233177087471],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,10.0,-2.5],"ok":[255,-7.140069237035025,-5.885147977192506,-5.841874830301385],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,2147483648.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[10.0,0.5,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,9007199254740992.0,42.0],"ok":[255,-307.75862068964193,307.75862068964875,-225.68965517240304],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,10.0,1000000.0],"ok":[255,2251795.9144427003,2752138.3398744115,2743799.2994505498],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,3.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,-2.5,-2.5],"ok":[255,-6.201155636847356,-6.466162287994679,-6.519163618224144],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,{"$num":"Infinity"},10.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,{"$num":"-Infinity"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},10.0,1000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[0.0,-2.5,{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,10.0,2147483648.0],"ok":[255,4882901254.993395,5787142180.918097,5967990366.103038],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,-2.5,2147483648.0],"ok":[255,5293130988.830672,5564573590.565579,5329323335.728661],"post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,1000000.0,42.0],"ok":[255,1076.1283176011282,-566.2925596888571,-497.858356468442],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,-2.5,42.0],"ok":[255,108.9549352614764,105.3531192197747,110.75584328232723],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,1.0,10.0],"ok":[255,25.801097961691557,25.307215558464456,25.29018513076697],"post":true}
+{"fn":"ColorFromHsl2","args":[0.0,{"$num":"NaN"},0.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[42.0,{"$num":"NaN"},1000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,{"$num":"NaN"},1000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,{"$num":"NaN"},{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,{"$num":"Infinity"},{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,{"$num":"-Infinity"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[42.0,-2.5,10.0],"ok":[255,25.05795202580125,25.443458980044344,26.34297520661157],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,0.5,{"$num":"-0"}],"ok":[255,{"$num":"-0"},0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},{"$num":"-Infinity"},0.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,100.0,2147483648.0],"ok":[255,3700056368.1081066,11100168594.32433,255],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},100.0,{"$num":"NaN"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[0.5,2147483648.0,9007199254740992.0],"ok":[255,-1.1798810720441256E+17,1.1602164964793466E+17,1.1798811819291237E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,3.0,42.0],"ok":[255,108.12774890043983,103.8454618152739,110.2688924430228],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},42.0,-1.0],"ok":[255,-3.953056768558952,-1.6146288209606992,-1.6146288209606992],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,{"$num":"-0"},{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,0.0,42.0],"ok":[255,107.1,107.1,107.1],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,3.0,{"$num":"-0"}],"ok":[255,0,0,{"$num":"-0"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,100.0,42.0],"ok":[255,255,6.845637583892607,10.981543624160938],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,100.0,9007199254740992.0],"ok":[255,255,37674343036656870,38973458313782960],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,-1.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,{"$num":"Infinity"},10.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,{"$num":"-Infinity"},9007199254740992.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,{"$num":"NaN"},1.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,100.0,2147483648.0],"ok":[255,255,9281496945.508476,8894767916.737295],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},10.0,1.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},0.0,{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"Infinity"},{"$num":"Infinity"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},{"$num":"Infinity"},1000000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,0.0,9007199254740992.0],"ok":[255,22968358099589530,22968358099589530,22968358099589530],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,{"$num":"Infinity"},0.5],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,2.0,9007199254740992.0],"ok":[255,23286035135208936,22669186522355724,23594459441635540],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,-1.0,{"$num":"Infinity"}],"ok":[255,{"$num":"Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,1000000.0,42.0],"ok":[255,704.2124260355029,47.013214990138096,-704.0715976331361],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,1000.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,{"$num":"-Infinity"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,1.0,-2.5],"ok":[255,-6.45113618146842,-6.3233909105482535,-6.325519998396922],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,100.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,10.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},2147483648.0,{"$num":"Infinity"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[1.0,1000000.0,10.0],"ok":[255,1466.3868555343213,-916.2455569244231,-956.6291571355882],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},0.5,{"$num":"-0"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[10.0,3.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,-2.5,-2.5],"ok":[255,-6.239334470989761,-6.388651877133106,-6.559300341296928],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},0.0,42.0],"ok":[255,107.1,107.1,107.1],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,3.0,9007199254740992.0],"ok":[255,22747773628044852,23666875592814330,22288222645660110],"post":true}
+{"fn":"ColorFromHsl2","args":[42.0,0.5,-1.0],"ok":[255,-2.5587583369942886,-2.551120252406246,-2.5332980550341464],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,{"$num":"-0"},10.0],"ok":[255,25.5,25.5,25.5],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,1.0,-1.0],"ok":[255,-2.580109796169156,-2.5307215558464455,-2.529018513076697],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,{"$num":"Infinity"},2147483648.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,0.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,100.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,0.0,1000000.0],"ok":[255,2550000,2550000,2550000],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,1000.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[42.0,-2.5,3.0],"ok":[255,7.517385607740375,7.6330376940133045,7.902892561983471],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},10.0,2147483648.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,3.0,-1.0],"ok":[255,-2.5744702119152336,-2.472510995601759,-2.625449820071971],"post":true}
+{"fn":"ColorFromHsl2","args":[42.0,1.0,10.0],"ok":[255,25.674894329691362,25.52237020496052,25.166480580588562],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,42.0,9007199254740992.0],"ok":[255,19864026514126132,32798741453556944,13396669044410736],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,0.0,2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,3.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},-2.5,9007199254740992.0],"ok":[255,23660871409124884,22506682559899290,22506682559899290],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,{"$num":"-Infinity"},9007199254740992.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},{"$num":"Infinity"},1000000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},10.0,1000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,100.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},2.0,0.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},1000000.0,1000000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,1000000.0,1000.0],"ok":[255,16766.96252465483,1119.362261669953,-16763.60946745562],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,1000000.0,2.0],"ok":[255,-4.808516457606346,14.431321324153542,-14.428435348486278],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,{"$num":"NaN"},2147483648.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,{"$num":"-Infinity"},3.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,100.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},42.0,1000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,1000000.0,2147483648.0],"ok":[255,-32573083856.21511,29321965460.025227,32579599634.56419],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,-2.5,2.0],"ok":[255,4.991467576791808,5.110921501706484,5.247440273037542],"post":true}
+{"fn":"ColorFromHsl2","args":[42.0,0.0,10.0],"ok":[255,25.5,25.5,25.5],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,{"$num":"Infinity"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,1000000.0,100.0],"ok":[255,1676.6962524654832,111.93622616699545,-1676.3609467455622],"post":true}
+{"fn":"ColorFromHsl2","args":[0.0,{"$num":"-Infinity"},2.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},1000000.0,{"$num":"-0"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[0.0,1000000.0,{"$num":"-0"}],"ok":[255,1529.2353823085487,-1019.4902548722665,-1019.4902548722665],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,100.0,10.0],"ok":[255,63.118811881188115,0,1.0519801980197703],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,-1.0,2147483648.0],"ok":[255,5493604432.001066,5420599725.329956,5530106785.336621],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},1.0,1000000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[2.0,{"$num":"Infinity"},2.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},9007199254740992.0,1000.0],"ok":[255,-11219.999999999873,11730.00000000013,11730.00000000013],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,{"$num":"-Infinity"},3.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,0.0,9007199254740992.0],"ok":[255,22968358099589530,22968358099589530,22968358099589530],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},-2.5,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},10.0,1.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,{"$num":"-0"},2147483648.0],"ok":[255,5476083302.4,5476083302.4,5476083302.4],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,{"$num":"-0"},2.0],"ok":[255,5.1,5.1,5.1],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,{"$num":"NaN"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,2.0,3.0],"ok":[255,7.82930646973832,7.537626424787285,7.522274843474073],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,2.0,-1.0],"ok":[255,-2.611166140172405,-2.509620790276811,-2.508767468008781],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,{"$num":"NaN"},9007199254740992.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},{"$num":"-0"},0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,-1.0,1.0],"ok":[255,2.541838911854914,2.5758434457927724,2.5248366448859847],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,1000.0,1.0],"ok":[255,9.749999999999993,-20.249999999999964,24.749999999999954],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},-1.0,{"$num":"Infinity"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,1.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl2","args":[0.0,2147483648.0,1000000.0],"ok":[255,-12748466.438047653,12748977.625364916,12748977.625364916],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,{"$num":"-Infinity"},10.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},{"$num":"-Infinity"},{"$num":"Infinity"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,100.0,3.0],"ok":[255,0,11.35014836795252,1.5133531157270053],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,1000000.0,1000000.0],"ok":[255,-63394327.45591855,190106931.98992154,-190144957.17883843],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},42.0,1000.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,-2.5,42.0],"ok":[255,103.9547038327526,109.28571428571428,109.06358885017421],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,{"$num":"NaN"},1.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},100.0,42.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,{"$num":"-Infinity"},{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,{"$num":"NaN"},3.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,{"$num":"-Infinity"},2147483648.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,{"$num":"-0"},1.0],"ok":[255,2.55,2.55,2.55],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,-2.5,2147483648.0],"ok":[255,5591736779.790796,5464445216.624826,5318969144.435146],"post":true}
+{"fn":"ColorFromHsl2","args":[-2.5,{"$num":"NaN"},42.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,3.0,1000000.0],"ok":[255,2459147.7165354327,2609976.702755905,2611244.1732283467],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},{"$num":"-Infinity"},42.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,1000000.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,1000.0,1000000.0],"ok":[255,-7858548.08219178,9605458.767123288,9314391.98630138],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,1000000.0,-1.0],"ok":[255,-16.766962524654833,-1.1193622616699568,16.763609467455623],"post":true}
+{"fn":"ColorFromHsl2","args":[0.0,-1.0,100.0],"ok":[255,255,255,255],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,9007199254740992.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,10.0,42.0],"ok":[255,120.08358249524326,98.61409350366947,98.25020385974449],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,100.0,3.0],"ok":[255,18.998344370860927,0.15831953642384108,0],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-Infinity"},{"$num":"NaN"},2147483648.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[3.0,10.0,{"$num":"NaN"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,{"$num":"NaN"},{"$num":"-0"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,100.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"-Infinity"}],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,100.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"-Infinity"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[100.0,9007199254740992.0,2.0],"ok":[255,-4.811320754716678,14.43396226415065,-14.43396226415033],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},3.0,{"$num":"-Infinity"}],"ok":[255,{"$num":"-Infinity"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[2.0,1000.0,-2.5],"ok":[255,1099.1537081339713,-714.2135167464115,-776.7434210526316],"post":true}
+{"fn":"ColorFromHsl2","args":[10.0,{"$num":"Infinity"},1000000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[2147483648.0,{"$num":"-0"},42.0],"ok":[255,107.1,107.1,107.1],"post":true}
+{"fn":"ColorFromHsl2","args":[1.0,3.0,9007199254740992.0],"ok":[255,22153475615108040,23500955059738304,23523793694393056],"post":true}
+{"fn":"ColorFromHsl2","args":[1000000.0,{"$num":"-0"},0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,2147483648.0,{"$num":"Infinity"}],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[0.5,1000000.0,-2.5],"ok":[255,1596.8562168406945,-1064.7581079924996,-1087.124614923871],"post":true}
+{"fn":"ColorFromHsl2","args":[0.0,{"$num":"Infinity"},1.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,42.0,0.0],"ok":[255,0,0,0],"post":true}
+{"fn":"ColorFromHsl2","args":[1000.0,0.0,1000000.0],"ok":[255,2550000,2550000,2550000],"post":true}
+{"fn":"ColorFromHsl2","args":[3.0,-1.0,2147483648.0],"ok":[255,5540151587.111948,5435930918.48806,5430445620.139434],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},{"$num":"-Infinity"},3.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-1.0,{"$num":"-Infinity"},1000.0],"ok":[255,{"$num":"NaN"},{"$num":"NaN"},{"$num":"NaN"}],"post":true}
+{"fn":"ColorFromHsl2","args":[-7.5,2147483648.0,9007199254740992.0],"ok":[255,-1.6405963850299622E+17,1.6405965378224192E+17,1.23044742246587E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[0.1,2147483648.0,9007199254740992.0],"ok":[255,-1.1545753177151195E+17,1.1507268406681536E+17,1.1545754252433354E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[0.30000000000000004,2147483648.0,9007199254740992.0],"ok":[255,-1.1670910363373312E+17,1.1554202341315678E+17,1.1670911450311642E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[1e+21,2147483648.0,9007199254740992.0],"ok":[255,-34881852228660090,-40248290744729770,40248286996315770],"post":true}
+{"fn":"ColorFromHsl2","args":[1e-7,2147483648.0,9007199254740992.0],"ok":[255,-1.1484175902473493E+17,1.1484176933695378E+17,1.1484177010346272E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[5e-324,2147483648.0,9007199254740992.0],"ok":[255,-1.1484175841152798E+17,1.148417691070012E+17,1.148417691070012E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[1.7976931348623157e+308,2147483648.0,9007199254740992.0],"ok":[255,66001029303958440,-66001035450783580,48400754003326140],"post":true}
+{"fn":"ColorFromHsl2","args":[9007199254740992.0,2147483648.0,9007199254740992.0],"ok":[255,-1.511076669294172E+17,-10073851029359984,1.5110765285641974E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"-0"},2147483648.0,9007199254740992.0],"ok":[255,-1.1484175841152798E+17,1.148417691070012E+17,1.148417691070012E+17],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},-7.5,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},0.1,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},0.30000000000000004,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},1e+21,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},1e-7,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},5e-324,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},1.7976931348623157e+308,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},9007199254740992.0,9007199254740992.0],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},{"$num":"-0"},9007199254740992.0],"ok":[255,22968358099589530,22968358099589530,22968358099589530],"post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,-7.5],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,0.1],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,0.30000000000000004],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,1e+21],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,1e-7],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,5e-324],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,1.7976931348623157e+308],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},2147483648.0,{"$num":"-0"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true}
+{"fn":"DlSourceModGet","args":["a..btab\tseparated"],"ok":"a..btab\tseparated","post":true}
+{"fn":"DlSourceModGet","args":["abc"],"ok":"abc","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1:"],"ok":"key_name-1:","post":true}
+{"fn":"DlSourceModGet","args":["HELLOhello"],"ok":"HELLOhello","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.json"],"ok":"./x/**/*.json","post":true}
+{"fn":"DlSourceModGet","args":["  padded  a:b:c"],"ok":"  padded  a:b:c","post":true}
+{"fn":"DlSourceModGet","args":["  padded  "],"ok":"  padded  ","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣ./x/**/*.json"],"ok":"ΣΊΣΥΦΟΣ./x/**/*.json","post":true}
+{"fn":"DlSourceModGet","args":["a:b:c"],"ok":"a:b:c","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00cabc"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cabc","post":true}
+{"fn":"DlSourceModGet","args":["ab"],"ok":"ab","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2a"],"ok":"line1\nline2a","post":true}
+{"fn":"DlSourceModGet","args":["a"],"ok":"a","post":true}
+{"fn":"DlSourceModGet","args":["src/a/b.ts"],"ok":"src/a/b.ts","post":true}
+{"fn":"DlSourceModGet","args":[""],"ok":"","post":true}
+{"fn":"DlSourceModGet","args":[".leading"],"ok":".leading","post":true}
+{"fn":"DlSourceModGet","args":["abc\uFEFFbom"],"ok":"abc\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["hello"],"ok":"hello","post":true}
+{"fn":"DlSourceModGet","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00cns:key.path"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cns:key.path","post":true}
+{"fn":"DlSourceModGet","args":["Hello Worldtab\tseparated"],"ok":"Hello Worldtab\tseparated","post":true}
+{"fn":"DlSourceModGet","args":["HELLO"],"ok":"HELLO","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1"],"ok":"key_name-1","post":true}
+{"fn":"DlSourceModGet","args":["trailing."],"ok":"trailing.","post":true}
+{"fn":"DlSourceModGet","args":[":"],"ok":":","post":true}
+{"fn":"DlSourceModGet","args":["ünïcödé"],"ok":"ünïcödé","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2HELLO"],"ok":"line1\nline2HELLO","post":true}
+{"fn":"DlSourceModGet","args":["ns:key.path"],"ok":"ns:key.path","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDE00"],"ok":"\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["İstanbul"],"ok":"İstanbul","post":true}
+{"fn":"DlSourceModGet","args":["  padded  a..b"],"ok":"  padded  a..b","post":true}
+{"fn":"DlSourceModGet","args":["ünïcödéa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"ünïcödéa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["a.b.c"],"ok":"a.b.c","post":true}
+{"fn":"DlSourceModGet","args":["a..b"],"ok":"a..b","post":true}
+{"fn":"DlSourceModGet","args":["tab\tseparated"],"ok":"tab\tseparated","post":true}
+{"fn":"DlSourceModGet","args":["İstanbula:b:c"],"ok":"İstanbula:b:c","post":true}
+{"fn":"DlSourceModGet","args":["é"],"ok":"é","post":true}
+{"fn":"DlSourceModGet","args":[".leading\uD83D\uDE00"],"ok":".leading\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.jsonHELLO"],"ok":"./x/**/*.jsonHELLO","post":true}
+{"fn":"DlSourceModGet","args":["abcHello World"],"ok":"abcHello World","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} items"],"ok":"{name} has {count} items","post":true}
+{"fn":"DlSourceModGet","args":["hello worldline1\nline2"],"ok":"hello worldline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":[".leading.leading"],"ok":".leading.leading","post":true}
+{"fn":"DlSourceModGet","args":["hello world"],"ok":"hello world","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbom"],"ok":"\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbomab"],"ok":"\uFEFFbomab","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキスト"],"ok":"日本語のテキスト","post":true}
+{"fn":"DlSourceModGet","args":["éstraße"],"ok":"éstraße","post":true}
+{"fn":"DlSourceModGet","args":["straße"],"ok":"straße","post":true}
+{"fn":"DlSourceModGet","args":["ünïcödé{name} has {count} items"],"ok":"ünïcödé{name} has {count} items","post":true}
+{"fn":"DlSourceModGet","args":["İstanbulİstanbul"],"ok":"İstanbulİstanbul","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2  padded  "],"ok":"line1\nline2  padded  ","post":true}
+{"fn":"DlSourceModGet","args":["hellotrailing."],"ok":"hellotrailing.","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.json.leading"],"ok":"./x/**/*.json.leading","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2"],"ok":"line1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["tab\tseparatedünïcödé"],"ok":"tab\tseparatedünïcödé","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} items:"],"ok":"{name} has {count} items:","post":true}
+{"fn":"DlSourceModGet","args":["Hello World"],"ok":"Hello World","post":true}
+{"fn":"DlSourceModGet","args":["a..ba..b"],"ok":"a..ba..b","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキストa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"日本語のテキストa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbomİstanbul"],"ok":"\uFEFFbomİstanbul","post":true}
+{"fn":"DlSourceModGet","args":[".leading  padded  "],"ok":".leading  padded  ","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキスト.leading"],"ok":"日本語のテキスト.leading","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1line1\nline2"],"ok":"key_name-1line1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキストHello World"],"ok":"日本語のテキストHello World","post":true}
+{"fn":"DlSourceModGet","args":[":key_name-1"],"ok":":key_name-1","post":true}
+{"fn":"DlSourceModGet","args":["hello world:"],"ok":"hello world:","post":true}
+{"fn":"DlSourceModGet","args":[":a"],"ok":":a","post":true}
+{"fn":"DlSourceModGet","args":["hello worldhello"],"ok":"hello worldhello","post":true}
+{"fn":"DlSourceModGet","args":["helloa..b"],"ok":"helloa..b","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1ΣΊΣΥΦΟΣ"],"ok":"key_name-1ΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":["İstanbul./x/**/*.json"],"ok":"İstanbul./x/**/*.json","post":true}
+{"fn":"DlSourceModGet","args":[":\uD83D\uDE00"],"ok":":\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣ.leading"],"ok":"ΣΊΣΥΦΟΣ.leading","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキストΣΊΣΥΦΟΣ"],"ok":"日本語のテキストΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":["a..btrailing."],"ok":"a..btrailing.","post":true}
+{"fn":"DlSourceModGet","args":["tab\tseparatedabc"],"ok":"tab\tseparatedabc","post":true}
+{"fn":"DlSourceModGet","args":["a..b{name} has {count} items"],"ok":"a..b{name} has {count} items","post":true}
+{"fn":"DlSourceModGet","args":["straßeline1\nline2"],"ok":"straßeline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbomabc"],"ok":"\uFEFFbomabc","post":true}
+{"fn":"DlSourceModGet","args":["trailing.key_name-1"],"ok":"trailing.key_name-1","post":true}
+{"fn":"DlSourceModGet","args":["a..b  padded  "],"ok":"a..b  padded  ","post":true}
+{"fn":"DlSourceModGet","args":["HELLO.leading"],"ok":"HELLO.leading","post":true}
+{"fn":"DlSourceModGet","args":["trailing.abc"],"ok":"trailing.abc","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00c.leading"],"ok":"a\uD83D\uDE00b\uD83D\uDE00c.leading","post":true}
+{"fn":"DlSourceModGet","args":["ünïcödéa.b.c"],"ok":"ünïcödéa.b.c","post":true}
+{"fn":"DlSourceModGet","args":["straße  padded  "],"ok":"straße  padded  ","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} itemstrailing."],"ok":"{name} has {count} itemstrailing.","post":true}
+{"fn":"DlSourceModGet","args":[".leadinga.b.c"],"ok":".leadinga.b.c","post":true}
+{"fn":"DlSourceModGet","args":["a..bhello world"],"ok":"a..bhello world","post":true}
+{"fn":"DlSourceModGet","args":["a.b.ca..b"],"ok":"a.b.ca..b","post":true}
+{"fn":"DlSourceModGet","args":[":a\uD83D\uDE00b\uD83D\uDE00c"],"ok":":a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["Hello Worldé"],"ok":"Hello Worldé","post":true}
+{"fn":"DlSourceModGet","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixİstanbul"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixİstanbul","post":true}
+{"fn":"DlSourceModGet","args":["trailing.\uFEFFbom"],"ok":"trailing.\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbomΣΊΣΥΦΟΣ"],"ok":"\uFEFFbomΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixline1\nline2"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["  padded  HELLO"],"ok":"  padded  HELLO","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2\uFEFFbom"],"ok":"line1\nline2\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["a:b:cemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"a:b:cemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["a..ba:b:c"],"ok":"a..ba:b:c","post":true}
+{"fn":"DlSourceModGet","args":["helloline1\nline2"],"ok":"helloline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["HELLOa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"HELLOa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["a.b.chello world"],"ok":"a.b.chello world","post":true}
+{"fn":"DlSourceModGet","args":["straßekey_name-1"],"ok":"straßekey_name-1","post":true}
+{"fn":"DlSourceModGet","args":["helloab"],"ok":"helloab","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣa:b:c"],"ok":"ΣΊΣΥΦΟΣa:b:c","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbom{name} has {count} items"],"ok":"\uFEFFbom{name} has {count} items","post":true}
+{"fn":"DlSourceModGet","args":["ns:key.path日本語のテキスト"],"ok":"ns:key.path日本語のテキスト","post":true}
+{"fn":"DlSourceModGet","args":["src/a/b.tsé"],"ok":"src/a/b.tsé","post":true}
+{"fn":"DlSourceModGet","args":["a:b:cünïcödé"],"ok":"a:b:cünïcödé","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキストemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"日本語のテキストemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["ns:key.path:"],"ok":"ns:key.path:","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00ca"],"ok":"a\uD83D\uDE00b\uD83D\uDE00ca","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDE00key_name-1"],"ok":"\uD83D\uDE00key_name-1","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"key_name-1emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1é"],"ok":"key_name-1é","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDE00tab\tseparated"],"ok":"\uD83D\uDE00tab\tseparated","post":true}
+{"fn":"DlSourceModGet","args":[".leadinga..b"],"ok":".leadinga..b","post":true}
+{"fn":"DlSourceModGet","args":["İstanbulHello World"],"ok":"İstanbulHello World","post":true}
+{"fn":"DlSourceModGet","args":["a..babc"],"ok":"a..babc","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1a:b:c"],"ok":"key_name-1a:b:c","post":true}
+{"fn":"DlSourceModGet","args":["İstanbul\uFEFFbom"],"ok":"İstanbul\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixhello"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixhello","post":true}
+{"fn":"DlSourceModGet","args":["a.b.cΣΊΣΥΦΟΣ"],"ok":"a.b.cΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} items./x/**/*.json"],"ok":"{name} has {count} items./x/**/*.json","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDE00\uD83D\uDE00"],"ok":"\uD83D\uDE00\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["abtrailing."],"ok":"abtrailing.","post":true}
+{"fn":"DlSourceModGet","args":["a..bkey_name-1"],"ok":"a..bkey_name-1","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} items日本語のテキスト"],"ok":"{name} has {count} items日本語のテキスト","post":true}
+{"fn":"DlSourceModGet","args":["a.b.cstraße"],"ok":"a.b.cstraße","post":true}
+{"fn":"DlSourceModGet","args":["aHELLO"],"ok":"aHELLO","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"ok":"ΣΊΣΥΦΟΣsrc/a/b.ts","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbomtab\tseparated"],"ok":"\uFEFFbomtab\tseparated","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣa..b"],"ok":"ΣΊΣΥΦΟΣa..b","post":true}
+{"fn":"DlSourceModGet","args":["İstanbula\uD83D\uDE00b\uD83D\uDE00c"],"ok":"İstanbula\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["  padded  trailing."],"ok":"  padded  trailing.","post":true}
+{"fn":"DlSourceModGet","args":["hellokey_name-1"],"ok":"hellokey_name-1","post":true}
+{"fn":"DlSourceModGet","args":["éa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"éa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["tab\tseparateda:b:c"],"ok":"tab\tseparateda:b:c","post":true}
+{"fn":"DlSourceModGet","args":["tab\tseparated\uD83D\uDE00"],"ok":"tab\tseparated\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["src/a/b.tskey_name-1"],"ok":"src/a/b.tskey_name-1","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"line1\nline2a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["abca.b.c"],"ok":"abca.b.c","post":true}
+{"fn":"DlSourceModGet","args":["trailing.line1\nline2"],"ok":"trailing.line1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["trailing.emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"trailing.emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDE00ΣΊΣΥΦΟΣ"],"ok":"\uD83D\uDE00ΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":["tab\tseparateda"],"ok":"tab\tseparateda","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["a:b:c  padded  "],"ok":"a:b:c  padded  ","post":true}
+{"fn":"DlSourceModGet","args":["éa..b"],"ok":"éa..b","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDE00\uFEFFbom"],"ok":"\uD83D\uDE00\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["abc.leading"],"ok":"abc.leading","post":true}
+{"fn":"DlSourceModGet","args":["ab{name} has {count} items"],"ok":"ab{name} has {count} items","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} itemsé"],"ok":"{name} has {count} itemsé","post":true}
+{"fn":"DlSourceModGet","args":["ünïcödé日本語のテキスト"],"ok":"ünïcödé日本語のテキスト","post":true}
+{"fn":"DlSourceModGet","args":["ab.leading"],"ok":"ab.leading","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.jsonline1\nline2"],"ok":"./x/**/*.jsonline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["ns:key.pathstraße"],"ok":"ns:key.pathstraße","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.jsontrailing."],"ok":"./x/**/*.jsontrailing.","post":true}
+{"fn":"DlSourceModGet","args":["abΣΊΣΥΦΟΣ"],"ok":"abΣΊΣΥΦΟΣ","post":true}
+{"fn":"DlSourceModGet","args":[":src/a/b.ts"],"ok":":src/a/b.ts","post":true}
+{"fn":"DlSourceModGet","args":["éa:b:c"],"ok":"éa:b:c","post":true}
+{"fn":"DlSourceModGet","args":["éab"],"ok":"éab","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00cab"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cab","post":true}
+{"fn":"DlSourceModGet","args":["Hello Worldsrc/a/b.ts"],"ok":"Hello Worldsrc/a/b.ts","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキスト日本語のテキスト"],"ok":"日本語のテキスト日本語のテキスト","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b\uD83D\uDE00cline1\nline2"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["  padded  emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"  padded  emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["\uFEFFbom:"],"ok":"\uFEFFbom:","post":true}
+{"fn":"DlSourceModGet","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"DlSourceModGet","args":["./x/**/*.jsonhello"],"ok":"./x/**/*.jsonhello","post":true}
+{"fn":"DlSourceModGet","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixünïcödé"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixünïcödé","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00"],"ok":"a\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["abchello"],"ok":"abchello","post":true}
+{"fn":"DlSourceModGet","args":["hello world\uFEFFbom"],"ok":"hello world\uFEFFbom","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2ns:key.path"],"ok":"line1\nline2ns:key.path","post":true}
+{"fn":"DlSourceModGet","args":["İstanbulé"],"ok":"İstanbulé","post":true}
+{"fn":"DlSourceModGet","args":["straßea\uD83D\uDE00b\uD83D\uDE00c"],"ok":"straßea\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["Hello Worldab"],"ok":"Hello Worldab","post":true}
+{"fn":"DlSourceModGet","args":["a.b.ca:b:c"],"ok":"a.b.ca:b:c","post":true}
+{"fn":"DlSourceModGet","args":["a..bab"],"ok":"a..bab","post":true}
+{"fn":"DlSourceModGet","args":["a..ba.b.c"],"ok":"a..ba.b.c","post":true}
+{"fn":"DlSourceModGet","args":["ΣΊΣΥΦΟΣline1\nline2"],"ok":"ΣΊΣΥΦΟΣline1\nline2","post":true}
+{"fn":"DlSourceModGet","args":["  padded  ./x/**/*.json"],"ok":"  padded  ./x/**/*.json","post":true}
+{"fn":"DlSourceModGet","args":["日本語のテキストab"],"ok":"日本語のテキストab","post":true}
+{"fn":"DlSourceModGet","args":["abcünïcödé"],"ok":"abcünïcödé","post":true}
+{"fn":"DlSourceModGet","args":["a..b\uD83D\uDE00"],"ok":"a..b\uD83D\uDE00","post":true}
+{"fn":"DlSourceModGet","args":["ésrc/a/b.ts"],"ok":"ésrc/a/b.ts","post":true}
+{"fn":"DlSourceModGet","args":["line1\nline2straße"],"ok":"line1\nline2straße","post":true}
+{"fn":"DlSourceModGet","args":["key_name-1trailing."],"ok":"key_name-1trailing.","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} itemsa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"{name} has {count} itemsa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"DlSourceModGet","args":["a..bé"],"ok":"a..bé","post":true}
+{"fn":"DlSourceModGet","args":["a:b:chello world"],"ok":"a:b:chello world","post":true}
+{"fn":"DlSourceModGet","args":[":a.b.c"],"ok":":a.b.c","post":true}
+{"fn":"DlSourceModGet","args":["{name} has {count} itemsab"],"ok":"{name} has {count} itemsab","post":true}
+{"fn":"DlSourceModGet","args":["Hello World日本語のテキスト"],"ok":"Hello World日本語のテキスト","post":true}
+{"fn":"DlSourceModGet","args":["trailing.a.b.c"],"ok":"trailing.a.b.c","post":true}
+{"fn":"DlSourceModGet","args":["héllo wörld"],"ok":"héllo wörld","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"ok":"\uD83D\uDC4D\uD83C\uDFFD thumbs","post":true}
+{"fn":"DlSourceModGet","args":["日本語"],"ok":"日本語","post":true}
+{"fn":"DlSourceModGet","args":["ılık ırmak"],"ok":"ılık ırmak","post":true}
+{"fn":"DlSourceModGet","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"ok":"\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","post":true}
+{"fn":"DlSourceModGet","args":["a\u00A0b"],"ok":"a\u00A0b","post":true}
+{"fn":"DlSourceModGet","args":["a\uD83D\uDE00b"],"ok":"a\uD83D\uDE00b","post":true}
+{"fn":"DlSourceModGet","args":["a²b x½ y①"],"ok":"a²b x½ y①","post":true}
+{"fn":"DlSourceModGet","args":["aⅠb Ⅻ"],"ok":"aⅠb Ⅻ","post":true}
+{"fn":"DlSourceModGet","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":"a\uD801\uDC00b \uD835\uDC00bc","post":true}
+{"fn":"DlSourceModGet","args":["कि ٣٤"],"ok":"कि ٣٤","post":true}
+{"fn":"Val","args":["  -12.5abc"],"ok":-12.5,"post":true,"from":{"source":"inputs","line":1,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1,234"],"ok":1,"post":true,"from":{"source":"inputs","line":2,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1 2"],"ok":12,"post":true,"from":{"source":"inputs","line":3,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H1F"],"ok":31,"post":true,"from":{"source":"inputs","line":4,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O17"],"ok":15,"post":true,"from":{"source":"inputs","line":5,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&"],"ok":0,"post":true,"from":{"source":"inputs","line":6,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e3"],"ok":1000,"post":true,"from":{"source":"inputs","line":7,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1D3"],"ok":1000,"post":true,"from":{"source":"inputs","line":8,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["+5"],"ok":5,"post":true,"from":{"source":"inputs","line":9,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":[".5"],"ok":0.5,"post":true,"from":{"source":"inputs","line":10,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.2.3"],"ok":1.2,"post":true,"from":{"source":"inputs","line":11,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["12abc34"],"ok":12,"post":true,"from":{"source":"inputs","line":12,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["Infinity"],"ok":0,"post":true,"from":{"source":"inputs","line":13,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["NaN"],"ok":0,"post":true,"from":{"source":"inputs","line":14,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&HFF"],"ok":255,"post":true,"from":{"source":"inputs","line":15,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H"],"ok":0,"post":true,"from":{"source":"inputs","line":16,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["  1 2"],"ok":12,"post":true,"from":{"source":"inputs","line":17,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1_000"],"ok":1,"post":true,"from":{"source":"inputs","line":18,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["$5"],"ok":0,"post":true,"from":{"source":"inputs","line":19,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1%"],"ok":1,"post":true,"from":{"source":"inputs","line":20,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e"],"ok":1,"post":true,"from":{"source":"inputs","line":21,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e+"],"ok":1,"post":true,"from":{"source":"inputs","line":22,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["--1"],"ok":{"$num":"-0"},"post":true,"from":{"source":"inputs","line":23,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1-2"],"ok":1,"post":true,"from":{"source":"inputs","line":24,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["abc"],"ok":0,"post":true,"from":{"source":"inputs","line":25,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":[""],"ok":0,"post":true,"from":{"source":"inputs","line":26,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["  "],"ok":0,"post":true,"from":{"source":"inputs","line":27,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["\t42\n"],"ok":42,"post":true,"from":{"source":"inputs","line":28,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-0"],"ok":{"$num":"-0"},"post":true,"from":{"source":"inputs","line":29,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1."],"ok":1,"post":true,"from":{"source":"inputs","line":30,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["00.5"],"ok":0.5,"post":true,"from":{"source":"inputs","line":31,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&HFFFFFFFF"],"ok":-1,"post":true,"from":{"source":"inputs","line":32,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O777"],"ok":511,"post":true,"from":{"source":"inputs","line":33,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1E-3"],"ok":0.001,"post":true,"from":{"source":"inputs","line":34,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1d-3"],"ok":0.001,"post":true,"from":{"source":"inputs","line":35,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&x10"],"ok":0,"post":true,"from":{"source":"inputs","line":36,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&b101"],"ok":0,"post":true,"from":{"source":"inputs","line":37,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["- 5"],"ok":-5,"post":true,"from":{"source":"inputs","line":38,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["- -5"],"ok":{"$num":"-0"},"post":true,"from":{"source":"inputs","line":39,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["+ 5"],"ok":5,"post":true,"from":{"source":"inputs","line":40,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1 .5"],"ok":1.5,"post":true,"from":{"source":"inputs","line":41,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1. 5"],"ok":1.5,"post":true,"from":{"source":"inputs","line":42,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1 e 3"],"ok":1000,"post":true,"from":{"source":"inputs","line":43,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e 3"],"ok":1000,"post":true,"from":{"source":"inputs","line":44,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e3 4"],"ok":1E+34,"post":true,"from":{"source":"inputs","line":45,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e3x"],"ok":1000,"post":true,"from":{"source":"inputs","line":46,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e+x"],"ok":1,"post":true,"from":{"source":"inputs","line":47,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":[".e3"],"ok":0,"post":true,"from":{"source":"inputs","line":48,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["."],"ok":0,"post":true,"from":{"source":"inputs","line":49,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-."],"ok":{"$num":"-0"},"post":true,"from":{"source":"inputs","line":50,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["+."],"ok":0,"post":true,"from":{"source":"inputs","line":51,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&h1f"],"ok":31,"post":true,"from":{"source":"inputs","line":52,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H 1F"],"ok":31,"post":true,"from":{"source":"inputs","line":53,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":[" &H1F"],"ok":31,"post":true,"from":{"source":"inputs","line":54,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1 &H1F"],"ok":1,"post":true,"from":{"source":"inputs","line":55,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H-1"],"ok":0,"post":true,"from":{"source":"inputs","line":56,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H+1"],"ok":0,"post":true,"from":{"source":"inputs","line":57,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H1G"],"ok":1,"post":true,"from":{"source":"inputs","line":58,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&HFFFFFFFFF"],"ok":68719476735,"post":true,"from":{"source":"inputs","line":59,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.5e"],"ok":1.5,"post":true,"from":{"source":"inputs","line":60,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e999"],"ok":0,"post":true,"from":{"source":"inputs","line":61,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e-999"],"ok":0,"post":true,"from":{"source":"inputs","line":62,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1,2"],"ok":1,"post":true,"from":{"source":"inputs","line":63,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1a2"],"ok":1,"post":true,"from":{"source":"inputs","line":64,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1%2"],"ok":1,"post":true,"from":{"source":"inputs","line":65,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["0x10"],"ok":0,"post":true,"from":{"source":"inputs","line":66,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["3.14D+2"],"ok":314,"post":true,"from":{"source":"inputs","line":67,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e-"],"ok":1,"post":true,"from":{"source":"inputs","line":68,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1D+"],"ok":1,"post":true,"from":{"source":"inputs","line":69,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O"],"ok":0,"post":true,"from":{"source":"inputs","line":70,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["2 3 . 4 5"],"ok":23.45,"post":true,"from":{"source":"inputs","line":71,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.7976931348623157e308"],"ok":1.7976931348623157E+308,"post":true,"from":{"source":"inputs","line":72,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.7976931348623159e308"],"ok":0,"post":true,"from":{"source":"inputs","line":73,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["4.9e-324"],"ok":0,"post":true,"from":{"source":"inputs","line":74,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e-324"],"ok":0,"post":true,"from":{"source":"inputs","line":75,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["5e-324"],"ok":0,"post":true,"from":{"source":"inputs","line":76,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["0.1"],"ok":0.1,"post":true,"from":{"source":"inputs","line":77,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["12345678901234567890"],"ok":1.2345678901234567E+19,"post":true,"from":{"source":"inputs","line":78,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H80000000"],"ok":-2147483648,"post":true,"from":{"source":"inputs","line":79,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H7FFFFFFF"],"ok":2147483647,"post":true,"from":{"source":"inputs","line":80,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O17777777777"],"ok":2147483647,"post":true,"from":{"source":"inputs","line":81,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1  "],"ok":1,"post":true,"from":{"source":"inputs","line":82,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["  .5"],"ok":0.5,"post":true,"from":{"source":"inputs","line":83,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["- .5"],"ok":-0.5,"post":true,"from":{"source":"inputs","line":84,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-.5"],"ok":-0.5,"post":true,"from":{"source":"inputs","line":85,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1&"],"ok":1,"post":true,"from":{"source":"inputs","line":86,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.5&"],"ok":0,"post":true,"from":{"source":"inputs","line":87,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["32.5%"],"ok":0,"post":true,"from":{"source":"inputs","line":88,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["2.5%"],"ok":0,"post":true,"from":{"source":"inputs","line":89,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["300%"],"ok":300,"post":true,"from":{"source":"inputs","line":90,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-40000%"],"ok":0,"post":true,"from":{"source":"inputs","line":91,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1!"],"ok":1,"post":true,"from":{"source":"inputs","line":92,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1@"],"ok":1,"post":true,"from":{"source":"inputs","line":93,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["0.0"],"ok":0,"post":true,"from":{"source":"inputs","line":94,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["2.5"],"ok":2.5,"post":true,"from":{"source":"inputs","line":95,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["3.5"],"ok":3.5,"post":true,"from":{"source":"inputs","line":96,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-2.5"],"ok":-2.5,"post":true,"from":{"source":"inputs","line":97,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["0e0"],"ok":0,"post":true,"from":{"source":"inputs","line":98,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e0"],"ok":1,"post":true,"from":{"source":"inputs","line":99,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["0.000"],"ok":0,"post":true,"from":{"source":"inputs","line":100,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-.0"],"ok":{"$num":"-0"},"post":true,"from":{"source":"inputs","line":101,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O7777777777777777777777"],"ok":9.223372036854776E+18,"post":true,"from":{"source":"inputs","line":102,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&HFFFFFFFFFFFFFFFF"],"ok":-1,"post":true,"from":{"source":"inputs","line":103,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1e308"],"ok":1E+308,"post":true,"from":{"source":"inputs","line":104,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.8e308"],"ok":0,"post":true,"from":{"source":"inputs","line":105,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["-1e999"],"ok":0,"post":true,"from":{"source":"inputs","line":106,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["000000000000000000001"],"ok":1,"post":true,"from":{"source":"inputs","line":107,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.5E+3"],"ok":1500,"post":true,"from":{"source":"inputs","line":108,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.5D-3"],"ok":0.0015,"post":true,"from":{"source":"inputs","line":109,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["---+5"],"ok":{"$num":"-0"},"post":true,"from":{"source":"inputs","line":110,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["~1"],"ok":0,"post":true,"from":{"source":"inputs","line":111,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1..2"],"ok":1,"post":true,"from":{"source":"inputs","line":112,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["1.2."],"ok":1.2,"post":true,"from":{"source":"inputs","line":113,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["5e"],"ok":5,"post":true,"from":{"source":"inputs","line":114,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["5d"],"ok":5,"post":true,"from":{"source":"inputs","line":115,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["5E+"],"ok":5,"post":true,"from":{"source":"inputs","line":116,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["5E-"],"ok":5,"post":true,"from":{"source":"inputs","line":117,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H1&"],"ok":1,"post":true,"from":{"source":"inputs","line":118,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H1%"],"ok":1,"post":true,"from":{"source":"inputs","line":119,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O1&"],"ok":1,"post":true,"from":{"source":"inputs","line":120,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&O1%"],"ok":1,"post":true,"from":{"source":"inputs","line":121,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H7FFF%"],"ok":32767,"post":true,"from":{"source":"inputs","line":122,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H8000%"],"ok":-32768,"post":true,"from":{"source":"inputs","line":123,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&HFFFF&"],"ok":65535,"post":true,"from":{"source":"inputs","line":124,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H10000&"],"ok":65536,"post":true,"from":{"source":"inputs","line":125,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"Val","args":["&H7FFF&"],"ok":32767,"post":true,"from":{"source":"inputs","line":126,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[0,0,0],"ok":[255,0,0,0],"post":true,"from":{"source":"inputs","line":127,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[0,0,0],"ok":[255,0,0,0],"post":true,"from":{"source":"inputs","line":128,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[180,80,45],"ok":[255,22.949999999999992,206.55,206.55],"post":true,"from":{"source":"inputs","line":129,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[180,80,45],"ok":[255,15.17857142857143,136.60714285714286,136.60714285714286],"post":true,"from":{"source":"inputs","line":130,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[0,100,50],"ok":[255,255,0,0],"post":true,"from":{"source":"inputs","line":131,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[0,100,50],"ok":[255,255,42.50000000000002,42.50000000000002],"post":true,"from":{"source":"inputs","line":132,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[360,100,50],"ok":[255,255,0,0],"post":true,"from":{"source":"inputs","line":133,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[360,100,50],"ok":[255,255,42.50000000000002,42.50000000000002],"post":true,"from":{"source":"inputs","line":134,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[720,50,50],"ok":[255,63.75,63.75,63.75],"post":true,"from":{"source":"inputs","line":135,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[720,50,50],"ok":[255,197.04545454545453,81.13636363636363,81.13636363636363],"post":true,"from":{"source":"inputs","line":136,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[-90,50,50],"ok":[255,127.49999999999999,63.75,191.25],"post":true,"from":{"source":"inputs","line":137,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[-90,50,50],"ok":[255,133.57142857142853,72.85714285714288,194.28571428571428],"post":true,"from":{"source":"inputs","line":138,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[45,60,20],"ok":[255,81.60000000000001,66.3,20.400000000000006],"post":true,"from":{"source":"inputs","line":139,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[45,60,20],"ok":[255,67.10526315789475,54.52302631578948,16.77631578947368],"post":true,"from":{"source":"inputs","line":140,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[359.9,99,99],"ok":[255,254.9745,249.9255,249.93391499999998],"post":true,"from":{"source":"inputs","line":141,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[359.9,99,99],"ok":[255,254.97870044303076,250.7613881631236,250.76841701693],"post":true,"from":{"source":"inputs","line":142,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[120,0,50],"ok":[255,127.49999999999999,127.49999999999999,127.49999999999999],"post":true,"from":{"source":"inputs","line":143,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[120,0,50],"ok":[255,127.49999999999999,127.49999999999999,127.49999999999999],"post":true,"from":{"source":"inputs","line":144,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[200,85,55],"ok":[255,42.71250000000003,172.76249999999996,237.7875],"post":true,"from":{"source":"inputs","line":145,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[200,85,55],"ok":[255,16.39285714285717,140.25,202.17857142857144],"post":true,"from":{"source":"inputs","line":146,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[30,50,50],"ok":[255,191.25,127.5,63.75],"post":true,"from":{"source":"inputs","line":147,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[30,50,50],"ok":[255,180.42452830188677,120.28301886792453,60.14150943396228],"post":true,"from":{"source":"inputs","line":148,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[60,50,50],"ok":[255,191.25,191.25,63.75],"post":true,"from":{"source":"inputs","line":149,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[60,50,50],"ok":[255,147.11538461538467,147.11538461538467,49.03846153846153],"post":true,"from":{"source":"inputs","line":150,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[90,50,50],"ok":[255,127.50000000000006,191.25,63.75],"post":true,"from":{"source":"inputs","line":151,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[90,50,50],"ok":[255,107.14285714285718,160.71428571428572,53.57142857142858],"post":true,"from":{"source":"inputs","line":152,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[150,75,25],"ok":[255,15.9375,111.5625,63.75000000000003],"post":true,"from":{"source":"inputs","line":153,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[150,75,25],"ok":[255,11.71875,82.03125,46.875000000000014],"post":true,"from":{"source":"inputs","line":154,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[210,75,25],"ok":[255,15.9375,63.75,111.5625],"post":true,"from":{"source":"inputs","line":155,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[210,75,25],"ok":[255,14.041850220264314,56.16740088105727,98.29295154185021],"post":true,"from":{"source":"inputs","line":156,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[240,75,25],"ok":[255,15.9375,15.9375,111.5625],"post":true,"from":{"source":"inputs","line":157,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[240,75,25],"ok":[255,21.83219178082192,21.83219178082192,152.8253424657534],"post":true,"from":{"source":"inputs","line":158,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[270,75,25],"ok":[255,63.74999999999996,15.9375,111.5625],"post":true,"from":{"source":"inputs","line":159,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[270,75,25],"ok":[255,68.91891891891888,17.229729729729723,120.60810810810813],"post":true,"from":{"source":"inputs","line":160,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[300,75,25],"ok":[255,111.56250000000004,15.9375,111.5625],"post":true,"from":{"source":"inputs","line":161,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[300,75,25],"ok":[255,94.54449152542378,13.506355932203382,94.54449152542374],"post":true,"from":{"source":"inputs","line":162,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[330,75,25],"ok":[255,111.5625,15.9375,63.75000000000004],"post":true,"from":{"source":"inputs","line":163,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[330,75,25],"ok":[255,108.31310679611651,15.47330097087378,61.89320388349519],"post":true,"from":{"source":"inputs","line":164,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[15.5,33.3,66.6],"ok":[255,198.19161,156.12188849999998,141.46838999999997],"post":true,"from":{"source":"inputs","line":165,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[15.5,33.3,66.6],"ok":[255,198.83992194111175,157.25031091084517,142.76404190030286],"post":true,"from":{"source":"inputs","line":166,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[100,1,50],"ok":[255,127.075,128.775,126.225],"post":true,"from":{"source":"inputs","line":167,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[100,1,50],"ok":[255,126.62758254168605,128.32159702384905,125.78057530060454],"post":true,"from":{"source":"inputs","line":168,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[100,99,1],"ok":[255,1.7084999999999986,5.0745000000000005,0.025499999999999846],"post":true,"from":{"source":"inputs","line":169,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[100,99,1],"ok":[255,1.265743073047858,3.7594458438287157,0.0188916876574308],"post":true,"from":{"source":"inputs","line":170,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[100,99,99],"ok":[255,251.6085,254.9745,249.9255],"post":true,"from":{"source":"inputs","line":171,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[100,99,99],"ok":[255,249.78391264226389,254.96078129806213,247.19547831436478],"post":true,"from":{"source":"inputs","line":172,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[-1,50,50],"ok":[255,191.25,63.75,65.87499999999993],"post":true,"from":{"source":"inputs","line":173,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[-1,50,50],"ok":[255,196.8339416058394,80.50182481751823,82.44069343065686],"post":true,"from":{"source":"inputs","line":174,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[-180,50,50],"ok":[255,63.75,191.25,191.25000000000006],"post":true,"from":{"source":"inputs","line":175,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[-180,50,50],"ok":[255,48.29545454545453,144.88636363636363,144.88636363636363],"post":true,"from":{"source":"inputs","line":176,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[-360,50,50],"ok":[255,191.25,63.75,-191.24999999999994],"post":true,"from":{"source":"inputs","line":177,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[-360,50,50],"ok":[255,197.04545454545453,81.13636363636363,81.13636363636363],"post":true,"from":{"source":"inputs","line":178,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[3600000,50,50],"ok":[255,63.75,63.75,63.75],"post":true,"from":{"source":"inputs","line":179,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[3600000,50,50],"ok":[255,197.04545454545453,81.13636363636363,81.13636363636363],"post":true,"from":{"source":"inputs","line":180,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[3600123,50,50],"ok":[255,63.75,63.75,63.75],"post":true,"from":{"source":"inputs","line":181,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[3600123,50,50],"ok":[255,55.004314063848156,165.01294219154443,60.50474547023299],"post":true,"from":{"source":"inputs","line":182,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[-3600000,50,50],"ok":[255,-7648916.25,-7649171.25,-7649426.25],"post":true,"from":{"source":"inputs","line":183,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[-3600000,50,50],"ok":[255,197.04545454545453,81.13636363636363,81.13636363636363],"post":true,"from":{"source":"inputs","line":184,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl","args":[{"$num":"NaN"},50,50],"ok":[255,63.75,63.75,63.75],"post":true,"from":{"source":"inputs","line":185,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[{"$num":"NaN"},50,50],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true,"from":{"source":"inputs","line":186,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[{"$num":"Infinity"},50,50],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true,"from":{"source":"inputs","line":187,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[-3600001,50,50],"error":"Index was outside the bounds of the array.","error_type":"System.IndexOutOfRangeException","post":true,"from":{"source":"inputs","line":188,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ColorFromHsl2","args":[359.999,50,50],"ok":[255,197.045243800852,81.13573140255603,81.13766322807936],"post":true,"from":{"source":"inputs","line":189,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[0.0],"ok":0,"post":true,"from":{"source":"inputs","line":190,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[0.4],"ok":0,"post":true,"from":{"source":"inputs","line":191,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[0.5],"ok":0,"post":true,"from":{"source":"inputs","line":192,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[1.0],"ok":1,"post":true,"from":{"source":"inputs","line":193,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[1.5],"ok":2,"post":true,"from":{"source":"inputs","line":194,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[2.5],"ok":2,"post":true,"from":{"source":"inputs","line":195,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[2.5000001],"ok":3,"post":true,"from":{"source":"inputs","line":196,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[3.5],"ok":4,"post":true,"from":{"source":"inputs","line":197,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[-0.5],"ok":0,"post":true,"from":{"source":"inputs","line":198,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[-1.5],"ok":0,"post":true,"from":{"source":"inputs","line":199,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[126.5],"ok":126,"post":true,"from":{"source":"inputs","line":200,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[127.5],"ok":128,"post":true,"from":{"source":"inputs","line":201,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[128.5],"ok":128,"post":true,"from":{"source":"inputs","line":202,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[254.5],"ok":254,"post":true,"from":{"source":"inputs","line":203,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[255.0],"ok":255,"post":true,"from":{"source":"inputs","line":204,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[255.5],"ok":255,"post":true,"from":{"source":"inputs","line":205,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[256.0],"ok":255,"post":true,"from":{"source":"inputs","line":206,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[{"$num":"NaN"}],"error":"Arithmetic operation resulted in an overflow.","error_type":"System.OverflowException","post":true,"from":{"source":"inputs","line":207,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[{"$num":"Infinity"}],"ok":255,"post":true,"from":{"source":"inputs","line":208,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"ClampToByte","args":[{"$num":"-Infinity"}],"ok":0,"post":true,"from":{"source":"inputs","line":209,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://api.modrinth.com/v2/project/sodium"],"ok":"https://mod.mcimirror.top/modrinth/v2/project/sodium","post":true,"from":{"source":"inputs","line":210,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://cdn.modrinth.com/data/abc/icon.png"],"ok":"https://mod.mcimirror.top/data/abc/icon.png","post":true,"from":{"source":"inputs","line":211,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://staging-api.modrinth.com/v2/search"],"ok":"https://staging-mod.mcimirror.top/modrinth/v2/search","post":true,"from":{"source":"inputs","line":212,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://api.curseforge.com/v1/mods/123"],"ok":"https://mod.mcimirror.top/curseforge/v1/mods/123","post":true,"from":{"source":"inputs","line":213,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://edge.forgecdn.net/files/1234/567/mod.jar"],"ok":"https://mod.mcimirror.top/files/1234/567/mod.jar","post":true,"from":{"source":"inputs","line":214,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://mediafilez.forgecdn.net/files/1/2/a.jar"],"ok":"https://mod.mcimirror.top/files/1/2/a.jar","post":true,"from":{"source":"inputs","line":215,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://media.forgecdn.net/files/9/8/b.jar"],"ok":"https://mod.mcimirror.top/files/9/8/b.jar","post":true,"from":{"source":"inputs","line":216,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://launchermeta.mojang.com/mc/game/version_manifest.json"],"ok":"https://launchermeta.mojang.com/mc/game/version_manifest.json","post":true,"from":{"source":"inputs","line":217,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["api.modrinth.com cdn.modrinth.com api.modrinth.com"],"ok":"mod.mcimirror.top/modrinth mod.mcimirror.top mod.mcimirror.top/modrinth","post":true,"from":{"source":"inputs","line":218,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://staging-api.modrinth.com/x and api.modrinth.com/y"],"ok":"https://staging-mod.mcimirror.top/modrinth/x and mod.mcimirror.top/modrinth/y","post":true,"from":{"source":"inputs","line":219,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":[""],"ok":"","post":true,"from":{"source":"inputs","line":220,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["plain text"],"ok":"plain text","post":true,"from":{"source":"inputs","line":221,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["API.MODRINTH.COM"],"ok":"API.MODRINTH.COM","post":true,"from":{"source":"inputs","line":222,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}
+{"fn":"DlSourceModGet","args":["https://api.modrinth.com.evil.com/"],"ok":"https://mod.mcimirror.top/modrinth.evil.com/","post":true,"from":{"source":"inputs","line":223,"file":"D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"}}

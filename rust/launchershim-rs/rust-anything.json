@@ -1,0 +1,145 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "rust/vb-shim/LauncherShim.cs",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "launchershim-rs",
+  "exports": [
+    {
+      "name": "Val",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 13,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.Val(string text)"
+    },
+    {
+      "name": "ClampToByte",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 16,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "long",
+      "prototype": "PclVbShim.LauncherShim.ClampToByte(double value)"
+    },
+    {
+      "name": "ColorFromHsl",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 19,
+      "params": [
+        {
+          "name": "h",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "s",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "l",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double[]",
+      "prototype": "PclVbShim.LauncherShim.ColorFromHsl(double h, double s, double l)"
+    },
+    {
+      "name": "ColorFromHsl2",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 27,
+      "params": [
+        {
+          "name": "h",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "s",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "l",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double[]",
+      "prototype": "PclVbShim.LauncherShim.ColorFromHsl2(double h, double s, double l)"
+    },
+    {
+      "name": "DlSourceModGet",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 35,
+      "params": [
+        {
+          "name": "original",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.DlSourceModGet(string original)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

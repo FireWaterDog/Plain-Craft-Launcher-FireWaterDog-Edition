@@ -1,0 +1,223 @@
+{"fn": "Val", "args": ["  -12.5abc"]}
+{"fn": "Val", "args": ["1,234"]}
+{"fn": "Val", "args": ["1 2"]}
+{"fn": "Val", "args": ["&H1F"]}
+{"fn": "Val", "args": ["&O17"]}
+{"fn": "Val", "args": ["&"]}
+{"fn": "Val", "args": ["1e3"]}
+{"fn": "Val", "args": ["1D3"]}
+{"fn": "Val", "args": ["+5"]}
+{"fn": "Val", "args": [".5"]}
+{"fn": "Val", "args": ["1.2.3"]}
+{"fn": "Val", "args": ["12abc34"]}
+{"fn": "Val", "args": ["Infinity"]}
+{"fn": "Val", "args": ["NaN"]}
+{"fn": "Val", "args": ["&HFF"]}
+{"fn": "Val", "args": ["&H"]}
+{"fn": "Val", "args": ["  1 2"]}
+{"fn": "Val", "args": ["1_000"]}
+{"fn": "Val", "args": ["$5"]}
+{"fn": "Val", "args": ["1%"]}
+{"fn": "Val", "args": ["1e"]}
+{"fn": "Val", "args": ["1e+"]}
+{"fn": "Val", "args": ["--1"]}
+{"fn": "Val", "args": ["1-2"]}
+{"fn": "Val", "args": ["abc"]}
+{"fn": "Val", "args": [""]}
+{"fn": "Val", "args": ["  "]}
+{"fn": "Val", "args": ["\t42\n"]}
+{"fn": "Val", "args": ["-0"]}
+{"fn": "Val", "args": ["1."]}
+{"fn": "Val", "args": ["00.5"]}
+{"fn": "Val", "args": ["&HFFFFFFFF"]}
+{"fn": "Val", "args": ["&O777"]}
+{"fn": "Val", "args": ["1E-3"]}
+{"fn": "Val", "args": ["1d-3"]}
+{"fn": "Val", "args": ["&x10"]}
+{"fn": "Val", "args": ["&b101"]}
+{"fn": "Val", "args": ["- 5"]}
+{"fn": "Val", "args": ["- -5"]}
+{"fn": "Val", "args": ["+ 5"]}
+{"fn": "Val", "args": ["1 .5"]}
+{"fn": "Val", "args": ["1. 5"]}
+{"fn": "Val", "args": ["1 e 3"]}
+{"fn": "Val", "args": ["1e 3"]}
+{"fn": "Val", "args": ["1e3 4"]}
+{"fn": "Val", "args": ["1e3x"]}
+{"fn": "Val", "args": ["1e+x"]}
+{"fn": "Val", "args": [".e3"]}
+{"fn": "Val", "args": ["."]}
+{"fn": "Val", "args": ["-."]}
+{"fn": "Val", "args": ["+."]}
+{"fn": "Val", "args": ["&h1f"]}
+{"fn": "Val", "args": ["&H 1F"]}
+{"fn": "Val", "args": [" &H1F"]}
+{"fn": "Val", "args": ["1 &H1F"]}
+{"fn": "Val", "args": ["&H-1"]}
+{"fn": "Val", "args": ["&H+1"]}
+{"fn": "Val", "args": ["&H1G"]}
+{"fn": "Val", "args": ["&HFFFFFFFFF"]}
+{"fn": "Val", "args": ["1.5e"]}
+{"fn": "Val", "args": ["1e999"]}
+{"fn": "Val", "args": ["1e-999"]}
+{"fn": "Val", "args": ["1,2"]}
+{"fn": "Val", "args": ["1a2"]}
+{"fn": "Val", "args": ["1%2"]}
+{"fn": "Val", "args": ["0x10"]}
+{"fn": "Val", "args": ["3.14D+2"]}
+{"fn": "Val", "args": ["1e-"]}
+{"fn": "Val", "args": ["1D+"]}
+{"fn": "Val", "args": ["&O"]}
+{"fn": "Val", "args": ["2 3 . 4 5"]}
+{"fn": "Val", "args": ["1.7976931348623157e308"]}
+{"fn": "Val", "args": ["1.7976931348623159e308"]}
+{"fn": "Val", "args": ["4.9e-324"]}
+{"fn": "Val", "args": ["1e-324"]}
+{"fn": "Val", "args": ["5e-324"]}
+{"fn": "Val", "args": ["0.1"]}
+{"fn": "Val", "args": ["12345678901234567890"]}
+{"fn": "Val", "args": ["&H80000000"]}
+{"fn": "Val", "args": ["&H7FFFFFFF"]}
+{"fn": "Val", "args": ["&O17777777777"]}
+{"fn": "Val", "args": ["1  "]}
+{"fn": "Val", "args": ["  .5"]}
+{"fn": "Val", "args": ["- .5"]}
+{"fn": "Val", "args": ["-.5"]}
+{"fn": "Val", "args": ["1&"]}
+{"fn": "Val", "args": ["1.5&"]}
+{"fn": "Val", "args": ["32.5%"]}
+{"fn": "Val", "args": ["2.5%"]}
+{"fn": "Val", "args": ["300%"]}
+{"fn": "Val", "args": ["-40000%"]}
+{"fn": "Val", "args": ["1!"]}
+{"fn": "Val", "args": ["1@"]}
+{"fn": "Val", "args": ["0.0"]}
+{"fn": "Val", "args": ["2.5"]}
+{"fn": "Val", "args": ["3.5"]}
+{"fn": "Val", "args": ["-2.5"]}
+{"fn": "Val", "args": ["0e0"]}
+{"fn": "Val", "args": ["1e0"]}
+{"fn": "Val", "args": ["0.000"]}
+{"fn": "Val", "args": ["-.0"]}
+{"fn": "Val", "args": ["&O7777777777777777777777"]}
+{"fn": "Val", "args": ["&HFFFFFFFFFFFFFFFF"]}
+{"fn": "Val", "args": ["1e308"]}
+{"fn": "Val", "args": ["1.8e308"]}
+{"fn": "Val", "args": ["-1e999"]}
+{"fn": "Val", "args": ["000000000000000000001"]}
+{"fn": "Val", "args": ["1.5E+3"]}
+{"fn": "Val", "args": ["1.5D-3"]}
+{"fn": "Val", "args": ["---+5"]}
+{"fn": "Val", "args": ["~1"]}
+{"fn": "Val", "args": ["1..2"]}
+{"fn": "Val", "args": ["1.2."]}
+{"fn": "Val", "args": ["5e"]}
+{"fn": "Val", "args": ["5d"]}
+{"fn": "Val", "args": ["5E+"]}
+{"fn": "Val", "args": ["5E-"]}
+{"fn": "Val", "args": ["&H1&"]}
+{"fn": "Val", "args": ["&H1%"]}
+{"fn": "Val", "args": ["&O1&"]}
+{"fn": "Val", "args": ["&O1%"]}
+{"fn": "Val", "args": ["&H7FFF%"]}
+{"fn": "Val", "args": ["&H8000%"]}
+{"fn": "Val", "args": ["&HFFFF&"]}
+{"fn": "Val", "args": ["&H10000&"]}
+{"fn": "Val", "args": ["&H7FFF&"]}
+{"fn": "ColorFromHsl", "args": [0, 0, 0]}
+{"fn": "ColorFromHsl2", "args": [0, 0, 0]}
+{"fn": "ColorFromHsl", "args": [180, 80, 45]}
+{"fn": "ColorFromHsl2", "args": [180, 80, 45]}
+{"fn": "ColorFromHsl", "args": [0, 100, 50]}
+{"fn": "ColorFromHsl2", "args": [0, 100, 50]}
+{"fn": "ColorFromHsl", "args": [360, 100, 50]}
+{"fn": "ColorFromHsl2", "args": [360, 100, 50]}
+{"fn": "ColorFromHsl", "args": [720, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [720, 50, 50]}
+{"fn": "ColorFromHsl", "args": [-90, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [-90, 50, 50]}
+{"fn": "ColorFromHsl", "args": [45, 60, 20]}
+{"fn": "ColorFromHsl2", "args": [45, 60, 20]}
+{"fn": "ColorFromHsl", "args": [359.9, 99, 99]}
+{"fn": "ColorFromHsl2", "args": [359.9, 99, 99]}
+{"fn": "ColorFromHsl", "args": [120, 0, 50]}
+{"fn": "ColorFromHsl2", "args": [120, 0, 50]}
+{"fn": "ColorFromHsl", "args": [200, 85, 55]}
+{"fn": "ColorFromHsl2", "args": [200, 85, 55]}
+{"fn": "ColorFromHsl", "args": [30, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [30, 50, 50]}
+{"fn": "ColorFromHsl", "args": [60, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [60, 50, 50]}
+{"fn": "ColorFromHsl", "args": [90, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [90, 50, 50]}
+{"fn": "ColorFromHsl", "args": [150, 75, 25]}
+{"fn": "ColorFromHsl2", "args": [150, 75, 25]}
+{"fn": "ColorFromHsl", "args": [210, 75, 25]}
+{"fn": "ColorFromHsl2", "args": [210, 75, 25]}
+{"fn": "ColorFromHsl", "args": [240, 75, 25]}
+{"fn": "ColorFromHsl2", "args": [240, 75, 25]}
+{"fn": "ColorFromHsl", "args": [270, 75, 25]}
+{"fn": "ColorFromHsl2", "args": [270, 75, 25]}
+{"fn": "ColorFromHsl", "args": [300, 75, 25]}
+{"fn": "ColorFromHsl2", "args": [300, 75, 25]}
+{"fn": "ColorFromHsl", "args": [330, 75, 25]}
+{"fn": "ColorFromHsl2", "args": [330, 75, 25]}
+{"fn": "ColorFromHsl", "args": [15.5, 33.3, 66.6]}
+{"fn": "ColorFromHsl2", "args": [15.5, 33.3, 66.6]}
+{"fn": "ColorFromHsl", "args": [100, 1, 50]}
+{"fn": "ColorFromHsl2", "args": [100, 1, 50]}
+{"fn": "ColorFromHsl", "args": [100, 99, 1]}
+{"fn": "ColorFromHsl2", "args": [100, 99, 1]}
+{"fn": "ColorFromHsl", "args": [100, 99, 99]}
+{"fn": "ColorFromHsl2", "args": [100, 99, 99]}
+{"fn": "ColorFromHsl", "args": [-1, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [-1, 50, 50]}
+{"fn": "ColorFromHsl", "args": [-180, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [-180, 50, 50]}
+{"fn": "ColorFromHsl", "args": [-360, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [-360, 50, 50]}
+{"fn": "ColorFromHsl", "args": [3600000, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [3600000, 50, 50]}
+{"fn": "ColorFromHsl", "args": [3600123, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [3600123, 50, 50]}
+{"fn": "ColorFromHsl", "args": [-3600000, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [-3600000, 50, 50]}
+{"fn": "ColorFromHsl", "args": [{"$num": "NaN"}, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [{"$num": "NaN"}, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [{"$num": "Infinity"}, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [-3600001, 50, 50]}
+{"fn": "ColorFromHsl2", "args": [359.999, 50, 50]}
+{"fn": "ClampToByte", "args": [0.0]}
+{"fn": "ClampToByte", "args": [0.4]}
+{"fn": "ClampToByte", "args": [0.5]}
+{"fn": "ClampToByte", "args": [1.0]}
+{"fn": "ClampToByte", "args": [1.5]}
+{"fn": "ClampToByte", "args": [2.5]}
+{"fn": "ClampToByte", "args": [2.5000001]}
+{"fn": "ClampToByte", "args": [3.5]}
+{"fn": "ClampToByte", "args": [-0.5]}
+{"fn": "ClampToByte", "args": [-1.5]}
+{"fn": "ClampToByte", "args": [126.5]}
+{"fn": "ClampToByte", "args": [127.5]}
+{"fn": "ClampToByte", "args": [128.5]}
+{"fn": "ClampToByte", "args": [254.5]}
+{"fn": "ClampToByte", "args": [255.0]}
+{"fn": "ClampToByte", "args": [255.5]}
+{"fn": "ClampToByte", "args": [256.0]}
+{"fn": "ClampToByte", "args": [{"$num": "NaN"}]}
+{"fn": "ClampToByte", "args": [{"$num": "Infinity"}]}
+{"fn": "ClampToByte", "args": [{"$num": "-Infinity"}]}
+{"fn": "DlSourceModGet", "args": ["https://api.modrinth.com/v2/project/sodium"]}
+{"fn": "DlSourceModGet", "args": ["https://cdn.modrinth.com/data/abc/icon.png"]}
+{"fn": "DlSourceModGet", "args": ["https://staging-api.modrinth.com/v2/search"]}
+{"fn": "DlSourceModGet", "args": ["https://api.curseforge.com/v1/mods/123"]}
+{"fn": "DlSourceModGet", "args": ["https://edge.forgecdn.net/files/1234/567/mod.jar"]}
+{"fn": "DlSourceModGet", "args": ["https://mediafilez.forgecdn.net/files/1/2/a.jar"]}
+{"fn": "DlSourceModGet", "args": ["https://media.forgecdn.net/files/9/8/b.jar"]}
+{"fn": "DlSourceModGet", "args": ["https://launchermeta.mojang.com/mc/game/version_manifest.json"]}
+{"fn": "DlSourceModGet", "args": ["api.modrinth.com cdn.modrinth.com api.modrinth.com"]}
+{"fn": "DlSourceModGet", "args": ["https://staging-api.modrinth.com/x and api.modrinth.com/y"]}
+{"fn": "DlSourceModGet", "args": [""]}
+{"fn": "DlSourceModGet", "args": ["plain text"]}
+{"fn": "DlSourceModGet", "args": ["API.MODRINTH.COM"]}
+{"fn": "DlSourceModGet", "args": ["https://api.modrinth.com.evil.com/"]}
