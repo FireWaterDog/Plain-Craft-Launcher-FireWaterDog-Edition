@@ -430,5 +430,44 @@ namespace PclVbShim.Rust
 
         public static SearchResultDto[] SearchText(SearchEntryDto[] entries, string query, int maxBlurCount, double minBlurSimilarity) =>
             global::RustAnything.LaunchershimRsNative.Call<SearchResultDto[]>("SearchText", new object?[] { entries, query, maxBlurCount, minBlurSimilarity });
+
+        public static double EaseLinear(double t) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseLinear", new object?[] { t });
+
+        public static double EaseInFluent(double t, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseInFluent", new object?[] { t, power });
+
+        public static double EaseOutFluent(double t, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseOutFluent", new object?[] { t, power });
+
+        public static double EaseInoutFluent(double t, int power, double middle) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseInoutFluent", new object?[] { t, power, middle });
+
+        public static double EaseOutFluentWithInitial(double percent, double initialPixelPerSecond, double totalSecond, double totalDistance) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseOutFluentWithInitial", new object?[] { percent, initialPixelPerSecond, totalSecond, totalDistance });
+
+        public static double EaseInBack(double t, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseInBack", new object?[] { t, power });
+
+        public static double EaseOutBack(double t, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseOutBack", new object?[] { t, power });
+
+        public static double EaseInCar(double t, double middle, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseInCar", new object?[] { t, middle, power });
+
+        public static double EaseOutCar(double t, double middle, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseOutCar", new object?[] { t, middle, power });
+
+        public static double EaseInElastic(double t, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseInElastic", new object?[] { t, power });
+
+        public static double EaseOutElastic(double t, int power) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("EaseOutElastic", new object?[] { t, power });
+
+        public static string FilterUserName(string raw, int filterCode) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("FilterUserName", new object?[] { raw, filterCode });
+
+        public static string McSkinSex(string uuid) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("McSkinSex", new object?[] { uuid });
     }
 }

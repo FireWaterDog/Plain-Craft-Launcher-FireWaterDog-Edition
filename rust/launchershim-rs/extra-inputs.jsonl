@@ -224,14 +224,12 @@
 {"fn": "ColorHue", "args": [0, 1, 0]}
 {"fn": "ColorHue", "args": [0, 1, 0.1]}
 {"fn": "ColorHue", "args": [0, 1, 0.16666]}
-{"fn": "ColorHue", "args": [0, 1, 0.16667]}
 {"fn": "ColorHue", "args": [0, 1, 0.16668]}
 {"fn": "ColorHue", "args": [0, 1, 0.25]}
 {"fn": "ColorHue", "args": [0, 1, 0.49]}
 {"fn": "ColorHue", "args": [0, 1, 0.5]}
 {"fn": "ColorHue", "args": [0, 1, 0.6]}
 {"fn": "ColorHue", "args": [0, 1, 0.66666]}
-{"fn": "ColorHue", "args": [0, 1, 0.66667]}
 {"fn": "ColorHue", "args": [0, 1, 0.66668]}
 {"fn": "ColorHue", "args": [0, 1, 0.75]}
 {"fn": "ColorHue", "args": [0, 1, 0.9]}
@@ -1054,3 +1052,1377 @@
 {"fn": "SearchText", "args": [[{"Item": "blank", "Sources": [{"Aliases": ["   ", ""], "Weight": 1.0}]}, {"Item": "ok", "Sources": [{"Aliases": [" abc "], "Weight": 1.0}]}], "abc", 5, 0.0]}
 {"fn": "SearchText", "args": [[{"Item": "alpha", "Sources": [{"Aliases": ["alpha", "Alpha Pack", "ALPHA"], "Weight": 1.0}]}, {"Item": "beta", "Sources": [{"Aliases": ["beta", "Beta Test"], "Weight": 2.0}]}, {"Item": "gamma", "Sources": [{"Aliases": ["gamma ray", "γ"], "Weight": 1.0}, {"Aliases": ["gamma"], "Weight": 0.5}]}, {"Item": "delta", "Sources": [{"Aliases": ["delta", "delta force"], "Weight": 0.25}]}, {"Item": "epsilon", "Sources": [{"Aliases": ["epsilon", "Ε"], "Weight": 1.0}]}, {"Item": "zeta", "Sources": [{"Aliases": [], "Weight": 1.0}]}, {"Item": "eta", "Sources": [{"Aliases": ["eta"], "Weight": 0.0}]}, {"Item": "theta", "Sources": [{"Aliases": ["theta", "Θ"], "Weight": -1.0}]}, {"Item": "iota", "Sources": [{"Aliases": ["iota", "Ι", "İota"], "Weight": 3.0}]}], "   ", 5, 0.0]}
 {"fn": "SearchText", "args": [[{"Item": "alpha", "Sources": [{"Aliases": ["alpha", "Alpha Pack", "ALPHA"], "Weight": 1.0}]}, {"Item": "beta", "Sources": [{"Aliases": ["beta", "Beta Test"], "Weight": 2.0}]}, {"Item": "gamma", "Sources": [{"Aliases": ["gamma ray", "γ"], "Weight": 1.0}, {"Aliases": ["gamma"], "Weight": 0.5}]}, {"Item": "delta", "Sources": [{"Aliases": ["delta", "delta force"], "Weight": 0.25}]}, {"Item": "epsilon", "Sources": [{"Aliases": ["epsilon", "Ε"], "Weight": 1.0}]}, {"Item": "zeta", "Sources": [{"Aliases": [], "Weight": 1.0}]}, {"Item": "eta", "Sources": [{"Aliases": ["eta"], "Weight": 0.0}]}, {"Item": "theta", "Sources": [{"Aliases": ["theta", "Θ"], "Weight": -1.0}]}, {"Item": "iota", "Sources": [{"Aliases": ["iota", "Ι", "İota"], "Weight": 3.0}]}], " ", 5, 0.0]}
+{"fn": "EaseLinear", "args": [-1.0]}
+{"fn": "EaseLinear", "args": [-0.5]}
+{"fn": "EaseLinear", "args": [{"$num": "-0"}]}
+{"fn": "EaseLinear", "args": [0.0]}
+{"fn": "EaseLinear", "args": [1e-09]}
+{"fn": "EaseLinear", "args": [0.05]}
+{"fn": "EaseLinear", "args": [0.1]}
+{"fn": "EaseLinear", "args": [0.25]}
+{"fn": "EaseLinear", "args": [0.3333333333333333]}
+{"fn": "EaseLinear", "args": [0.5]}
+{"fn": "EaseLinear", "args": [0.6666666666666666]}
+{"fn": "EaseLinear", "args": [0.75]}
+{"fn": "EaseLinear", "args": [0.9]}
+{"fn": "EaseLinear", "args": [0.99]}
+{"fn": "EaseLinear", "args": [1.0]}
+{"fn": "EaseLinear", "args": [1.5]}
+{"fn": "EaseLinear", "args": [2.0]}
+{"fn": "EaseLinear", "args": [{"$num": "NaN"}]}
+{"fn": "EaseLinear", "args": [{"$num": "Infinity"}]}
+{"fn": "EaseLinear", "args": [{"$num": "-Infinity"}]}
+{"fn": "EaseInFluent", "args": [0.37, 2]}
+{"fn": "EaseOutFluent", "args": [0.37, 2]}
+{"fn": "EaseInBack", "args": [0.37, 2]}
+{"fn": "EaseOutBack", "args": [0.37, 2]}
+{"fn": "EaseInElastic", "args": [0.37, 2]}
+{"fn": "EaseOutElastic", "args": [0.37, 2]}
+{"fn": "EaseInFluent", "args": [0.37, 3]}
+{"fn": "EaseOutFluent", "args": [0.37, 3]}
+{"fn": "EaseInBack", "args": [0.37, 3]}
+{"fn": "EaseOutBack", "args": [0.37, 3]}
+{"fn": "EaseInElastic", "args": [0.37, 3]}
+{"fn": "EaseOutElastic", "args": [0.37, 3]}
+{"fn": "EaseInFluent", "args": [0.37, 4]}
+{"fn": "EaseOutFluent", "args": [0.37, 4]}
+{"fn": "EaseInBack", "args": [0.37, 4]}
+{"fn": "EaseOutBack", "args": [0.37, 4]}
+{"fn": "EaseInElastic", "args": [0.37, 4]}
+{"fn": "EaseOutElastic", "args": [0.37, 4]}
+{"fn": "EaseInFluent", "args": [0.37, 5]}
+{"fn": "EaseOutFluent", "args": [0.37, 5]}
+{"fn": "EaseInBack", "args": [0.37, 5]}
+{"fn": "EaseOutBack", "args": [0.37, 5]}
+{"fn": "EaseInElastic", "args": [0.37, 5]}
+{"fn": "EaseOutElastic", "args": [0.37, 5]}
+{"fn": "EaseInFluent", "args": [0.37, 0]}
+{"fn": "EaseOutFluent", "args": [0.37, 0]}
+{"fn": "EaseInBack", "args": [0.37, 0]}
+{"fn": "EaseOutBack", "args": [0.37, 0]}
+{"fn": "EaseInElastic", "args": [0.37, 0]}
+{"fn": "EaseOutElastic", "args": [0.37, 0]}
+{"fn": "EaseInFluent", "args": [0.37, 1]}
+{"fn": "EaseOutFluent", "args": [0.37, 1]}
+{"fn": "EaseInBack", "args": [0.37, 1]}
+{"fn": "EaseOutBack", "args": [0.37, 1]}
+{"fn": "EaseInElastic", "args": [0.37, 1]}
+{"fn": "EaseOutElastic", "args": [0.37, 1]}
+{"fn": "EaseInFluent", "args": [0.37, -1]}
+{"fn": "EaseOutFluent", "args": [0.37, -1]}
+{"fn": "EaseInBack", "args": [0.37, -1]}
+{"fn": "EaseOutBack", "args": [0.37, -1]}
+{"fn": "EaseInElastic", "args": [0.37, -1]}
+{"fn": "EaseOutElastic", "args": [0.37, -1]}
+{"fn": "EaseInFluent", "args": [0.37, -2]}
+{"fn": "EaseOutFluent", "args": [0.37, -2]}
+{"fn": "EaseInBack", "args": [0.37, -2]}
+{"fn": "EaseOutBack", "args": [0.37, -2]}
+{"fn": "EaseInElastic", "args": [0.37, -2]}
+{"fn": "EaseOutElastic", "args": [0.37, -2]}
+{"fn": "EaseInFluent", "args": [0.37, 7]}
+{"fn": "EaseOutFluent", "args": [0.37, 7]}
+{"fn": "EaseInBack", "args": [0.37, 7]}
+{"fn": "EaseOutBack", "args": [0.37, 7]}
+{"fn": "EaseInElastic", "args": [0.37, 7]}
+{"fn": "EaseOutElastic", "args": [0.37, 7]}
+{"fn": "EaseInFluent", "args": [0.37, 100]}
+{"fn": "EaseOutFluent", "args": [0.37, 100]}
+{"fn": "EaseInBack", "args": [0.37, 100]}
+{"fn": "EaseOutBack", "args": [0.37, 100]}
+{"fn": "EaseInElastic", "args": [0.37, 100]}
+{"fn": "EaseOutElastic", "args": [0.37, 100]}
+{"fn": "EaseInFluent", "args": [0.37, -100]}
+{"fn": "EaseOutFluent", "args": [0.37, -100]}
+{"fn": "EaseInBack", "args": [0.37, -100]}
+{"fn": "EaseOutBack", "args": [0.37, -100]}
+{"fn": "EaseInElastic", "args": [0.37, -100]}
+{"fn": "EaseOutElastic", "args": [0.37, -100]}
+{"fn": "EaseInFluent", "args": [0.37, 1000000]}
+{"fn": "EaseOutFluent", "args": [0.37, 1000000]}
+{"fn": "EaseInBack", "args": [0.37, 1000000]}
+{"fn": "EaseOutBack", "args": [0.37, 1000000]}
+{"fn": "EaseInElastic", "args": [0.37, 1000000]}
+{"fn": "EaseOutElastic", "args": [0.37, 1000000]}
+{"fn": "EaseInFluent", "args": [0.37, 2147483647]}
+{"fn": "EaseOutFluent", "args": [0.37, 2147483647]}
+{"fn": "EaseInBack", "args": [0.37, 2147483647]}
+{"fn": "EaseOutBack", "args": [0.37, 2147483647]}
+{"fn": "EaseInElastic", "args": [0.37, 2147483647]}
+{"fn": "EaseOutElastic", "args": [0.37, 2147483647]}
+{"fn": "EaseInFluent", "args": [0.37, -2147483648]}
+{"fn": "EaseOutFluent", "args": [0.37, -2147483648]}
+{"fn": "EaseInBack", "args": [0.37, -2147483648]}
+{"fn": "EaseOutBack", "args": [0.37, -2147483648]}
+{"fn": "EaseInElastic", "args": [0.37, -2147483648]}
+{"fn": "EaseOutElastic", "args": [0.37, -2147483648]}
+{"fn": "EaseInFluent", "args": [-1.0, 2]}
+{"fn": "EaseOutFluent", "args": [-1.0, 2]}
+{"fn": "EaseInBack", "args": [-1.0, 2]}
+{"fn": "EaseOutBack", "args": [-1.0, 2]}
+{"fn": "EaseInElastic", "args": [-1.0, 2]}
+{"fn": "EaseOutElastic", "args": [-1.0, 2]}
+{"fn": "EaseInFluent", "args": [-1.0, 3]}
+{"fn": "EaseOutFluent", "args": [-1.0, 3]}
+{"fn": "EaseInBack", "args": [-1.0, 3]}
+{"fn": "EaseOutBack", "args": [-1.0, 3]}
+{"fn": "EaseInElastic", "args": [-1.0, 3]}
+{"fn": "EaseOutElastic", "args": [-1.0, 3]}
+{"fn": "EaseInFluent", "args": [-1.0, 4]}
+{"fn": "EaseOutFluent", "args": [-1.0, 4]}
+{"fn": "EaseInBack", "args": [-1.0, 4]}
+{"fn": "EaseOutBack", "args": [-1.0, 4]}
+{"fn": "EaseInElastic", "args": [-1.0, 4]}
+{"fn": "EaseOutElastic", "args": [-1.0, 4]}
+{"fn": "EaseInFluent", "args": [-1.0, 5]}
+{"fn": "EaseOutFluent", "args": [-1.0, 5]}
+{"fn": "EaseInBack", "args": [-1.0, 5]}
+{"fn": "EaseOutBack", "args": [-1.0, 5]}
+{"fn": "EaseInElastic", "args": [-1.0, 5]}
+{"fn": "EaseOutElastic", "args": [-1.0, 5]}
+{"fn": "EaseInFluent", "args": [-1.0, 0]}
+{"fn": "EaseOutFluent", "args": [-1.0, 0]}
+{"fn": "EaseInBack", "args": [-1.0, 0]}
+{"fn": "EaseOutBack", "args": [-1.0, 0]}
+{"fn": "EaseInElastic", "args": [-1.0, 0]}
+{"fn": "EaseOutElastic", "args": [-1.0, 0]}
+{"fn": "EaseInFluent", "args": [-1.0, -1]}
+{"fn": "EaseOutFluent", "args": [-1.0, -1]}
+{"fn": "EaseInBack", "args": [-1.0, -1]}
+{"fn": "EaseOutBack", "args": [-1.0, -1]}
+{"fn": "EaseInElastic", "args": [-1.0, -1]}
+{"fn": "EaseOutElastic", "args": [-1.0, -1]}
+{"fn": "EaseInFluent", "args": [-0.5, 2]}
+{"fn": "EaseOutFluent", "args": [-0.5, 2]}
+{"fn": "EaseInBack", "args": [-0.5, 2]}
+{"fn": "EaseOutBack", "args": [-0.5, 2]}
+{"fn": "EaseInElastic", "args": [-0.5, 2]}
+{"fn": "EaseOutElastic", "args": [-0.5, 2]}
+{"fn": "EaseInFluent", "args": [-0.5, 3]}
+{"fn": "EaseOutFluent", "args": [-0.5, 3]}
+{"fn": "EaseInBack", "args": [-0.5, 3]}
+{"fn": "EaseOutBack", "args": [-0.5, 3]}
+{"fn": "EaseInElastic", "args": [-0.5, 3]}
+{"fn": "EaseOutElastic", "args": [-0.5, 3]}
+{"fn": "EaseInFluent", "args": [-0.5, 4]}
+{"fn": "EaseOutFluent", "args": [-0.5, 4]}
+{"fn": "EaseInBack", "args": [-0.5, 4]}
+{"fn": "EaseOutBack", "args": [-0.5, 4]}
+{"fn": "EaseInElastic", "args": [-0.5, 4]}
+{"fn": "EaseOutElastic", "args": [-0.5, 4]}
+{"fn": "EaseInFluent", "args": [-0.5, 5]}
+{"fn": "EaseOutFluent", "args": [-0.5, 5]}
+{"fn": "EaseInBack", "args": [-0.5, 5]}
+{"fn": "EaseOutBack", "args": [-0.5, 5]}
+{"fn": "EaseInElastic", "args": [-0.5, 5]}
+{"fn": "EaseOutElastic", "args": [-0.5, 5]}
+{"fn": "EaseInFluent", "args": [-0.5, 0]}
+{"fn": "EaseOutFluent", "args": [-0.5, 0]}
+{"fn": "EaseInBack", "args": [-0.5, 0]}
+{"fn": "EaseOutBack", "args": [-0.5, 0]}
+{"fn": "EaseInElastic", "args": [-0.5, 0]}
+{"fn": "EaseOutElastic", "args": [-0.5, 0]}
+{"fn": "EaseInFluent", "args": [-0.5, -1]}
+{"fn": "EaseOutFluent", "args": [-0.5, -1]}
+{"fn": "EaseInBack", "args": [-0.5, -1]}
+{"fn": "EaseOutBack", "args": [-0.5, -1]}
+{"fn": "EaseInElastic", "args": [-0.5, -1]}
+{"fn": "EaseOutElastic", "args": [-0.5, -1]}
+{"fn": "EaseInFluent", "args": [{"$num": "-0"}, 2]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-0"}, 2]}
+{"fn": "EaseInBack", "args": [{"$num": "-0"}, 2]}
+{"fn": "EaseOutBack", "args": [{"$num": "-0"}, 2]}
+{"fn": "EaseInElastic", "args": [{"$num": "-0"}, 2]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-0"}, 2]}
+{"fn": "EaseInFluent", "args": [{"$num": "-0"}, 3]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-0"}, 3]}
+{"fn": "EaseInBack", "args": [{"$num": "-0"}, 3]}
+{"fn": "EaseOutBack", "args": [{"$num": "-0"}, 3]}
+{"fn": "EaseInElastic", "args": [{"$num": "-0"}, 3]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-0"}, 3]}
+{"fn": "EaseInFluent", "args": [{"$num": "-0"}, 4]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-0"}, 4]}
+{"fn": "EaseInBack", "args": [{"$num": "-0"}, 4]}
+{"fn": "EaseOutBack", "args": [{"$num": "-0"}, 4]}
+{"fn": "EaseInElastic", "args": [{"$num": "-0"}, 4]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-0"}, 4]}
+{"fn": "EaseInFluent", "args": [{"$num": "-0"}, 5]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-0"}, 5]}
+{"fn": "EaseInBack", "args": [{"$num": "-0"}, 5]}
+{"fn": "EaseOutBack", "args": [{"$num": "-0"}, 5]}
+{"fn": "EaseInElastic", "args": [{"$num": "-0"}, 5]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-0"}, 5]}
+{"fn": "EaseInFluent", "args": [{"$num": "-0"}, 0]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-0"}, 0]}
+{"fn": "EaseInBack", "args": [{"$num": "-0"}, 0]}
+{"fn": "EaseOutBack", "args": [{"$num": "-0"}, 0]}
+{"fn": "EaseInElastic", "args": [{"$num": "-0"}, 0]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-0"}, 0]}
+{"fn": "EaseInFluent", "args": [{"$num": "-0"}, -1]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-0"}, -1]}
+{"fn": "EaseInBack", "args": [{"$num": "-0"}, -1]}
+{"fn": "EaseOutBack", "args": [{"$num": "-0"}, -1]}
+{"fn": "EaseInElastic", "args": [{"$num": "-0"}, -1]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-0"}, -1]}
+{"fn": "EaseInFluent", "args": [0.0, 2]}
+{"fn": "EaseOutFluent", "args": [0.0, 2]}
+{"fn": "EaseInBack", "args": [0.0, 2]}
+{"fn": "EaseOutBack", "args": [0.0, 2]}
+{"fn": "EaseInElastic", "args": [0.0, 2]}
+{"fn": "EaseOutElastic", "args": [0.0, 2]}
+{"fn": "EaseInFluent", "args": [0.0, 3]}
+{"fn": "EaseOutFluent", "args": [0.0, 3]}
+{"fn": "EaseInBack", "args": [0.0, 3]}
+{"fn": "EaseOutBack", "args": [0.0, 3]}
+{"fn": "EaseInElastic", "args": [0.0, 3]}
+{"fn": "EaseOutElastic", "args": [0.0, 3]}
+{"fn": "EaseInFluent", "args": [0.0, 4]}
+{"fn": "EaseOutFluent", "args": [0.0, 4]}
+{"fn": "EaseInBack", "args": [0.0, 4]}
+{"fn": "EaseOutBack", "args": [0.0, 4]}
+{"fn": "EaseInElastic", "args": [0.0, 4]}
+{"fn": "EaseOutElastic", "args": [0.0, 4]}
+{"fn": "EaseInFluent", "args": [0.0, 5]}
+{"fn": "EaseOutFluent", "args": [0.0, 5]}
+{"fn": "EaseInBack", "args": [0.0, 5]}
+{"fn": "EaseOutBack", "args": [0.0, 5]}
+{"fn": "EaseInElastic", "args": [0.0, 5]}
+{"fn": "EaseOutElastic", "args": [0.0, 5]}
+{"fn": "EaseInFluent", "args": [0.0, 0]}
+{"fn": "EaseOutFluent", "args": [0.0, 0]}
+{"fn": "EaseInBack", "args": [0.0, 0]}
+{"fn": "EaseOutBack", "args": [0.0, 0]}
+{"fn": "EaseInElastic", "args": [0.0, 0]}
+{"fn": "EaseOutElastic", "args": [0.0, 0]}
+{"fn": "EaseInFluent", "args": [0.0, -1]}
+{"fn": "EaseOutFluent", "args": [0.0, -1]}
+{"fn": "EaseInBack", "args": [0.0, -1]}
+{"fn": "EaseOutBack", "args": [0.0, -1]}
+{"fn": "EaseInElastic", "args": [0.0, -1]}
+{"fn": "EaseOutElastic", "args": [0.0, -1]}
+{"fn": "EaseInFluent", "args": [1e-09, 2]}
+{"fn": "EaseOutFluent", "args": [1e-09, 2]}
+{"fn": "EaseInBack", "args": [1e-09, 2]}
+{"fn": "EaseOutBack", "args": [1e-09, 2]}
+{"fn": "EaseInElastic", "args": [1e-09, 2]}
+{"fn": "EaseOutElastic", "args": [1e-09, 2]}
+{"fn": "EaseInFluent", "args": [1e-09, 3]}
+{"fn": "EaseOutFluent", "args": [1e-09, 3]}
+{"fn": "EaseInBack", "args": [1e-09, 3]}
+{"fn": "EaseOutBack", "args": [1e-09, 3]}
+{"fn": "EaseInElastic", "args": [1e-09, 3]}
+{"fn": "EaseOutElastic", "args": [1e-09, 3]}
+{"fn": "EaseInFluent", "args": [1e-09, 4]}
+{"fn": "EaseOutFluent", "args": [1e-09, 4]}
+{"fn": "EaseInBack", "args": [1e-09, 4]}
+{"fn": "EaseOutBack", "args": [1e-09, 4]}
+{"fn": "EaseInElastic", "args": [1e-09, 4]}
+{"fn": "EaseOutElastic", "args": [1e-09, 4]}
+{"fn": "EaseInFluent", "args": [1e-09, 5]}
+{"fn": "EaseOutFluent", "args": [1e-09, 5]}
+{"fn": "EaseInBack", "args": [1e-09, 5]}
+{"fn": "EaseOutBack", "args": [1e-09, 5]}
+{"fn": "EaseInElastic", "args": [1e-09, 5]}
+{"fn": "EaseOutElastic", "args": [1e-09, 5]}
+{"fn": "EaseInFluent", "args": [1e-09, 0]}
+{"fn": "EaseOutFluent", "args": [1e-09, 0]}
+{"fn": "EaseInBack", "args": [1e-09, 0]}
+{"fn": "EaseOutBack", "args": [1e-09, 0]}
+{"fn": "EaseInElastic", "args": [1e-09, 0]}
+{"fn": "EaseOutElastic", "args": [1e-09, 0]}
+{"fn": "EaseInFluent", "args": [1e-09, -1]}
+{"fn": "EaseOutFluent", "args": [1e-09, -1]}
+{"fn": "EaseInBack", "args": [1e-09, -1]}
+{"fn": "EaseOutBack", "args": [1e-09, -1]}
+{"fn": "EaseInElastic", "args": [1e-09, -1]}
+{"fn": "EaseOutElastic", "args": [1e-09, -1]}
+{"fn": "EaseInFluent", "args": [0.05, 2]}
+{"fn": "EaseOutFluent", "args": [0.05, 2]}
+{"fn": "EaseInBack", "args": [0.05, 2]}
+{"fn": "EaseOutBack", "args": [0.05, 2]}
+{"fn": "EaseInElastic", "args": [0.05, 2]}
+{"fn": "EaseOutElastic", "args": [0.05, 2]}
+{"fn": "EaseInFluent", "args": [0.05, 3]}
+{"fn": "EaseOutFluent", "args": [0.05, 3]}
+{"fn": "EaseInBack", "args": [0.05, 3]}
+{"fn": "EaseOutBack", "args": [0.05, 3]}
+{"fn": "EaseInElastic", "args": [0.05, 3]}
+{"fn": "EaseOutElastic", "args": [0.05, 3]}
+{"fn": "EaseInFluent", "args": [0.05, 4]}
+{"fn": "EaseOutFluent", "args": [0.05, 4]}
+{"fn": "EaseInBack", "args": [0.05, 4]}
+{"fn": "EaseOutBack", "args": [0.05, 4]}
+{"fn": "EaseInElastic", "args": [0.05, 4]}
+{"fn": "EaseOutElastic", "args": [0.05, 4]}
+{"fn": "EaseInFluent", "args": [0.05, 5]}
+{"fn": "EaseOutFluent", "args": [0.05, 5]}
+{"fn": "EaseInBack", "args": [0.05, 5]}
+{"fn": "EaseOutBack", "args": [0.05, 5]}
+{"fn": "EaseInElastic", "args": [0.05, 5]}
+{"fn": "EaseOutElastic", "args": [0.05, 5]}
+{"fn": "EaseInFluent", "args": [0.05, 0]}
+{"fn": "EaseOutFluent", "args": [0.05, 0]}
+{"fn": "EaseInBack", "args": [0.05, 0]}
+{"fn": "EaseOutBack", "args": [0.05, 0]}
+{"fn": "EaseInElastic", "args": [0.05, 0]}
+{"fn": "EaseOutElastic", "args": [0.05, 0]}
+{"fn": "EaseInFluent", "args": [0.05, -1]}
+{"fn": "EaseOutFluent", "args": [0.05, -1]}
+{"fn": "EaseInBack", "args": [0.05, -1]}
+{"fn": "EaseOutBack", "args": [0.05, -1]}
+{"fn": "EaseInElastic", "args": [0.05, -1]}
+{"fn": "EaseOutElastic", "args": [0.05, -1]}
+{"fn": "EaseInFluent", "args": [0.1, 2]}
+{"fn": "EaseOutFluent", "args": [0.1, 2]}
+{"fn": "EaseInBack", "args": [0.1, 2]}
+{"fn": "EaseOutBack", "args": [0.1, 2]}
+{"fn": "EaseInElastic", "args": [0.1, 2]}
+{"fn": "EaseOutElastic", "args": [0.1, 2]}
+{"fn": "EaseInFluent", "args": [0.1, 3]}
+{"fn": "EaseOutFluent", "args": [0.1, 3]}
+{"fn": "EaseInBack", "args": [0.1, 3]}
+{"fn": "EaseOutBack", "args": [0.1, 3]}
+{"fn": "EaseInElastic", "args": [0.1, 3]}
+{"fn": "EaseOutElastic", "args": [0.1, 3]}
+{"fn": "EaseInFluent", "args": [0.1, 4]}
+{"fn": "EaseOutFluent", "args": [0.1, 4]}
+{"fn": "EaseInBack", "args": [0.1, 4]}
+{"fn": "EaseOutBack", "args": [0.1, 4]}
+{"fn": "EaseInElastic", "args": [0.1, 4]}
+{"fn": "EaseOutElastic", "args": [0.1, 4]}
+{"fn": "EaseInFluent", "args": [0.1, 5]}
+{"fn": "EaseOutFluent", "args": [0.1, 5]}
+{"fn": "EaseInBack", "args": [0.1, 5]}
+{"fn": "EaseOutBack", "args": [0.1, 5]}
+{"fn": "EaseInElastic", "args": [0.1, 5]}
+{"fn": "EaseOutElastic", "args": [0.1, 5]}
+{"fn": "EaseInFluent", "args": [0.1, 0]}
+{"fn": "EaseOutFluent", "args": [0.1, 0]}
+{"fn": "EaseInBack", "args": [0.1, 0]}
+{"fn": "EaseOutBack", "args": [0.1, 0]}
+{"fn": "EaseInElastic", "args": [0.1, 0]}
+{"fn": "EaseOutElastic", "args": [0.1, 0]}
+{"fn": "EaseInFluent", "args": [0.1, -1]}
+{"fn": "EaseOutFluent", "args": [0.1, -1]}
+{"fn": "EaseInBack", "args": [0.1, -1]}
+{"fn": "EaseOutBack", "args": [0.1, -1]}
+{"fn": "EaseInElastic", "args": [0.1, -1]}
+{"fn": "EaseOutElastic", "args": [0.1, -1]}
+{"fn": "EaseInFluent", "args": [0.25, 2]}
+{"fn": "EaseOutFluent", "args": [0.25, 2]}
+{"fn": "EaseInBack", "args": [0.25, 2]}
+{"fn": "EaseOutBack", "args": [0.25, 2]}
+{"fn": "EaseInElastic", "args": [0.25, 2]}
+{"fn": "EaseOutElastic", "args": [0.25, 2]}
+{"fn": "EaseInFluent", "args": [0.25, 3]}
+{"fn": "EaseOutFluent", "args": [0.25, 3]}
+{"fn": "EaseInBack", "args": [0.25, 3]}
+{"fn": "EaseOutBack", "args": [0.25, 3]}
+{"fn": "EaseInElastic", "args": [0.25, 3]}
+{"fn": "EaseOutElastic", "args": [0.25, 3]}
+{"fn": "EaseInFluent", "args": [0.25, 4]}
+{"fn": "EaseOutFluent", "args": [0.25, 4]}
+{"fn": "EaseInBack", "args": [0.25, 4]}
+{"fn": "EaseOutBack", "args": [0.25, 4]}
+{"fn": "EaseInElastic", "args": [0.25, 4]}
+{"fn": "EaseOutElastic", "args": [0.25, 4]}
+{"fn": "EaseInFluent", "args": [0.25, 5]}
+{"fn": "EaseOutFluent", "args": [0.25, 5]}
+{"fn": "EaseInBack", "args": [0.25, 5]}
+{"fn": "EaseOutBack", "args": [0.25, 5]}
+{"fn": "EaseInElastic", "args": [0.25, 5]}
+{"fn": "EaseOutElastic", "args": [0.25, 5]}
+{"fn": "EaseInFluent", "args": [0.25, 0]}
+{"fn": "EaseOutFluent", "args": [0.25, 0]}
+{"fn": "EaseInBack", "args": [0.25, 0]}
+{"fn": "EaseOutBack", "args": [0.25, 0]}
+{"fn": "EaseInElastic", "args": [0.25, 0]}
+{"fn": "EaseOutElastic", "args": [0.25, 0]}
+{"fn": "EaseInFluent", "args": [0.25, -1]}
+{"fn": "EaseOutFluent", "args": [0.25, -1]}
+{"fn": "EaseInBack", "args": [0.25, -1]}
+{"fn": "EaseOutBack", "args": [0.25, -1]}
+{"fn": "EaseInElastic", "args": [0.25, -1]}
+{"fn": "EaseOutElastic", "args": [0.25, -1]}
+{"fn": "EaseInFluent", "args": [0.3333333333333333, 2]}
+{"fn": "EaseOutFluent", "args": [0.3333333333333333, 2]}
+{"fn": "EaseInBack", "args": [0.3333333333333333, 2]}
+{"fn": "EaseOutBack", "args": [0.3333333333333333, 2]}
+{"fn": "EaseInElastic", "args": [0.3333333333333333, 2]}
+{"fn": "EaseOutElastic", "args": [0.3333333333333333, 2]}
+{"fn": "EaseInFluent", "args": [0.3333333333333333, 3]}
+{"fn": "EaseOutFluent", "args": [0.3333333333333333, 3]}
+{"fn": "EaseInBack", "args": [0.3333333333333333, 3]}
+{"fn": "EaseOutBack", "args": [0.3333333333333333, 3]}
+{"fn": "EaseInElastic", "args": [0.3333333333333333, 3]}
+{"fn": "EaseOutElastic", "args": [0.3333333333333333, 3]}
+{"fn": "EaseInFluent", "args": [0.3333333333333333, 4]}
+{"fn": "EaseOutFluent", "args": [0.3333333333333333, 4]}
+{"fn": "EaseInBack", "args": [0.3333333333333333, 4]}
+{"fn": "EaseOutBack", "args": [0.3333333333333333, 4]}
+{"fn": "EaseInElastic", "args": [0.3333333333333333, 4]}
+{"fn": "EaseOutElastic", "args": [0.3333333333333333, 4]}
+{"fn": "EaseInFluent", "args": [0.3333333333333333, 5]}
+{"fn": "EaseOutFluent", "args": [0.3333333333333333, 5]}
+{"fn": "EaseInBack", "args": [0.3333333333333333, 5]}
+{"fn": "EaseOutBack", "args": [0.3333333333333333, 5]}
+{"fn": "EaseInElastic", "args": [0.3333333333333333, 5]}
+{"fn": "EaseOutElastic", "args": [0.3333333333333333, 5]}
+{"fn": "EaseInFluent", "args": [0.3333333333333333, 0]}
+{"fn": "EaseOutFluent", "args": [0.3333333333333333, 0]}
+{"fn": "EaseInBack", "args": [0.3333333333333333, 0]}
+{"fn": "EaseOutBack", "args": [0.3333333333333333, 0]}
+{"fn": "EaseInElastic", "args": [0.3333333333333333, 0]}
+{"fn": "EaseOutElastic", "args": [0.3333333333333333, 0]}
+{"fn": "EaseInFluent", "args": [0.3333333333333333, -1]}
+{"fn": "EaseOutFluent", "args": [0.3333333333333333, -1]}
+{"fn": "EaseInBack", "args": [0.3333333333333333, -1]}
+{"fn": "EaseOutBack", "args": [0.3333333333333333, -1]}
+{"fn": "EaseInElastic", "args": [0.3333333333333333, -1]}
+{"fn": "EaseOutElastic", "args": [0.3333333333333333, -1]}
+{"fn": "EaseInFluent", "args": [0.5, 2]}
+{"fn": "EaseOutFluent", "args": [0.5, 2]}
+{"fn": "EaseInBack", "args": [0.5, 2]}
+{"fn": "EaseOutBack", "args": [0.5, 2]}
+{"fn": "EaseInElastic", "args": [0.5, 2]}
+{"fn": "EaseOutElastic", "args": [0.5, 2]}
+{"fn": "EaseInFluent", "args": [0.5, 3]}
+{"fn": "EaseOutFluent", "args": [0.5, 3]}
+{"fn": "EaseInBack", "args": [0.5, 3]}
+{"fn": "EaseOutBack", "args": [0.5, 3]}
+{"fn": "EaseInElastic", "args": [0.5, 3]}
+{"fn": "EaseOutElastic", "args": [0.5, 3]}
+{"fn": "EaseInFluent", "args": [0.5, 4]}
+{"fn": "EaseOutFluent", "args": [0.5, 4]}
+{"fn": "EaseInBack", "args": [0.5, 4]}
+{"fn": "EaseOutBack", "args": [0.5, 4]}
+{"fn": "EaseInElastic", "args": [0.5, 4]}
+{"fn": "EaseOutElastic", "args": [0.5, 4]}
+{"fn": "EaseInFluent", "args": [0.5, 5]}
+{"fn": "EaseOutFluent", "args": [0.5, 5]}
+{"fn": "EaseInBack", "args": [0.5, 5]}
+{"fn": "EaseOutBack", "args": [0.5, 5]}
+{"fn": "EaseInElastic", "args": [0.5, 5]}
+{"fn": "EaseOutElastic", "args": [0.5, 5]}
+{"fn": "EaseInFluent", "args": [0.5, 0]}
+{"fn": "EaseOutFluent", "args": [0.5, 0]}
+{"fn": "EaseInBack", "args": [0.5, 0]}
+{"fn": "EaseOutBack", "args": [0.5, 0]}
+{"fn": "EaseInElastic", "args": [0.5, 0]}
+{"fn": "EaseOutElastic", "args": [0.5, 0]}
+{"fn": "EaseInFluent", "args": [0.5, -1]}
+{"fn": "EaseOutFluent", "args": [0.5, -1]}
+{"fn": "EaseInBack", "args": [0.5, -1]}
+{"fn": "EaseOutBack", "args": [0.5, -1]}
+{"fn": "EaseInElastic", "args": [0.5, -1]}
+{"fn": "EaseOutElastic", "args": [0.5, -1]}
+{"fn": "EaseInFluent", "args": [0.6666666666666666, 2]}
+{"fn": "EaseOutFluent", "args": [0.6666666666666666, 2]}
+{"fn": "EaseInBack", "args": [0.6666666666666666, 2]}
+{"fn": "EaseOutBack", "args": [0.6666666666666666, 2]}
+{"fn": "EaseInElastic", "args": [0.6666666666666666, 2]}
+{"fn": "EaseOutElastic", "args": [0.6666666666666666, 2]}
+{"fn": "EaseInFluent", "args": [0.6666666666666666, 3]}
+{"fn": "EaseOutFluent", "args": [0.6666666666666666, 3]}
+{"fn": "EaseInBack", "args": [0.6666666666666666, 3]}
+{"fn": "EaseOutBack", "args": [0.6666666666666666, 3]}
+{"fn": "EaseInElastic", "args": [0.6666666666666666, 3]}
+{"fn": "EaseOutElastic", "args": [0.6666666666666666, 3]}
+{"fn": "EaseInFluent", "args": [0.6666666666666666, 4]}
+{"fn": "EaseOutFluent", "args": [0.6666666666666666, 4]}
+{"fn": "EaseInBack", "args": [0.6666666666666666, 4]}
+{"fn": "EaseOutBack", "args": [0.6666666666666666, 4]}
+{"fn": "EaseInElastic", "args": [0.6666666666666666, 4]}
+{"fn": "EaseOutElastic", "args": [0.6666666666666666, 4]}
+{"fn": "EaseInFluent", "args": [0.6666666666666666, 5]}
+{"fn": "EaseOutFluent", "args": [0.6666666666666666, 5]}
+{"fn": "EaseInBack", "args": [0.6666666666666666, 5]}
+{"fn": "EaseOutBack", "args": [0.6666666666666666, 5]}
+{"fn": "EaseInElastic", "args": [0.6666666666666666, 5]}
+{"fn": "EaseOutElastic", "args": [0.6666666666666666, 5]}
+{"fn": "EaseInFluent", "args": [0.6666666666666666, 0]}
+{"fn": "EaseOutFluent", "args": [0.6666666666666666, 0]}
+{"fn": "EaseInBack", "args": [0.6666666666666666, 0]}
+{"fn": "EaseOutBack", "args": [0.6666666666666666, 0]}
+{"fn": "EaseInElastic", "args": [0.6666666666666666, 0]}
+{"fn": "EaseOutElastic", "args": [0.6666666666666666, 0]}
+{"fn": "EaseInFluent", "args": [0.6666666666666666, -1]}
+{"fn": "EaseOutFluent", "args": [0.6666666666666666, -1]}
+{"fn": "EaseInBack", "args": [0.6666666666666666, -1]}
+{"fn": "EaseOutBack", "args": [0.6666666666666666, -1]}
+{"fn": "EaseInElastic", "args": [0.6666666666666666, -1]}
+{"fn": "EaseOutElastic", "args": [0.6666666666666666, -1]}
+{"fn": "EaseInFluent", "args": [0.75, 2]}
+{"fn": "EaseOutFluent", "args": [0.75, 2]}
+{"fn": "EaseInBack", "args": [0.75, 2]}
+{"fn": "EaseOutBack", "args": [0.75, 2]}
+{"fn": "EaseInElastic", "args": [0.75, 2]}
+{"fn": "EaseOutElastic", "args": [0.75, 2]}
+{"fn": "EaseInFluent", "args": [0.75, 3]}
+{"fn": "EaseOutFluent", "args": [0.75, 3]}
+{"fn": "EaseInBack", "args": [0.75, 3]}
+{"fn": "EaseOutBack", "args": [0.75, 3]}
+{"fn": "EaseInElastic", "args": [0.75, 3]}
+{"fn": "EaseOutElastic", "args": [0.75, 3]}
+{"fn": "EaseInFluent", "args": [0.75, 4]}
+{"fn": "EaseOutFluent", "args": [0.75, 4]}
+{"fn": "EaseInBack", "args": [0.75, 4]}
+{"fn": "EaseOutBack", "args": [0.75, 4]}
+{"fn": "EaseInElastic", "args": [0.75, 4]}
+{"fn": "EaseOutElastic", "args": [0.75, 4]}
+{"fn": "EaseInFluent", "args": [0.75, 5]}
+{"fn": "EaseOutFluent", "args": [0.75, 5]}
+{"fn": "EaseInBack", "args": [0.75, 5]}
+{"fn": "EaseOutBack", "args": [0.75, 5]}
+{"fn": "EaseInElastic", "args": [0.75, 5]}
+{"fn": "EaseOutElastic", "args": [0.75, 5]}
+{"fn": "EaseInFluent", "args": [0.75, 0]}
+{"fn": "EaseOutFluent", "args": [0.75, 0]}
+{"fn": "EaseInBack", "args": [0.75, 0]}
+{"fn": "EaseOutBack", "args": [0.75, 0]}
+{"fn": "EaseInElastic", "args": [0.75, 0]}
+{"fn": "EaseOutElastic", "args": [0.75, 0]}
+{"fn": "EaseInFluent", "args": [0.75, -1]}
+{"fn": "EaseOutFluent", "args": [0.75, -1]}
+{"fn": "EaseInBack", "args": [0.75, -1]}
+{"fn": "EaseOutBack", "args": [0.75, -1]}
+{"fn": "EaseInElastic", "args": [0.75, -1]}
+{"fn": "EaseOutElastic", "args": [0.75, -1]}
+{"fn": "EaseInFluent", "args": [0.9, 2]}
+{"fn": "EaseOutFluent", "args": [0.9, 2]}
+{"fn": "EaseInBack", "args": [0.9, 2]}
+{"fn": "EaseOutBack", "args": [0.9, 2]}
+{"fn": "EaseInElastic", "args": [0.9, 2]}
+{"fn": "EaseOutElastic", "args": [0.9, 2]}
+{"fn": "EaseInFluent", "args": [0.9, 3]}
+{"fn": "EaseOutFluent", "args": [0.9, 3]}
+{"fn": "EaseInBack", "args": [0.9, 3]}
+{"fn": "EaseOutBack", "args": [0.9, 3]}
+{"fn": "EaseInElastic", "args": [0.9, 3]}
+{"fn": "EaseOutElastic", "args": [0.9, 3]}
+{"fn": "EaseInFluent", "args": [0.9, 4]}
+{"fn": "EaseOutFluent", "args": [0.9, 4]}
+{"fn": "EaseInBack", "args": [0.9, 4]}
+{"fn": "EaseOutBack", "args": [0.9, 4]}
+{"fn": "EaseInElastic", "args": [0.9, 4]}
+{"fn": "EaseOutElastic", "args": [0.9, 4]}
+{"fn": "EaseInFluent", "args": [0.9, 5]}
+{"fn": "EaseOutFluent", "args": [0.9, 5]}
+{"fn": "EaseInBack", "args": [0.9, 5]}
+{"fn": "EaseOutBack", "args": [0.9, 5]}
+{"fn": "EaseInElastic", "args": [0.9, 5]}
+{"fn": "EaseOutElastic", "args": [0.9, 5]}
+{"fn": "EaseInFluent", "args": [0.9, 0]}
+{"fn": "EaseOutFluent", "args": [0.9, 0]}
+{"fn": "EaseInBack", "args": [0.9, 0]}
+{"fn": "EaseOutBack", "args": [0.9, 0]}
+{"fn": "EaseInElastic", "args": [0.9, 0]}
+{"fn": "EaseOutElastic", "args": [0.9, 0]}
+{"fn": "EaseInFluent", "args": [0.9, -1]}
+{"fn": "EaseOutFluent", "args": [0.9, -1]}
+{"fn": "EaseInBack", "args": [0.9, -1]}
+{"fn": "EaseOutBack", "args": [0.9, -1]}
+{"fn": "EaseInElastic", "args": [0.9, -1]}
+{"fn": "EaseOutElastic", "args": [0.9, -1]}
+{"fn": "EaseInFluent", "args": [0.99, 2]}
+{"fn": "EaseOutFluent", "args": [0.99, 2]}
+{"fn": "EaseInBack", "args": [0.99, 2]}
+{"fn": "EaseOutBack", "args": [0.99, 2]}
+{"fn": "EaseInElastic", "args": [0.99, 2]}
+{"fn": "EaseOutElastic", "args": [0.99, 2]}
+{"fn": "EaseInFluent", "args": [0.99, 3]}
+{"fn": "EaseOutFluent", "args": [0.99, 3]}
+{"fn": "EaseInBack", "args": [0.99, 3]}
+{"fn": "EaseOutBack", "args": [0.99, 3]}
+{"fn": "EaseInElastic", "args": [0.99, 3]}
+{"fn": "EaseOutElastic", "args": [0.99, 3]}
+{"fn": "EaseInFluent", "args": [0.99, 4]}
+{"fn": "EaseOutFluent", "args": [0.99, 4]}
+{"fn": "EaseInBack", "args": [0.99, 4]}
+{"fn": "EaseOutBack", "args": [0.99, 4]}
+{"fn": "EaseInElastic", "args": [0.99, 4]}
+{"fn": "EaseOutElastic", "args": [0.99, 4]}
+{"fn": "EaseInFluent", "args": [0.99, 5]}
+{"fn": "EaseOutFluent", "args": [0.99, 5]}
+{"fn": "EaseInBack", "args": [0.99, 5]}
+{"fn": "EaseOutBack", "args": [0.99, 5]}
+{"fn": "EaseInElastic", "args": [0.99, 5]}
+{"fn": "EaseOutElastic", "args": [0.99, 5]}
+{"fn": "EaseInFluent", "args": [0.99, 0]}
+{"fn": "EaseOutFluent", "args": [0.99, 0]}
+{"fn": "EaseInBack", "args": [0.99, 0]}
+{"fn": "EaseOutBack", "args": [0.99, 0]}
+{"fn": "EaseInElastic", "args": [0.99, 0]}
+{"fn": "EaseOutElastic", "args": [0.99, 0]}
+{"fn": "EaseInFluent", "args": [0.99, -1]}
+{"fn": "EaseOutFluent", "args": [0.99, -1]}
+{"fn": "EaseInBack", "args": [0.99, -1]}
+{"fn": "EaseOutBack", "args": [0.99, -1]}
+{"fn": "EaseInElastic", "args": [0.99, -1]}
+{"fn": "EaseOutElastic", "args": [0.99, -1]}
+{"fn": "EaseInFluent", "args": [1.0, 2]}
+{"fn": "EaseOutFluent", "args": [1.0, 2]}
+{"fn": "EaseInBack", "args": [1.0, 2]}
+{"fn": "EaseOutBack", "args": [1.0, 2]}
+{"fn": "EaseInElastic", "args": [1.0, 2]}
+{"fn": "EaseOutElastic", "args": [1.0, 2]}
+{"fn": "EaseInFluent", "args": [1.0, 3]}
+{"fn": "EaseOutFluent", "args": [1.0, 3]}
+{"fn": "EaseInBack", "args": [1.0, 3]}
+{"fn": "EaseOutBack", "args": [1.0, 3]}
+{"fn": "EaseInElastic", "args": [1.0, 3]}
+{"fn": "EaseOutElastic", "args": [1.0, 3]}
+{"fn": "EaseInFluent", "args": [1.0, 4]}
+{"fn": "EaseOutFluent", "args": [1.0, 4]}
+{"fn": "EaseInBack", "args": [1.0, 4]}
+{"fn": "EaseOutBack", "args": [1.0, 4]}
+{"fn": "EaseInElastic", "args": [1.0, 4]}
+{"fn": "EaseOutElastic", "args": [1.0, 4]}
+{"fn": "EaseInFluent", "args": [1.0, 5]}
+{"fn": "EaseOutFluent", "args": [1.0, 5]}
+{"fn": "EaseInBack", "args": [1.0, 5]}
+{"fn": "EaseOutBack", "args": [1.0, 5]}
+{"fn": "EaseInElastic", "args": [1.0, 5]}
+{"fn": "EaseOutElastic", "args": [1.0, 5]}
+{"fn": "EaseInFluent", "args": [1.0, 0]}
+{"fn": "EaseOutFluent", "args": [1.0, 0]}
+{"fn": "EaseInBack", "args": [1.0, 0]}
+{"fn": "EaseOutBack", "args": [1.0, 0]}
+{"fn": "EaseInElastic", "args": [1.0, 0]}
+{"fn": "EaseOutElastic", "args": [1.0, 0]}
+{"fn": "EaseInFluent", "args": [1.0, -1]}
+{"fn": "EaseOutFluent", "args": [1.0, -1]}
+{"fn": "EaseInBack", "args": [1.0, -1]}
+{"fn": "EaseOutBack", "args": [1.0, -1]}
+{"fn": "EaseInElastic", "args": [1.0, -1]}
+{"fn": "EaseOutElastic", "args": [1.0, -1]}
+{"fn": "EaseInFluent", "args": [1.5, 2]}
+{"fn": "EaseOutFluent", "args": [1.5, 2]}
+{"fn": "EaseInBack", "args": [1.5, 2]}
+{"fn": "EaseOutBack", "args": [1.5, 2]}
+{"fn": "EaseInElastic", "args": [1.5, 2]}
+{"fn": "EaseOutElastic", "args": [1.5, 2]}
+{"fn": "EaseInFluent", "args": [1.5, 3]}
+{"fn": "EaseOutFluent", "args": [1.5, 3]}
+{"fn": "EaseInBack", "args": [1.5, 3]}
+{"fn": "EaseOutBack", "args": [1.5, 3]}
+{"fn": "EaseInElastic", "args": [1.5, 3]}
+{"fn": "EaseOutElastic", "args": [1.5, 3]}
+{"fn": "EaseInFluent", "args": [1.5, 4]}
+{"fn": "EaseOutFluent", "args": [1.5, 4]}
+{"fn": "EaseInBack", "args": [1.5, 4]}
+{"fn": "EaseOutBack", "args": [1.5, 4]}
+{"fn": "EaseInElastic", "args": [1.5, 4]}
+{"fn": "EaseOutElastic", "args": [1.5, 4]}
+{"fn": "EaseInFluent", "args": [1.5, 5]}
+{"fn": "EaseOutFluent", "args": [1.5, 5]}
+{"fn": "EaseInBack", "args": [1.5, 5]}
+{"fn": "EaseOutBack", "args": [1.5, 5]}
+{"fn": "EaseInElastic", "args": [1.5, 5]}
+{"fn": "EaseOutElastic", "args": [1.5, 5]}
+{"fn": "EaseInFluent", "args": [1.5, 0]}
+{"fn": "EaseOutFluent", "args": [1.5, 0]}
+{"fn": "EaseInBack", "args": [1.5, 0]}
+{"fn": "EaseOutBack", "args": [1.5, 0]}
+{"fn": "EaseInElastic", "args": [1.5, 0]}
+{"fn": "EaseOutElastic", "args": [1.5, 0]}
+{"fn": "EaseInFluent", "args": [1.5, -1]}
+{"fn": "EaseOutFluent", "args": [1.5, -1]}
+{"fn": "EaseInBack", "args": [1.5, -1]}
+{"fn": "EaseOutBack", "args": [1.5, -1]}
+{"fn": "EaseInElastic", "args": [1.5, -1]}
+{"fn": "EaseOutElastic", "args": [1.5, -1]}
+{"fn": "EaseInFluent", "args": [2.0, 2]}
+{"fn": "EaseOutFluent", "args": [2.0, 2]}
+{"fn": "EaseInBack", "args": [2.0, 2]}
+{"fn": "EaseOutBack", "args": [2.0, 2]}
+{"fn": "EaseInElastic", "args": [2.0, 2]}
+{"fn": "EaseOutElastic", "args": [2.0, 2]}
+{"fn": "EaseInFluent", "args": [2.0, 3]}
+{"fn": "EaseOutFluent", "args": [2.0, 3]}
+{"fn": "EaseInBack", "args": [2.0, 3]}
+{"fn": "EaseOutBack", "args": [2.0, 3]}
+{"fn": "EaseInElastic", "args": [2.0, 3]}
+{"fn": "EaseOutElastic", "args": [2.0, 3]}
+{"fn": "EaseInFluent", "args": [2.0, 4]}
+{"fn": "EaseOutFluent", "args": [2.0, 4]}
+{"fn": "EaseInBack", "args": [2.0, 4]}
+{"fn": "EaseOutBack", "args": [2.0, 4]}
+{"fn": "EaseInElastic", "args": [2.0, 4]}
+{"fn": "EaseOutElastic", "args": [2.0, 4]}
+{"fn": "EaseInFluent", "args": [2.0, 5]}
+{"fn": "EaseOutFluent", "args": [2.0, 5]}
+{"fn": "EaseInBack", "args": [2.0, 5]}
+{"fn": "EaseOutBack", "args": [2.0, 5]}
+{"fn": "EaseInElastic", "args": [2.0, 5]}
+{"fn": "EaseOutElastic", "args": [2.0, 5]}
+{"fn": "EaseInFluent", "args": [2.0, 0]}
+{"fn": "EaseOutFluent", "args": [2.0, 0]}
+{"fn": "EaseInBack", "args": [2.0, 0]}
+{"fn": "EaseOutBack", "args": [2.0, 0]}
+{"fn": "EaseInElastic", "args": [2.0, 0]}
+{"fn": "EaseOutElastic", "args": [2.0, 0]}
+{"fn": "EaseInFluent", "args": [2.0, -1]}
+{"fn": "EaseOutFluent", "args": [2.0, -1]}
+{"fn": "EaseInBack", "args": [2.0, -1]}
+{"fn": "EaseOutBack", "args": [2.0, -1]}
+{"fn": "EaseInElastic", "args": [2.0, -1]}
+{"fn": "EaseOutElastic", "args": [2.0, -1]}
+{"fn": "EaseInFluent", "args": [{"$num": "NaN"}, 2]}
+{"fn": "EaseOutFluent", "args": [{"$num": "NaN"}, 2]}
+{"fn": "EaseInBack", "args": [{"$num": "NaN"}, 2]}
+{"fn": "EaseOutBack", "args": [{"$num": "NaN"}, 2]}
+{"fn": "EaseInElastic", "args": [{"$num": "NaN"}, 2]}
+{"fn": "EaseOutElastic", "args": [{"$num": "NaN"}, 2]}
+{"fn": "EaseInFluent", "args": [{"$num": "NaN"}, 3]}
+{"fn": "EaseOutFluent", "args": [{"$num": "NaN"}, 3]}
+{"fn": "EaseInBack", "args": [{"$num": "NaN"}, 3]}
+{"fn": "EaseOutBack", "args": [{"$num": "NaN"}, 3]}
+{"fn": "EaseInElastic", "args": [{"$num": "NaN"}, 3]}
+{"fn": "EaseOutElastic", "args": [{"$num": "NaN"}, 3]}
+{"fn": "EaseInFluent", "args": [{"$num": "NaN"}, 4]}
+{"fn": "EaseOutFluent", "args": [{"$num": "NaN"}, 4]}
+{"fn": "EaseInBack", "args": [{"$num": "NaN"}, 4]}
+{"fn": "EaseOutBack", "args": [{"$num": "NaN"}, 4]}
+{"fn": "EaseInElastic", "args": [{"$num": "NaN"}, 4]}
+{"fn": "EaseOutElastic", "args": [{"$num": "NaN"}, 4]}
+{"fn": "EaseInFluent", "args": [{"$num": "NaN"}, 5]}
+{"fn": "EaseOutFluent", "args": [{"$num": "NaN"}, 5]}
+{"fn": "EaseInBack", "args": [{"$num": "NaN"}, 5]}
+{"fn": "EaseOutBack", "args": [{"$num": "NaN"}, 5]}
+{"fn": "EaseInElastic", "args": [{"$num": "NaN"}, 5]}
+{"fn": "EaseOutElastic", "args": [{"$num": "NaN"}, 5]}
+{"fn": "EaseInFluent", "args": [{"$num": "NaN"}, 0]}
+{"fn": "EaseOutFluent", "args": [{"$num": "NaN"}, 0]}
+{"fn": "EaseInBack", "args": [{"$num": "NaN"}, 0]}
+{"fn": "EaseOutBack", "args": [{"$num": "NaN"}, 0]}
+{"fn": "EaseInElastic", "args": [{"$num": "NaN"}, 0]}
+{"fn": "EaseOutElastic", "args": [{"$num": "NaN"}, 0]}
+{"fn": "EaseInFluent", "args": [{"$num": "NaN"}, -1]}
+{"fn": "EaseOutFluent", "args": [{"$num": "NaN"}, -1]}
+{"fn": "EaseInBack", "args": [{"$num": "NaN"}, -1]}
+{"fn": "EaseOutBack", "args": [{"$num": "NaN"}, -1]}
+{"fn": "EaseInElastic", "args": [{"$num": "NaN"}, -1]}
+{"fn": "EaseOutElastic", "args": [{"$num": "NaN"}, -1]}
+{"fn": "EaseInFluent", "args": [{"$num": "Infinity"}, 2]}
+{"fn": "EaseOutFluent", "args": [{"$num": "Infinity"}, 2]}
+{"fn": "EaseInBack", "args": [{"$num": "Infinity"}, 2]}
+{"fn": "EaseOutBack", "args": [{"$num": "Infinity"}, 2]}
+{"fn": "EaseInElastic", "args": [{"$num": "Infinity"}, 2]}
+{"fn": "EaseOutElastic", "args": [{"$num": "Infinity"}, 2]}
+{"fn": "EaseInFluent", "args": [{"$num": "Infinity"}, 3]}
+{"fn": "EaseOutFluent", "args": [{"$num": "Infinity"}, 3]}
+{"fn": "EaseInBack", "args": [{"$num": "Infinity"}, 3]}
+{"fn": "EaseOutBack", "args": [{"$num": "Infinity"}, 3]}
+{"fn": "EaseInElastic", "args": [{"$num": "Infinity"}, 3]}
+{"fn": "EaseOutElastic", "args": [{"$num": "Infinity"}, 3]}
+{"fn": "EaseInFluent", "args": [{"$num": "Infinity"}, 4]}
+{"fn": "EaseOutFluent", "args": [{"$num": "Infinity"}, 4]}
+{"fn": "EaseInBack", "args": [{"$num": "Infinity"}, 4]}
+{"fn": "EaseOutBack", "args": [{"$num": "Infinity"}, 4]}
+{"fn": "EaseInElastic", "args": [{"$num": "Infinity"}, 4]}
+{"fn": "EaseOutElastic", "args": [{"$num": "Infinity"}, 4]}
+{"fn": "EaseInFluent", "args": [{"$num": "Infinity"}, 5]}
+{"fn": "EaseOutFluent", "args": [{"$num": "Infinity"}, 5]}
+{"fn": "EaseInBack", "args": [{"$num": "Infinity"}, 5]}
+{"fn": "EaseOutBack", "args": [{"$num": "Infinity"}, 5]}
+{"fn": "EaseInElastic", "args": [{"$num": "Infinity"}, 5]}
+{"fn": "EaseOutElastic", "args": [{"$num": "Infinity"}, 5]}
+{"fn": "EaseInFluent", "args": [{"$num": "Infinity"}, 0]}
+{"fn": "EaseOutFluent", "args": [{"$num": "Infinity"}, 0]}
+{"fn": "EaseInBack", "args": [{"$num": "Infinity"}, 0]}
+{"fn": "EaseOutBack", "args": [{"$num": "Infinity"}, 0]}
+{"fn": "EaseInElastic", "args": [{"$num": "Infinity"}, 0]}
+{"fn": "EaseOutElastic", "args": [{"$num": "Infinity"}, 0]}
+{"fn": "EaseInFluent", "args": [{"$num": "Infinity"}, -1]}
+{"fn": "EaseOutFluent", "args": [{"$num": "Infinity"}, -1]}
+{"fn": "EaseInBack", "args": [{"$num": "Infinity"}, -1]}
+{"fn": "EaseOutBack", "args": [{"$num": "Infinity"}, -1]}
+{"fn": "EaseInElastic", "args": [{"$num": "Infinity"}, -1]}
+{"fn": "EaseOutElastic", "args": [{"$num": "Infinity"}, -1]}
+{"fn": "EaseInFluent", "args": [{"$num": "-Infinity"}, 2]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-Infinity"}, 2]}
+{"fn": "EaseInBack", "args": [{"$num": "-Infinity"}, 2]}
+{"fn": "EaseOutBack", "args": [{"$num": "-Infinity"}, 2]}
+{"fn": "EaseInElastic", "args": [{"$num": "-Infinity"}, 2]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-Infinity"}, 2]}
+{"fn": "EaseInFluent", "args": [{"$num": "-Infinity"}, 3]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-Infinity"}, 3]}
+{"fn": "EaseInBack", "args": [{"$num": "-Infinity"}, 3]}
+{"fn": "EaseOutBack", "args": [{"$num": "-Infinity"}, 3]}
+{"fn": "EaseInElastic", "args": [{"$num": "-Infinity"}, 3]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-Infinity"}, 3]}
+{"fn": "EaseInFluent", "args": [{"$num": "-Infinity"}, 4]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-Infinity"}, 4]}
+{"fn": "EaseInBack", "args": [{"$num": "-Infinity"}, 4]}
+{"fn": "EaseOutBack", "args": [{"$num": "-Infinity"}, 4]}
+{"fn": "EaseInElastic", "args": [{"$num": "-Infinity"}, 4]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-Infinity"}, 4]}
+{"fn": "EaseInFluent", "args": [{"$num": "-Infinity"}, 5]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-Infinity"}, 5]}
+{"fn": "EaseInBack", "args": [{"$num": "-Infinity"}, 5]}
+{"fn": "EaseOutBack", "args": [{"$num": "-Infinity"}, 5]}
+{"fn": "EaseInElastic", "args": [{"$num": "-Infinity"}, 5]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-Infinity"}, 5]}
+{"fn": "EaseInFluent", "args": [{"$num": "-Infinity"}, 0]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-Infinity"}, 0]}
+{"fn": "EaseInBack", "args": [{"$num": "-Infinity"}, 0]}
+{"fn": "EaseOutBack", "args": [{"$num": "-Infinity"}, 0]}
+{"fn": "EaseInElastic", "args": [{"$num": "-Infinity"}, 0]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-Infinity"}, 0]}
+{"fn": "EaseInFluent", "args": [{"$num": "-Infinity"}, -1]}
+{"fn": "EaseOutFluent", "args": [{"$num": "-Infinity"}, -1]}
+{"fn": "EaseInBack", "args": [{"$num": "-Infinity"}, -1]}
+{"fn": "EaseOutBack", "args": [{"$num": "-Infinity"}, -1]}
+{"fn": "EaseInElastic", "args": [{"$num": "-Infinity"}, -1]}
+{"fn": "EaseOutElastic", "args": [{"$num": "-Infinity"}, -1]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 0.0]}
+{"fn": "EaseInCar", "args": [0.0, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 0.0]}
+{"fn": "EaseInCar", "args": [0.1, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 0.0]}
+{"fn": "EaseInCar", "args": [0.25, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 0.0]}
+{"fn": "EaseInCar", "args": [0.5, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 0.0]}
+{"fn": "EaseInCar", "args": [0.75, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 0.0]}
+{"fn": "EaseInCar", "args": [0.9, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 0.0]}
+{"fn": "EaseInCar", "args": [1.0, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 0.0]}
+{"fn": "EaseInCar", "args": [-0.1, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 0.0]}
+{"fn": "EaseInCar", "args": [1.1, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 0.0]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 0.0, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 0.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 0.3]}
+{"fn": "EaseInCar", "args": [0.0, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 0.3]}
+{"fn": "EaseInCar", "args": [0.1, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 0.3]}
+{"fn": "EaseInCar", "args": [0.25, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 0.3]}
+{"fn": "EaseInCar", "args": [0.5, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 0.3]}
+{"fn": "EaseInCar", "args": [0.75, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 0.3]}
+{"fn": "EaseInCar", "args": [0.9, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 0.3]}
+{"fn": "EaseInCar", "args": [1.0, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 0.3]}
+{"fn": "EaseInCar", "args": [-0.1, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 0.3]}
+{"fn": "EaseInCar", "args": [1.1, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 0.3]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 0.3, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.0, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.1, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.25, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.5, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.75, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.9, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 0.5]}
+{"fn": "EaseInCar", "args": [1.0, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 0.5]}
+{"fn": "EaseInCar", "args": [-0.1, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 0.5]}
+{"fn": "EaseInCar", "args": [1.1, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 0.5]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 0.5, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 0.5, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 0.7]}
+{"fn": "EaseInCar", "args": [0.0, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 0.7]}
+{"fn": "EaseInCar", "args": [0.1, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 0.7]}
+{"fn": "EaseInCar", "args": [0.25, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 0.7]}
+{"fn": "EaseInCar", "args": [0.5, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 0.7]}
+{"fn": "EaseInCar", "args": [0.75, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 0.7]}
+{"fn": "EaseInCar", "args": [0.9, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 0.7]}
+{"fn": "EaseInCar", "args": [1.0, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 0.7]}
+{"fn": "EaseInCar", "args": [-0.1, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 0.7]}
+{"fn": "EaseInCar", "args": [1.1, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 0.7]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 0.7, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 1.0]}
+{"fn": "EaseInCar", "args": [0.0, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 1.0]}
+{"fn": "EaseInCar", "args": [0.1, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 1.0]}
+{"fn": "EaseInCar", "args": [0.25, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 1.0]}
+{"fn": "EaseInCar", "args": [0.5, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 1.0]}
+{"fn": "EaseInCar", "args": [0.75, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 1.0]}
+{"fn": "EaseInCar", "args": [0.9, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 1.0]}
+{"fn": "EaseInCar", "args": [1.0, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 1.0]}
+{"fn": "EaseInCar", "args": [-0.1, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 1.0]}
+{"fn": "EaseInCar", "args": [1.1, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 1.0]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 1.0, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 0.001]}
+{"fn": "EaseInCar", "args": [0.0, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 0.001]}
+{"fn": "EaseInCar", "args": [0.1, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 0.001]}
+{"fn": "EaseInCar", "args": [0.25, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 0.001]}
+{"fn": "EaseInCar", "args": [0.5, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 0.001]}
+{"fn": "EaseInCar", "args": [0.75, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 0.001]}
+{"fn": "EaseInCar", "args": [0.9, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 0.001]}
+{"fn": "EaseInCar", "args": [1.0, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 0.001]}
+{"fn": "EaseInCar", "args": [-0.1, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 0.001]}
+{"fn": "EaseInCar", "args": [1.1, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 0.001]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 0.001, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 0.001, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 0.999]}
+{"fn": "EaseInCar", "args": [0.0, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 0.999]}
+{"fn": "EaseInCar", "args": [0.1, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 0.999]}
+{"fn": "EaseInCar", "args": [0.25, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 0.999]}
+{"fn": "EaseInCar", "args": [0.5, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 0.999]}
+{"fn": "EaseInCar", "args": [0.75, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 0.999]}
+{"fn": "EaseInCar", "args": [0.9, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 0.999]}
+{"fn": "EaseInCar", "args": [1.0, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 0.999]}
+{"fn": "EaseInCar", "args": [-0.1, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 0.999]}
+{"fn": "EaseInCar", "args": [1.1, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 0.999]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 0.999, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 0.999, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, -1.0]}
+{"fn": "EaseInCar", "args": [0.0, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.0, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, -1.0]}
+{"fn": "EaseInCar", "args": [0.1, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.1, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, -1.0]}
+{"fn": "EaseInCar", "args": [0.25, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.25, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, -1.0]}
+{"fn": "EaseInCar", "args": [0.5, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.5, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, -1.0]}
+{"fn": "EaseInCar", "args": [0.75, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.75, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, -1.0]}
+{"fn": "EaseInCar", "args": [0.9, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [0.9, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, -1.0]}
+{"fn": "EaseInCar", "args": [1.0, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [1.0, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, -1.0]}
+{"fn": "EaseInCar", "args": [-0.1, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, -1.0]}
+{"fn": "EaseInCar", "args": [1.1, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [1.1, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, -1.0]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, -1.0, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, -1.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, 2.0]}
+{"fn": "EaseInCar", "args": [0.0, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [0.0, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, 2.0]}
+{"fn": "EaseInCar", "args": [0.1, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [0.1, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, 2.0]}
+{"fn": "EaseInCar", "args": [0.25, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [0.25, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, 2.0]}
+{"fn": "EaseInCar", "args": [0.5, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [0.5, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, 2.0]}
+{"fn": "EaseInCar", "args": [0.75, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [0.75, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, 2.0]}
+{"fn": "EaseInCar", "args": [0.9, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [0.9, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, 2.0]}
+{"fn": "EaseInCar", "args": [1.0, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [1.0, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, 2.0]}
+{"fn": "EaseInCar", "args": [-0.1, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, 2.0]}
+{"fn": "EaseInCar", "args": [1.1, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [1.1, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, 2.0]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, 2.0, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, 2.0, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [0.0, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [0.0, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [0.1, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [0.1, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [0.25, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [0.25, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [0.5, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [0.5, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [0.75, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [0.75, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [0.9, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [0.9, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [1.0, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [1.0, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [-0.1, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [1.1, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [1.1, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, {"$num": "NaN"}]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, {"$num": "NaN"}, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, {"$num": "NaN"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.0, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [0.0, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [0.0, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.1, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [0.1, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [0.1, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.25, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [0.25, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [0.25, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.5, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [0.5, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [0.5, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.75, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [0.75, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [0.75, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.9, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [0.9, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [0.9, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [1.0, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [1.0, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [1.0, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [-0.1, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [-0.1, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [-0.1, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [1.1, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [1.1, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [1.1, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [{"$num": "NaN"}, 3, {"$num": "Infinity"}]}
+{"fn": "EaseInCar", "args": [{"$num": "NaN"}, {"$num": "Infinity"}, 3]}
+{"fn": "EaseOutCar", "args": [{"$num": "NaN"}, {"$num": "Infinity"}, 3]}
+{"fn": "EaseInoutFluent", "args": [0.4, 2, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 2]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 2]}
+{"fn": "EaseInoutFluent", "args": [0.4, 3, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 3]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 3]}
+{"fn": "EaseInoutFluent", "args": [0.4, 4, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 4]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 4]}
+{"fn": "EaseInoutFluent", "args": [0.4, 5, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 5]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 5]}
+{"fn": "EaseInoutFluent", "args": [0.4, 0, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 0]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 0]}
+{"fn": "EaseInoutFluent", "args": [0.4, 1, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 1]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 1]}
+{"fn": "EaseInoutFluent", "args": [0.4, -1, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, -1]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, -1]}
+{"fn": "EaseInoutFluent", "args": [0.4, -2, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, -2]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, -2]}
+{"fn": "EaseInoutFluent", "args": [0.4, 7, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 7]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 7]}
+{"fn": "EaseInoutFluent", "args": [0.4, 100, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 100]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 100]}
+{"fn": "EaseInoutFluent", "args": [0.4, -100, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, -100]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, -100]}
+{"fn": "EaseInoutFluent", "args": [0.4, 1000000, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 1000000]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 1000000]}
+{"fn": "EaseInoutFluent", "args": [0.4, 2147483647, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, 2147483647]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, 2147483647]}
+{"fn": "EaseInoutFluent", "args": [0.4, -2147483648, 0.5]}
+{"fn": "EaseInCar", "args": [0.4, 0.7, -2147483648]}
+{"fn": "EaseOutCar", "args": [0.4, 0.3, -2147483648]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 0, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 1, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 2, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 100, 0.5, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, -5, 1, 10]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 1, 0, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 1, 1, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 0, 0, 0]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, {"$num": "NaN"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 1, {"$num": "NaN"}, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 1, 1, {"$num": "NaN"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, {"$num": "Infinity"}, 1, 1]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.0, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.1, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.5, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [0.9, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.0, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [-0.5, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [1.5, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "NaN"}, 1, 1, {"$num": "Infinity"}]}
+{"fn": "EaseOutFluentWithInitial", "args": [{"$num": "Infinity"}, 1, 1, {"$num": "Infinity"}]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\Desktop\\a.txt", 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\AppData\\Roaming\\file name with spaces.txt", 42]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/Documents/x.txt", 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\\\", 42]}
+{"fn": "FilterUserName", "args": ["C:/Users//", 42]}
+{"fn": "FilterUserName", "args": ["C:/Users/", 42]}
+{"fn": "FilterUserName", "args": [":/Users/abc", 42]}
+{"fn": "FilterUserName", "args": ["", 42]}
+{"fn": "FilterUserName", "args": ["plain text", 42]}
+{"fn": "FilterUserName", "args": ["c:\\users\\Alice\\x", 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\:\\Users\\Bob\\z", 42]}
+{"fn": "FilterUserName", "args": ["C:/Users/A:\\Users\\B:x", 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\用户名\\文档\\test.log", 42]}
+{"fn": "FilterUserName", "args": ["C:/Users/ユーザー/ファイル", 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\😀emoji\\f", 42]}
+{"fn": "FilterUserName", "args": [":\\Users\\aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 42]}
+{"fn": "FilterUserName", "args": ["prefix:/Users/x/suffix:/Users/y/end", 42]}
+{"fn": "FilterUserName", "args": [null, 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 42]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 42]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 35]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 35]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 0]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 0]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 65535]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 65535]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 20013]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 20013]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 57344]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 57344]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 97]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 97]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", -1]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", -1]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 65536]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 65536]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 55296]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 55296]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 57343]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 57343]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 1114111]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 1114111]}
+{"fn": "FilterUserName", "args": ["C:\\Users\\Alice\\x", 128512]}
+{"fn": "FilterUserName", "args": ["C:/Users/Bob/y", 128512]}
+{"fn": "McSkinSex", "args": ["0123456789abcdef0123456789abcdef"]}
+{"fn": "McSkinSex", "args": ["0123456789abcdef0123456789abcdeF"]}
+{"fn": "McSkinSex", "args": ["0123456789abcdef0123456789abcde0"]}
+{"fn": "McSkinSex", "args": ["0123456789abcdef0123456789abcde1"]}
+{"fn": "McSkinSex", "args": ["00000000000000000000000000000000"]}
+{"fn": "McSkinSex", "args": ["ffffffffffffffffffffffffffffffff"]}
+{"fn": "McSkinSex", "args": ["FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"]}
+{"fn": "McSkinSex", "args": ["fffffffffffffffffffffffffffffff0"]}
+{"fn": "McSkinSex", "args": ["0000000000000000000000000000000"]}
+{"fn": "McSkinSex", "args": ["000000000000000000000000000000000"]}
+{"fn": "McSkinSex", "args": [""]}
+{"fn": "McSkinSex", "args": ["zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"]}
+{"fn": "McSkinSex", "args": ["0123456g0123456g0123456g0123456g"]}
+{"fn": "McSkinSex", "args": ["0123456:0123456:0123456:0123456:"]}
+{"fn": "McSkinSex", "args": ["0123456中0123456中0123456中0123456中"]}
+{"fn": "McSkinSex", "args": ["0 234567 01234567 01234567 0123456 "]}
+{"fn": "McSkinSex", "args": [null]}

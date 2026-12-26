@@ -13,6 +13,19 @@ Rust port of `rust/vb-shim/LauncherShim.cs`, bridged with a JSON dispatcher. Gen
 - `ColorLerp` (`rust/vb-shim/LauncherShim.cs:71`)
 - `ColorRound` (`rust/vb-shim/LauncherShim.cs:78`)
 - `SearchText` (`rust/vb-shim/LauncherShim.cs:82`)
+- `EaseLinear` (`rust/vb-shim/LauncherShim.cs:117`)
+- `EaseInFluent` (`rust/vb-shim/LauncherShim.cs:121`)
+- `EaseOutFluent` (`rust/vb-shim/LauncherShim.cs:125`)
+- `EaseInoutFluent` (`rust/vb-shim/LauncherShim.cs:129`)
+- `EaseOutFluentWithInitial` (`rust/vb-shim/LauncherShim.cs:133`)
+- `EaseInBack` (`rust/vb-shim/LauncherShim.cs:139`)
+- `EaseOutBack` (`rust/vb-shim/LauncherShim.cs:143`)
+- `EaseInCar` (`rust/vb-shim/LauncherShim.cs:147`)
+- `EaseOutCar` (`rust/vb-shim/LauncherShim.cs:151`)
+- `EaseInElastic` (`rust/vb-shim/LauncherShim.cs:155`)
+- `EaseOutElastic` (`rust/vb-shim/LauncherShim.cs:159`)
+- `FilterUserName` (`rust/vb-shim/LauncherShim.cs:165`)
+- `McSkinSex` (`rust/vb-shim/LauncherShim.cs:173`)
 
 ## Loop
 

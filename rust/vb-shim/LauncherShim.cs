@@ -110,4 +110,65 @@ public static class LauncherShim
         }
         return output;
     }
+
+    // ---------------- ModAnimation.AniEase* 缓动函数 ----------------
+
+    /// <summary>VB <c>AniEaseLinear.GetValue</c>。</summary>
+    public static double EaseLinear(double t)
+        => new PCL.ModAnimation.AniEaseLinear().GetValue(t);
+
+    /// <summary>VB <c>AniEaseInFluent.GetValue</c>。</summary>
+    public static double EaseInFluent(double t, int power)
+        => new PCL.ModAnimation.AniEaseInFluent((PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseOutFluent.GetValue</c>。</summary>
+    public static double EaseOutFluent(double t, int power)
+        => new PCL.ModAnimation.AniEaseOutFluent((PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseInoutFluent.GetValue</c>。</summary>
+    public static double EaseInoutFluent(double t, int power, double middle)
+        => new PCL.ModAnimation.AniEaseInoutFluent((PCL.ModAnimation.AniEasePower)power, middle).GetValue(t);
+
+    /// <summary>VB <c>AniEaseOutFluentWithInitial.GetValue</c>。</summary>
+    public static double EaseOutFluentWithInitial(
+        double percent, double initialPixelPerSecond, double totalSecond, double totalDistance)
+        => new PCL.ModAnimation.AniEaseOutFluentWithInitial(initialPixelPerSecond, totalSecond, totalDistance)
+            .GetValue(percent);
+
+    /// <summary>VB <c>AniEaseInBack.GetValue</c>。</summary>
+    public static double EaseInBack(double t, int power)
+        => new PCL.ModAnimation.AniEaseInBack((PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseOutBack.GetValue</c>。</summary>
+    public static double EaseOutBack(double t, int power)
+        => new PCL.ModAnimation.AniEaseOutBack((PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseInCar.GetValue</c>。</summary>
+    public static double EaseInCar(double t, double middle, int power)
+        => new PCL.ModAnimation.AniEaseInCar(middle, (PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseOutCar.GetValue</c>。</summary>
+    public static double EaseOutCar(double t, double middle, int power)
+        => new PCL.ModAnimation.AniEaseOutCar(middle, (PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseInElastic.GetValue</c>。</summary>
+    public static double EaseInElastic(double t, int power)
+        => new PCL.ModAnimation.AniEaseInElastic((PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    /// <summary>VB <c>AniEaseOutElastic.GetValue</c>。</summary>
+    public static double EaseOutElastic(double t, int power)
+        => new PCL.ModAnimation.AniEaseOutElastic((PCL.ModAnimation.AniEasePower)power).GetValue(t);
+
+    // ---------------- ModMinecraft 纯字符串函数 ----------------
+
+    /// <summary>VB <c>ModMinecraft.FilterUserName</c>：把 Windows 用户目录段替换为指定字符。</summary>
+    public static string FilterUserName(string raw, int filterCode)
+    {
+        if (filterCode < 0 || filterCode > 0xFFFF || (filterCode >= 0xD800 && filterCode <= 0xDFFF))
+            throw new ArgumentOutOfRangeException(nameof(filterCode));
+        return PCL.ModMinecraft.FilterUserName(raw, (char)filterCode);
+    }
+
+    /// <summary>VB <c>ModMinecraft.McSkinSex</c>：按 UUID 推导 Steve / Alex。</summary>
+    public static string McSkinSex(string uuid) => PCL.ModMinecraft.McSkinSex(uuid);
 }

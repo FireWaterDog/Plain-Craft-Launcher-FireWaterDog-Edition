@@ -341,6 +341,391 @@
       "uses_instanceof": false,
       "native_return": "SearchResultDto[]",
       "prototype": "PclVbShim.LauncherShim.SearchText(SearchEntryDto[] entries, string query, int maxBlurCount, double minBlurSimilarity)"
+    },
+    {
+      "name": "EaseLinear",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 117,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseLinear(double t)"
+    },
+    {
+      "name": "EaseInFluent",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 121,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseInFluent(double t, int power)"
+    },
+    {
+      "name": "EaseOutFluent",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 125,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseOutFluent(double t, int power)"
+    },
+    {
+      "name": "EaseInoutFluent",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 129,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "middle",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseInoutFluent(double t, int power, double middle)"
+    },
+    {
+      "name": "EaseOutFluentWithInitial",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 133,
+      "params": [
+        {
+          "name": "percent",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "initialPixelPerSecond",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "totalSecond",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "totalDistance",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseOutFluentWithInitial(double percent, double initialPixelPerSecond, double totalSecond, double totalDistance)"
+    },
+    {
+      "name": "EaseInBack",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 139,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseInBack(double t, int power)"
+    },
+    {
+      "name": "EaseOutBack",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 143,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseOutBack(double t, int power)"
+    },
+    {
+      "name": "EaseInCar",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 147,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "middle",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseInCar(double t, double middle, int power)"
+    },
+    {
+      "name": "EaseOutCar",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 151,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "middle",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseOutCar(double t, double middle, int power)"
+    },
+    {
+      "name": "EaseInElastic",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 155,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseInElastic(double t, int power)"
+    },
+    {
+      "name": "EaseOutElastic",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 159,
+      "params": [
+        {
+          "name": "t",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "power",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.EaseOutElastic(double t, int power)"
+    },
+    {
+      "name": "FilterUserName",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 165,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "filterCode",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.FilterUserName(string raw, int filterCode)"
+    },
+    {
+      "name": "McSkinSex",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 173,
+      "params": [
+        {
+          "name": "uuid",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.McSkinSex(string uuid)"
     }
   ],
   "classes": [],

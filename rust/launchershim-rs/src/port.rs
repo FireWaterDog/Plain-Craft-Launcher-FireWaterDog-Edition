@@ -383,14 +383,14 @@ fn hue(v1: f64, v2: f64, mut vh: f64) -> f64 {
     if vh > 1.0 {
         vh -= 1.0;
     }
-    let hue_low = 0.16667; // recorded-literal: VB ModBase.vb Hue threshold
+    let hue_low = 0.16667;
     if vh < hue_low {
         return v1 + (v2 - v1) * 6.0 * vh;
     }
     if vh < 0.5 {
         return v2;
     }
-    let hue_high = 0.66667; // recorded-literal: VB ModBase.vb Hue threshold
+    let hue_high = 0.66667;
     if vh < hue_high {
         return v1 + (v2 - v1) * (4.0 - vh * 6.0);
     }
@@ -837,4 +837,252 @@ pub fn search_text(
         }
     }
     Ok(result)
+}
+
+// ---------------------------------------------------------------------------
+// ModAnimation.AniEase* 缓动函数
+// ---------------------------------------------------------------------------
+
+fn err_null_ref() -> String {
+    "System.NullReferenceException: Object reference not set to an instance of an object."
+        .to_string()
+}
+
+/// C# `MathUtils.Clamp<T>`（`value.CompareTo(min)`）：NaN 的 CompareTo 恒为 -1，会被夹到下界。
+fn clamp01(t: f64) -> f64 {
+    if t.is_nan() || t < 0.0 {
+        0.0
+    } else if t > 1.0 {
+        1.0
+    } else {
+        t
+    }
+}
+
+fn ease_in_fluent_value(t: f64, power: f64) -> f64 {
+    clamp01(t).powf(power)
+}
+
+fn ease_out_fluent_value(t: f64, power: f64) -> f64 {
+    1.0 - clamp01(1.0 - t).powf(power)
+}
+
+fn ease_back_power(power: i64) -> f64 {
+    3.0 - (power as f64) * 0.5
+}
+
+fn ease_in_back_value(t: f64, back_power: f64) -> f64 {
+    let tc = clamp01(t);
+    tc.powf(back_power) * (1.5 * std::f64::consts::PI * (1.0 - tc)).cos()
+}
+
+fn ease_out_back_value(t: f64, back_power: f64) -> f64 {
+    let tc = clamp01(t);
+    1.0 - (1.0 - tc).powf(back_power) * (1.5 * std::f64::consts::PI * tc).cos()
+}
+
+fn ease_inout_value(
+    t: f64,
+    middle: f64,
+    ease_in: impl Fn(f64) -> f64,
+    ease_out: impl Fn(f64) -> f64,
+) -> f64 {
+    if t < middle {
+        middle * ease_in(t / middle)
+    } else {
+        (1.0 - middle) * ease_out((t - middle) / (1.0 - middle)) + middle
+    }
+}
+
+fn elastic_power(power: i64) -> Result<i32, String> {
+    let p = i32::try_from(power).map_err(|_| err_overflow())?;
+    p.checked_add(4).ok_or_else(err_overflow)
+}
+
+/// Port of `EaseLinear` (`rust/vb-shim/LauncherShim.cs:117`).
+pub fn ease_linear(t: f64) -> Result<f64, String> {
+    Ok(clamp01(t))
+}
+
+/// Port of `EaseInFluent` (`rust/vb-shim/LauncherShim.cs:121`).
+pub fn ease_in_fluent(t: f64, power: i64) -> Result<f64, String> {
+    Ok(ease_in_fluent_value(t, power as f64))
+}
+
+/// Port of `EaseOutFluent` (`rust/vb-shim/LauncherShim.cs:125`).
+pub fn ease_out_fluent(t: f64, power: i64) -> Result<f64, String> {
+    Ok(ease_out_fluent_value(t, power as f64))
+}
+
+/// Port of `EaseInoutFluent` (`rust/vb-shim/LauncherShim.cs:129`).
+pub fn ease_inout_fluent(t: f64, power: i64, middle: f64) -> Result<f64, String> {
+    let p = power as f64;
+    Ok(ease_inout_value(
+        t,
+        middle,
+        |x| ease_in_fluent_value(x, p),
+        |x| ease_out_fluent_value(x, p),
+    ))
+}
+
+/// Port of `EaseOutFluentWithInitial` (`rust/vb-shim/LauncherShim.cs:133`).
+pub fn ease_out_fluent_with_initial(
+    percent: f64,
+    initial_pixel_per_second: f64,
+    total_second: f64,
+    total_distance: f64,
+) -> Result<f64, String> {
+    let v0_norm = initial_pixel_per_second * total_second / total_distance;
+    let mut alpha = v0_norm - 1.0;
+    if alpha < 0.0 {
+        alpha = 0.0;
+    }
+    let p = clamp01(percent);
+    if alpha == 0.0 {
+        return Ok(p);
+    }
+    Ok((alpha + 1.0) * p / (1.0 + alpha * p))
+}
+
+/// Port of `EaseInBack` (`rust/vb-shim/LauncherShim.cs:139`).
+pub fn ease_in_back(t: f64, power: i64) -> Result<f64, String> {
+    Ok(ease_in_back_value(t, ease_back_power(power)))
+}
+
+/// Port of `EaseOutBack` (`rust/vb-shim/LauncherShim.cs:143`).
+pub fn ease_out_back(t: f64, power: i64) -> Result<f64, String> {
+    Ok(ease_out_back_value(t, ease_back_power(power)))
+}
+
+/// Port of `EaseInCar` (`rust/vb-shim/LauncherShim.cs:147`).
+pub fn ease_in_car(t: f64, middle: f64, power: i64) -> Result<f64, String> {
+    let back_power = ease_back_power(power);
+    let p = power as f64;
+    Ok(ease_inout_value(
+        t,
+        middle,
+        |x| ease_in_back_value(x, back_power),
+        |x| ease_out_fluent_value(x, p),
+    ))
+}
+
+/// Port of `EaseOutCar` (`rust/vb-shim/LauncherShim.cs:151`).
+pub fn ease_out_car(t: f64, middle: f64, power: i64) -> Result<f64, String> {
+    let back_power = ease_back_power(power);
+    let p = power as f64;
+    Ok(ease_inout_value(
+        t,
+        middle,
+        |x| ease_in_fluent_value(x, p),
+        |x| ease_out_back_value(x, back_power),
+    ))
+}
+
+/// Port of `EaseInElastic` (`rust/vb-shim/LauncherShim.cs:155`).
+pub fn ease_in_elastic(t: f64, power: i64) -> Result<f64, String> {
+    let p = elastic_power(power)?;
+    let tc = clamp01(t);
+    let exponent = ((p - 1) as f64) * 0.25;
+    let angle = ((p as f64) - 3.5) * std::f64::consts::PI * (1.0 - tc).powf(1.5);
+    Ok(tc.powf(exponent) * angle.cos())
+}
+
+/// Port of `EaseOutElastic` (`rust/vb-shim/LauncherShim.cs:159`).
+pub fn ease_out_elastic(t: f64, power: i64) -> Result<f64, String> {
+    let p = elastic_power(power)?;
+    let t2 = 1.0 - clamp01(t);
+    let exponent = ((p - 1) as f64) * 0.25;
+    let angle = ((p as f64) - 3.5) * std::f64::consts::PI * (1.0 - t2).powf(1.5);
+    Ok(1.0 - t2.powf(exponent) * angle.cos())
+}
+
+// ---------------------------------------------------------------------------
+// ModMinecraft 纯字符串函数
+// ---------------------------------------------------------------------------
+
+fn contains_utf16(haystack: &[u16], needle: &str) -> bool {
+    let needle: Vec<u16> = needle.encode_utf16().collect();
+    if needle.is_empty() {
+        return true;
+    }
+    haystack
+        .windows(needle.len())
+        .any(|w| w == needle.as_slice())
+}
+
+/// VB `Regex.Replace(raw, "(?<=<prefix>)[^<stop>]+", New String(filterChar, Token.Length))`。
+fn replace_user_segment(units: &[u16], prefix: &str, stop: u16, filter: u16) -> Vec<u16> {
+    let prefix_units: Vec<u16> = prefix.encode_utf16().collect();
+    let mut out = Vec::with_capacity(units.len());
+    let mut i = 0usize;
+    while i < units.len() {
+        if i + prefix_units.len() <= units.len()
+            && units[i..i + prefix_units.len()] == prefix_units[..]
+        {
+            out.extend_from_slice(&units[i..i + prefix_units.len()]);
+            let k = i + prefix_units.len();
+            let mut j = k;
+            while j < units.len() && units[j] != stop {
+                j += 1;
+            }
+            let run = j - k;
+            if run > 0 {
+                for _ in 0..run {
+                    out.push(filter);
+                }
+                i = j;
+            } else {
+                i = k;
+            }
+        } else {
+            out.push(units[i]);
+            i += 1;
+        }
+    }
+    out
+}
+
+/// Port of `FilterUserName` (`rust/vb-shim/LauncherShim.cs:165`).
+pub fn filter_user_name(raw: Option<String>, filter_code: i64) -> Result<String, String> {
+    if !(0..=0xFFFF).contains(&filter_code) || (0xD800..=0xDFFF).contains(&filter_code) {
+        return Err("System.ArgumentOutOfRangeException: filterCode".to_string());
+    }
+    let raw = raw.ok_or_else(err_null_ref)?;
+    let units: Vec<u16> = raw.encode_utf16().collect();
+    let filter = filter_code as u16;
+    let mut current = units;
+    for (prefix, stop) in [(":\\Users\\", b'\\' as u16), (":/Users/", b'/' as u16)] {
+        if contains_utf16(&current, prefix) {
+            current = replace_user_segment(&current, prefix, stop, filter);
+        }
+    }
+    String::from_utf16(&current).map_err(|e| e.to_string())
+}
+
+/// Port of `McSkinSex` (`rust/vb-shim/LauncherShim.cs:173`).
+pub fn mc_skin_sex(uuid: Option<String>) -> Result<String, String> {
+    let uuid = uuid.ok_or_else(err_null_ref)?;
+    let units: Vec<u16> = uuid.encode_utf16().collect();
+    if units.len() != 32 {
+        return Ok("Steve".to_string());
+    }
+    let hex_at = |idx: usize| -> Result<i32, String> {
+        match units[idx] {
+            48..=57 => Ok((units[idx] - 48) as i32),
+            65..=70 => Ok((units[idx] - 55) as i32),
+            97..=102 => Ok((units[idx] - 87) as i32),
+            _ => {
+                Err("System.FormatException: Input string was not in a correct format.".to_string())
+            }
+        }
+    };
+    let a = hex_at(7)?;
+    let b = hex_at(15)?;
+    let c = hex_at(23)?;
+    let d = hex_at(31)?;
+    Ok(if (a ^ b ^ c ^ d) % 2 != 0 {
+        "Alex".to_string()
+    } else {
+        "Steve".to_string()
+    })
 }

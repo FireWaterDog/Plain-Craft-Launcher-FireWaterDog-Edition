@@ -120,6 +120,63 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
                 port::search_text(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?, num(args, 3)?)?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "EaseLinear" => {
+            let out = port::ease_linear(num(args, 0)?)?;
+            Ok(out_num(out))
+        }
+        "EaseInFluent" => {
+            let out = port::ease_in_fluent(num(args, 0)?, arg(args, 1)?)?;
+            Ok(out_num(out))
+        }
+        "EaseOutFluent" => {
+            let out = port::ease_out_fluent(num(args, 0)?, arg(args, 1)?)?;
+            Ok(out_num(out))
+        }
+        "EaseInoutFluent" => {
+            let out = port::ease_inout_fluent(num(args, 0)?, arg(args, 1)?, num(args, 2)?)?;
+            Ok(out_num(out))
+        }
+        "EaseOutFluentWithInitial" => {
+            let out = port::ease_out_fluent_with_initial(
+                num(args, 0)?,
+                num(args, 1)?,
+                num(args, 2)?,
+                num(args, 3)?,
+            )?;
+            Ok(out_num(out))
+        }
+        "EaseInBack" => {
+            let out = port::ease_in_back(num(args, 0)?, arg(args, 1)?)?;
+            Ok(out_num(out))
+        }
+        "EaseOutBack" => {
+            let out = port::ease_out_back(num(args, 0)?, arg(args, 1)?)?;
+            Ok(out_num(out))
+        }
+        "EaseInCar" => {
+            let out = port::ease_in_car(num(args, 0)?, num(args, 1)?, arg(args, 2)?)?;
+            Ok(out_num(out))
+        }
+        "EaseOutCar" => {
+            let out = port::ease_out_car(num(args, 0)?, num(args, 1)?, arg(args, 2)?)?;
+            Ok(out_num(out))
+        }
+        "EaseInElastic" => {
+            let out = port::ease_in_elastic(num(args, 0)?, arg(args, 1)?)?;
+            Ok(out_num(out))
+        }
+        "EaseOutElastic" => {
+            let out = port::ease_out_elastic(num(args, 0)?, arg(args, 1)?)?;
+            Ok(out_num(out))
+        }
+        "FilterUserName" => {
+            let out = port::filter_user_name(arg(args, 0)?, arg(args, 1)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "McSkinSex" => {
+            let out = port::mc_skin_sex(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }
