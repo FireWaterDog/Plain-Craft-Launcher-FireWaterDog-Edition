@@ -1,0 +1,138 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "PCLCS/Minecraft/",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "minecraft-rs",
+  "exports": [
+    {
+      "name": "CompareVersion",
+      "file": "PCLCS/Minecraft/MCUtils.cs",
+      "line": 12,
+      "params": [
+        {
+          "name": "left",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "right",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int",
+      "prototype": "PCLCS.McUtils.CompareVersion(string left, string right)"
+    },
+    {
+      "name": "CompareVersionGE",
+      "file": "PCLCS/Minecraft/MCUtils.cs",
+      "line": 45,
+      "params": [
+        {
+          "name": "left",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "right",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "PCLCS.McUtils.CompareVersionGE(string left, string right)"
+    },
+    {
+      "name": "IsStandardFormat",
+      "file": "PCLCS/Minecraft/McVersion.cs",
+      "line": 234,
+      "params": [
+        {
+          "name": "version",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "string?"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "PCLCS.McVersion.IsStandardFormat(string? version)"
+    },
+    {
+      "name": "VersionToDrop",
+      "file": "PCLCS/Minecraft/McVersion.cs",
+      "line": 244,
+      "params": [
+        {
+          "name": "vanillaName",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "string?"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int",
+      "prototype": "PCLCS.McVersion.VersionToDrop(string? vanillaName)"
+    },
+    {
+      "name": "DropToVersion",
+      "file": "PCLCS/Minecraft/McVersion.cs",
+      "line": 253,
+      "params": [
+        {
+          "name": "drop",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PCLCS.McVersion.DropToVersion(int drop)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "NameToVersion",
+      "file": "PCLCS/Minecraft/McVersion.cs",
+      "line": 266,
+      "reason": "uses the type `Version`"
+    }
+  ]
+}
