@@ -1,0 +1,948 @@
+{"fn": "ContainsIgnoreCase", "args": ["", ""]}
+{"fn": "ContainsIgnoreCase", "args": ["abc", "b"]}
+{"fn": "ContainsIgnoreCase", "args": ["ABC", "bc"]}
+{"fn": "ContainsIgnoreCase", "args": ["abc", "BC"]}
+{"fn": "ContainsIgnoreCase", "args": ["abc", ""]}
+{"fn": "ContainsIgnoreCase", "args": ["", "a"]}
+{"fn": "ContainsIgnoreCase", "args": ["İstanbul", "istanbul"]}
+{"fn": "ContainsIgnoreCase", "args": ["İstanbul", "İSTANBUL"]}
+{"fn": "ContainsIgnoreCase", "args": ["istanbul", "ISTANBUL"]}
+{"fn": "ContainsIgnoreCase", "args": ["straße", "STRASSE"]}
+{"fn": "ContainsIgnoreCase", "args": ["STRASSE", "straße"]}
+{"fn": "ContainsIgnoreCase", "args": ["ß", "SS"]}
+{"fn": "ContainsIgnoreCase", "args": ["Σοφία", "σοφία"]}
+{"fn": "ContainsIgnoreCase", "args": ["ΣΟΦΊΑ", "σοφία"]}
+{"fn": "ContainsIgnoreCase", "args": ["σοφία", "ΣΟΦΊΑ"]}
+{"fn": "ContainsIgnoreCase", "args": ["ς", "σ"]}
+{"fn": "ContainsIgnoreCase", "args": ["σ", "ς"]}
+{"fn": "ContainsIgnoreCase", "args": ["µ", "μ"]}
+{"fn": "ContainsIgnoreCase", "args": ["𐐀𐐁", "𐐨𐐩"]}
+{"fn": "ContainsIgnoreCase", "args": ["😀abc😀", "ABC"]}
+{"fn": "ContainsIgnoreCase", "args": ["a😀b😀c", "😀B"]}
+{"fn": "ContainsIgnoreCase", "args": ["中文测试", "测试"]}
+{"fn": "ContainsIgnoreCase", "args": ["中文ABC", "abc"]}
+{"fn": "ContainsIgnoreCase", "args": ["İ", "i"]}
+{"fn": "ContainsIgnoreCase", "args": ["i", "İ"]}
+{"fn": "ContainsIgnoreCase", "args": ["I", "ı"]}
+{"fn": "ContainsIgnoreCase", "args": ["ı", "I"]}
+{"fn": "ContainsIgnoreCase", "args": ["ſ", "S"]}
+{"fn": "ContainsIgnoreCase", "args": ["S", "ſ"]}
+{"fn": "ContainsIgnoreCase", "args": ["ﬁ", "FI"]}
+{"fn": "ContainsIgnoreCase", "args": ["FI", "ﬁ"]}
+{"fn": "ContainsIgnoreCase", "args": ["  a b  ", "A B"]}
+{"fn": "ContainsIgnoreCase", "args": ["\t\n", "\t"]}
+{"fn": "ContainsIgnoreCase", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxyz", "YZ"]}
+{"fn": "Lower", "args": [""]}
+{"fn": "Upper", "args": [""]}
+{"fn": "Lower", "args": ["abcXYZ"]}
+{"fn": "Upper", "args": ["abcXYZ"]}
+{"fn": "Lower", "args": ["İstanbul"]}
+{"fn": "Upper", "args": ["İstanbul"]}
+{"fn": "Lower", "args": ["Iİıi"]}
+{"fn": "Upper", "args": ["Iİıi"]}
+{"fn": "Lower", "args": ["ßẞstraße"]}
+{"fn": "Upper", "args": ["ßẞstraße"]}
+{"fn": "Lower", "args": ["ΣΊΣΥΦΟΣ σς"]}
+{"fn": "Upper", "args": ["ΣΊΣΥΦΟΣ σς"]}
+{"fn": "Lower", "args": ["µμ"]}
+{"fn": "Upper", "args": ["µμ"]}
+{"fn": "Lower", "args": ["𐐀𐐨"]}
+{"fn": "Upper", "args": ["𐐀𐐨"]}
+{"fn": "Lower", "args": ["😀AbC"]}
+{"fn": "Upper", "args": ["😀AbC"]}
+{"fn": "Lower", "args": ["ǅǄǆ"]}
+{"fn": "Upper", "args": ["ǅǄǆ"]}
+{"fn": "Lower", "args": ["ﬁﬂ"]}
+{"fn": "Upper", "args": ["ﬁﬂ"]}
+{"fn": "Lower", "args": ["①Ⓐ"]}
+{"fn": "Upper", "args": ["①Ⓐ"]}
+{"fn": "Lower", "args": ["ǰ"]}
+{"fn": "Upper", "args": ["ǰ"]}
+{"fn": "Lower", "args": ["ÀÉÎÕÜ"]}
+{"fn": "Upper", "args": ["ÀÉÎÕÜ"]}
+{"fn": "Lower", "args": ["àéîõü"]}
+{"fn": "Upper", "args": ["àéîõü"]}
+{"fn": "Lower", "args": ["中文"]}
+{"fn": "Upper", "args": ["中文"]}
+{"fn": "Lower", "args": ["\t\n !@#"]}
+{"fn": "Upper", "args": ["\t\n !@#"]}
+{"fn": "Lower", "args": ["ΟΣ"]}
+{"fn": "Upper", "args": ["ΟΣ"]}
+{"fn": "Lower", "args": ["ΟΣΑ"]}
+{"fn": "Upper", "args": ["ΟΣΑ"]}
+{"fn": "Lower", "args": ["ΑΣ"]}
+{"fn": "Upper", "args": ["ΑΣ"]}
+{"fn": "Lower", "args": ["ΑΣΑ"]}
+{"fn": "Upper", "args": ["ΑΣΑ"]}
+{"fn": "Lower", "args": ["KKk"]}
+{"fn": "Upper", "args": ["KKk"]}
+{"fn": "Lower", "args": ["ſ"]}
+{"fn": "Upper", "args": ["ſ"]}
+{"fn": "Lower", "args": ["ı"]}
+{"fn": "Upper", "args": ["ı"]}
+{"fn": "Lower", "args": ["ǅ"]}
+{"fn": "Upper", "args": ["ǅ"]}
+{"fn": "Lower", "args": ["ᾀᾈ"]}
+{"fn": "Upper", "args": ["ᾀᾈ"]}
+{"fn": "Lower", "args": ["ᾳ"]}
+{"fn": "Upper", "args": ["ᾳ"]}
+{"fn": "Lower", "args": ["ῳ"]}
+{"fn": "Upper", "args": ["ῳ"]}
+{"fn": "Lower", "args": ["ῼ"]}
+{"fn": "Upper", "args": ["ῼ"]}
+{"fn": "SplitLines", "args": ["", false]}
+{"fn": "SplitLines", "args": ["", true]}
+{"fn": "SplitLines", "args": ["a", false]}
+{"fn": "SplitLines", "args": ["a", true]}
+{"fn": "SplitLines", "args": ["a\nb", false]}
+{"fn": "SplitLines", "args": ["a\nb", true]}
+{"fn": "SplitLines", "args": ["a\r\nb", false]}
+{"fn": "SplitLines", "args": ["a\r\nb", true]}
+{"fn": "SplitLines", "args": ["a\rb", false]}
+{"fn": "SplitLines", "args": ["a\rb", true]}
+{"fn": "SplitLines", "args": ["a\fb", false]}
+{"fn": "SplitLines", "args": ["a\fb", true]}
+{"fn": "SplitLines", "args": ["ab", false]}
+{"fn": "SplitLines", "args": ["ab", true]}
+{"fn": "SplitLines", "args": ["a b", false]}
+{"fn": "SplitLines", "args": ["a b", true]}
+{"fn": "SplitLines", "args": ["a b", false]}
+{"fn": "SplitLines", "args": ["a b", true]}
+{"fn": "SplitLines", "args": ["a\r\nb\r\nc", false]}
+{"fn": "SplitLines", "args": ["a\r\nb\r\nc", true]}
+{"fn": "SplitLines", "args": ["a\n\rb", false]}
+{"fn": "SplitLines", "args": ["a\n\rb", true]}
+{"fn": "SplitLines", "args": ["a\r\r\nb", false]}
+{"fn": "SplitLines", "args": ["a\r\r\nb", true]}
+{"fn": "SplitLines", "args": ["\n", false]}
+{"fn": "SplitLines", "args": ["\n", true]}
+{"fn": "SplitLines", "args": ["\r\n", false]}
+{"fn": "SplitLines", "args": ["\r\n", true]}
+{"fn": "SplitLines", "args": ["\n\n", false]}
+{"fn": "SplitLines", "args": ["\n\n", true]}
+{"fn": "SplitLines", "args": ["\r\n\r\n", false]}
+{"fn": "SplitLines", "args": ["\r\n\r\n", true]}
+{"fn": "SplitLines", "args": ["a\n\nb\n", false]}
+{"fn": "SplitLines", "args": ["a\n\nb\n", true]}
+{"fn": "SplitLines", "args": ["\na\n", false]}
+{"fn": "SplitLines", "args": ["\na\n", true]}
+{"fn": "SplitLines", "args": ["line1\r\nline2\nline3\rline4\f  end", false]}
+{"fn": "SplitLines", "args": ["line1\r\nline2\nline3\rline4\f  end", true]}
+{"fn": "SplitLines", "args": ["😀\n𐐀\r\n中文", false]}
+{"fn": "SplitLines", "args": ["😀\n𐐀\r\n中文", true]}
+{"fn": "SplitLines", "args": ["a\r\n\r\n\rb", false]}
+{"fn": "SplitLines", "args": ["a\r\n\r\n\rb", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "/", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "/", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "/", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "/", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "/", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "/", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "/", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "/", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "-", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "-", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "-", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "-", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "-", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "-", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "-", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "-", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "-", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "-", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "-", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "-", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "-", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "-", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "-", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "-", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "-", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "-", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "2024", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "2024", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "2024", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "2024", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "2024", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "2024", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "2024", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "2024", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "2024", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "2024", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "2024", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "2024", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "2024", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "2024", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "2024", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "2024", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "2024", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "2024", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "08", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "08", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "08", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "08", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "08", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "08", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "08", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "08", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "08", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "08", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "08", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "08", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "08", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "08", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "08", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "08", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "08", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "08", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "abc", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "abc", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "abc", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "abc", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "abc", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "abc", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "abc", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "abc", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "abc", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "abc", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "abc", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "abc", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "abc", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "abc", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "abc", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "abc", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "abc", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "abc", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "ABC", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "ABC", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "ABC", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "ABC", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "ABC", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "ABC", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "ABC", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "ABC", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "123", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "123", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "123", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "123", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "123", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "123", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "123", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "123", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "123", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "123", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "123", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "123", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "123", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "123", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "123", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "123", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "123", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "123", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "x", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "x", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "x", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "x", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "x", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "x", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "x", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "x", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "x", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "x", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "x", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "x", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "x", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "x", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "x", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "x", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "x", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "x", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "/abc", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "/abc", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "/abc", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "/abc", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/abc", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "/abc", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/abc", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/abc", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "/abc", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "/abc", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "/abc", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "/abc", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "/abc", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/abc", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "/abc", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/abc", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/abc", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "/abc", true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "ABC-123", false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "ABC-123", false]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "ABC-123", false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "ABC-123", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC-123", "/", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "ABC-123", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC-123", "ABC", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC-123", "", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "ABC-123", false]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", "ABC-123", true]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", "ABC-123", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", "ABC-123", true]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", "ABC-123", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC-123", "/", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "ABC-123", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC-123", "ABC", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "ABC-123", "", true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "", "ABC-123", true]}
+{"fn": "AfterFirst", "args": ["2024/11-08/abc-ABC-123", null, false]}
+{"fn": "AfterLast", "args": ["2024/11-08/abc-ABC-123", null, true]}
+{"fn": "BeforeFirst", "args": ["2024/11-08/abc-ABC-123", null, false]}
+{"fn": "BeforeLast", "args": ["2024/11-08/abc-ABC-123", null, true]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", null, null, false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", ":", "?", false]}
+{"fn": "Between", "args": ["2024/11-08/abc-ABC-123", "/", "notfound", false]}
+{"fn": "AfterFirst", "args": ["abc", "abc", false]}
+{"fn": "AfterLast", "args": ["abc", "abc", false]}
+{"fn": "BeforeFirst", "args": ["abc", "abc", false]}
+{"fn": "BeforeLast", "args": ["abc", "abc", false]}
+{"fn": "BeforeFirst", "args": ["abc", "ABC", false]}
+{"fn": "BeforeFirst", "args": ["abc", "ABC", true]}
+{"fn": "AfterFirst", "args": ["abcABC", "ABC", true]}
+{"fn": "AfterLast", "args": ["abcABCabc", "abc", true]}
+{"fn": "BeforeLast", "args": ["----", "-", false]}
+{"fn": "AfterLast", "args": ["----", "-", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "😀", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "😀", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "😀", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "-", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "-", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "é", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "é", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "é", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "ß", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "ß", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "ß", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "Σ", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "Σ", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "Σ", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "İ", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "İ", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "İ", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "istanbul", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "istanbul", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "istanbul", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "END", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "END", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "END", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "éß", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "éß", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "éß", true]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", false]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", false]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", false]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", "-", false]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "𐐀", false]}
+{"fn": "BeforeFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", true]}
+{"fn": "BeforeLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", true]}
+{"fn": "AfterFirst", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", true]}
+{"fn": "AfterLast", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "𐐀", "-", true]}
+{"fn": "Between", "args": ["😀𐐀éßΣİstanbul-😀-end", "-", "𐐀", true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/", "-"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/", "-"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["/", "-"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/", "-"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/", "-"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/", "-"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["/", "-"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["-", "/"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["-", "/"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["-", "/"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["-", "/"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["-", "/"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["-", "/"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["-", "/"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["", "/", null, "-"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["", "/", null, "-"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["", "/", null, "-"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["", "/", null, "-"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["", "/", null, "-"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["", "/", null, "-"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["", "/", null, "-"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", null, false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", null, false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", null, false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", null, false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", null, false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", null, false]}
+{"fn": "BeforeFirstOfAny", "args": ["", null, false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", null, true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", null, true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", null, true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", null, true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", null, true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", null, true]}
+{"fn": "BeforeFirstOfAny", "args": ["", null, true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", [], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", [], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", [], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", [], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", [], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", [], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [""], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", [""], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [""], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", [""], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [""], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [""], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", [""], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [""], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", [""], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [""], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", [""], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [""], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [""], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", [""], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [null], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", [null], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [null], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", [null], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [null], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [null], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", [null], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [null], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", [null], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", [null], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", [null], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [null], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", [null], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", [null], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["abc", "ABC", "123"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["abc", "ABC", "123"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["abc", "ABC", "123"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["abc", "ABC", "123"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["abc", "ABC", "123"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["abc", "ABC", "123"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["abc", "ABC", "123"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["ABC", "abc"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["ABC", "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["ABC", "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["ABC", "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["ABC", "abc"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["ABC", "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["ABC", "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["z", "y", "x"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["z", "y", "x"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["z", "y", "x"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["z", "y", "x"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["z", "y", "x"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["z", "y", "x"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["z", "y", "x"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/abc", "abc"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/abc", "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["/abc", "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["/abc", "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/abc", "abc"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["/abc", "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["/abc", "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["08", "11", "2024"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["08", "11", "2024"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["08", "11", "2024"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["08", "11", "2024"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["08", "11", "2024"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["08", "11", "2024"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["08", "11", "2024"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["😀", "𐐀"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["😀", "𐐀"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["😀", "𐐀"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["😀", "𐐀"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["😀", "𐐀"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["😀", "𐐀"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["😀", "𐐀"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], false]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], false]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], false]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["not", null, "abc"], false]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["not", null, "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["not", null, "abc"], false]}
+{"fn": "BeforeFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], true]}
+{"fn": "BeforeLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], true]}
+{"fn": "AfterFirstOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], true]}
+{"fn": "AfterLastOfAny", "args": ["2024/11-08/abc-ABC-123", ["not", null, "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["not", null, "abc"], true]}
+{"fn": "AfterLastOfAny", "args": ["😀𐐀éßΣİstanbul-😀-end", ["not", null, "abc"], true]}
+{"fn": "BeforeFirstOfAny", "args": ["", ["not", null, "abc"], true]}
+{"fn": "Between", "args": ["a<b>c", "<", ">", false]}
+{"fn": "Between", "args": ["a<b>c", "<", ">", true]}
+{"fn": "Between", "args": ["a<b>c<b>d", "<", ">", false]}
+{"fn": "Between", "args": ["a<b>c<b>d", "<", ">", true]}
+{"fn": "Between", "args": ["<b>c", "<", ">", false]}
+{"fn": "Between", "args": ["<b>c", "<", ">", true]}
+{"fn": "Between", "args": ["a<b", "<", ">", false]}
+{"fn": "Between", "args": ["a<b", "<", ">", true]}
+{"fn": "Between", "args": ["abc", "x", "y", false]}
+{"fn": "Between", "args": ["abc", "x", "y", true]}
+{"fn": "Between", "args": ["a[b]c[d]e", "[", "]", false]}
+{"fn": "Between", "args": ["a[b]c[d]e", "[", "]", true]}
+{"fn": "Between", "args": ["--a--b--", "--", "--", false]}
+{"fn": "Between", "args": ["--a--b--", "--", "--", true]}
+{"fn": "Between", "args": ["aSYNCbSYNCc", "sync", "SYNC", false]}
+{"fn": "Between", "args": ["aSYNCbSYNCc", "sync", "SYNC", true]}
+{"fn": "Between", "args": ["😀<x>😀", "😀", ">", false]}
+{"fn": "Between", "args": ["😀<x>😀", "😀", ">", true]}
+{"fn": "Between", "args": ["😀x𐐀y😀", "😀", "😀", false]}
+{"fn": "Between", "args": ["😀x𐐀y😀", "😀", "😀", true]}
+{"fn": "Between", "args": ["abc", "", "", false]}
+{"fn": "Between", "args": ["abc", "", "", true]}
+{"fn": "Between", "args": ["abc", "a", "", false]}
+{"fn": "Between", "args": ["abc", "a", "", true]}
+{"fn": "Between", "args": ["abc", "", "c", false]}
+{"fn": "Between", "args": ["abc", "", "c", true]}
+{"fn": "Between", "args": ["abc", "abc", "abc", false]}
+{"fn": "Between", "args": ["abc", "abc", "abc", true]}
+{"fn": "Between", "args": ["abcabc", "abc", "abc", false]}
+{"fn": "Between", "args": ["abcabc", "abc", "abc", true]}
+{"fn": "Between", "args": ["aaaa", "aa", "aa", false]}
+{"fn": "Between", "args": ["aaaa", "aa", "aa", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["abc", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\nb", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\nb", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\rb", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\n\r\nb", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\n\r\nb", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\r\r\nb", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["a\fbc d e", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["\n\n\n", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["\r\n\r\n", "中", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "|", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "|", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "$1", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "$1", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "$$", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "$$", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "$&", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "$&", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "\\n", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "\\n", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "<br>", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "<br>", true]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "中", false]}
+{"fn": "ReplaceLineEndings", "args": ["x😀\r\ny", "中", true]}
+{"fn": "Capitalize", "args": [""]}
+{"fn": "Capitalize", "args": ["a"]}
+{"fn": "Capitalize", "args": ["abc"]}
+{"fn": "Capitalize", "args": ["ABC"]}
+{"fn": "Capitalize", "args": ["aBC dEF"]}
+{"fn": "Capitalize", "args": ["İstanbul"]}
+{"fn": "Capitalize", "args": ["istanbul"]}
+{"fn": "Capitalize", "args": ["ßeta"]}
+{"fn": "Capitalize", "args": ["ΣΟΦΊΑ"]}
+{"fn": "Capitalize", "args": ["σοφία"]}
+{"fn": "Capitalize", "args": ["😀abc"]}
+{"fn": "Capitalize", "args": ["😀ABC"]}
+{"fn": "Capitalize", "args": ["𐐨𐐩test"]}
+{"fn": "Capitalize", "args": ["ÉCLAIR"]}
+{"fn": "Capitalize", "args": ["éclair"]}
+{"fn": "Capitalize", "args": ["ǅungla"]}
+{"fn": "Capitalize", "args": ["1abc"]}
+{"fn": "Capitalize", "args": ["  abc"]}
+{"fn": "Capitalize", "args": ["ß"]}
+{"fn": "Capitalize", "args": ["σ"]}
+{"fn": "Capitalize", "args": ["Σ"]}
+{"fn": "Capitalize", "args": ["ǰabc"]}
+{"fn": "Capitalize", "args": ["中abc"]}
+{"fn": "Capitalize", "args": ["i̇stanbul"]}
+{"fn": "IsAsciiOnly", "args": [""]}
+{"fn": "IsAsciiOnly", "args": ["abc"]}
+{"fn": "IsAsciiOnly", "args": ["ABC123 !~"]}
+{"fn": "IsAsciiOnly", "args": ["\u0000\u0001"]}
+{"fn": "IsAsciiOnly", "args": ["é"]}
+{"fn": "IsAsciiOnly", "args": ["中"]}
+{"fn": "IsAsciiOnly", "args": ["😀"]}
+{"fn": "IsAsciiOnly", "args": ["abcé"]}
+{"fn": "IsAsciiOnly", "args": ["abc\n\t"]}
+{"fn": "IsAsciiOnly", "args": [""]}
+{"fn": "IsAsciiOnly", "args": [""]}

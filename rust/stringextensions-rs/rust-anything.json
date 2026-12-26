@@ -1,0 +1,611 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "stringextensions-rs",
+  "exports": [
+    {
+      "name": "ContainsIgnoreCase",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 36,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "subString",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "MeloongCore.Extensions.StringExtensions.ContainsIgnoreCase(string value, string subString)"
+    },
+    {
+      "name": "Lower",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 69,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.Lower(string str)"
+    },
+    {
+      "name": "Upper",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 75,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.Upper(string str)"
+    },
+    {
+      "name": "SplitLines",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 116,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "skipEmptyLines",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string[]",
+      "prototype": "MeloongCore.Extensions.StringExtensions.SplitLines(string input, bool skipEmptyLines)"
+    },
+    {
+      "name": "BeforeFirst",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 127,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.BeforeFirst(string str, string text, bool ignoreCase)"
+    },
+    {
+      "name": "BeforeFirstOfAny",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 136,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "texts",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "IEnumerable<string>?"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.BeforeFirstOfAny(string str, IEnumerable<string>? texts, bool ignoreCase)"
+    },
+    {
+      "name": "BeforeLast",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 152,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.BeforeLast(string str, string text, bool ignoreCase)"
+    },
+    {
+      "name": "BeforeLastOfAny",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 161,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "texts",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "IEnumerable<string>?"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.BeforeLastOfAny(string str, IEnumerable<string>? texts, bool ignoreCase)"
+    },
+    {
+      "name": "AfterFirst",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 177,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "text",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "string?"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.AfterFirst(string str, string? text, bool ignoreCase)"
+    },
+    {
+      "name": "AfterFirstOfAny",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 186,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "texts",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "IEnumerable<string>?"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.AfterFirstOfAny(string str, IEnumerable<string>? texts, bool ignoreCase)"
+    },
+    {
+      "name": "AfterLast",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 206,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "text",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "string?"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.AfterLast(string str, string? text, bool ignoreCase)"
+    },
+    {
+      "name": "AfterLastOfAny",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 215,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "texts",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false,
+          "native_type": "IEnumerable<string>?"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.AfterLastOfAny(string str, IEnumerable<string>? texts, bool ignoreCase)"
+    },
+    {
+      "name": "Between",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 236,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "after",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "before",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "ignoreCase",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.Between(string str, string after, string before, bool ignoreCase)"
+    },
+    {
+      "name": "ReplaceLineEndings",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 269,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "newValue",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "mergeMultiple",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "false",
+          "native_type": "bool"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.ReplaceLineEndings(string input, string newValue, bool mergeMultiple)"
+    },
+    {
+      "name": "Capitalize",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 369,
+      "params": [
+        {
+          "name": "word",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.Extensions.StringExtensions.Capitalize(string word)"
+    },
+    {
+      "name": "IsAsciiOnly",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 386,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "MeloongCore.Extensions.StringExtensions.IsAsciiOnly(string input)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "StartsWithF",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 11,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "EndsWithF",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 23,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "IndexOfF",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 43,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "LastIndexOfF",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 56,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "Split",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 87,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "Replace",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 262,
+      "reason": "takes or returns a delegate"
+    },
+    {
+      "name": "RegexSearch",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 281,
+      "reason": "uses the type `RegexOptions`"
+    },
+    {
+      "name": "RegexSeek",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 293,
+      "reason": "uses the type `RegexOptions`"
+    },
+    {
+      "name": "RegexCheck",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 306,
+      "reason": "uses the type `RegexOptions`"
+    },
+    {
+      "name": "RegexReplace",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 319,
+      "reason": "overloaded: one name, several signatures"
+    },
+    {
+      "name": "ReadString",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 337,
+      "reason": "uses the type `Stream`"
+    },
+    {
+      "name": "GetString",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 347,
+      "reason": "uses the type `Encoding`"
+    },
+    {
+      "name": "EnsureLength",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 378,
+      "reason": "uses `char`, a UTF-16 code unit"
+    },
+    {
+      "name": "GetStableHashCode",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 392,
+      "reason": "uses `ulong`, wider than a JSON-safe integer"
+    },
+    {
+      "name": "DeserializeJson",
+      "file": "MeloongCore/Shared/Extensions/StringExtensions.cs",
+      "line": 401,
+      "reason": "overloaded: one name, several signatures"
+    }
+  ]
+}
