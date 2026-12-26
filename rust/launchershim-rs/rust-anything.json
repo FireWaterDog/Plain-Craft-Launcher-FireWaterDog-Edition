@@ -9,7 +9,7 @@
     {
       "name": "Val",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 13,
+      "line": 36,
       "params": [
         {
           "name": "text",
@@ -30,7 +30,7 @@
     {
       "name": "ClampToByte",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 16,
+      "line": 39,
       "params": [
         {
           "name": "value",
@@ -51,7 +51,7 @@
     {
       "name": "ColorFromHsl",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 19,
+      "line": 42,
       "params": [
         {
           "name": "h",
@@ -86,7 +86,7 @@
     {
       "name": "ColorFromHsl2",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 27,
+      "line": 50,
       "params": [
         {
           "name": "h",
@@ -121,7 +121,7 @@
     {
       "name": "DlSourceModGet",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 35,
+      "line": 58,
       "params": [
         {
           "name": "original",
@@ -138,6 +138,209 @@
       "uses_instanceof": false,
       "native_return": "string",
       "prototype": "PclVbShim.LauncherShim.DlSourceModGet(string original)"
+    },
+    {
+      "name": "ColorHue",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 67,
+      "params": [
+        {
+          "name": "v1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "v2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "vh",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "PclVbShim.LauncherShim.ColorHue(double v1, double v2, double vh)"
+    },
+    {
+      "name": "ColorLerp",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 71,
+      "params": [
+        {
+          "name": "aA",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "aR",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "aG",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "aB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "bA",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "bR",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "bG",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "bB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "percent",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double[]",
+      "prototype": "PclVbShim.LauncherShim.ColorLerp(double aA, double aR, double aG, double aB, double bA, double bR, double bG, double bB, double percent)"
+    },
+    {
+      "name": "ColorRound",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 78,
+      "params": [
+        {
+          "name": "a",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "r",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "g",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "b",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "digits",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "number[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double[]",
+      "prototype": "PclVbShim.LauncherShim.ColorRound(double a, double r, double g, double b, int digits)"
+    },
+    {
+      "name": "SearchText",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 82,
+      "params": [
+        {
+          "name": "entries",
+          "ts_type": "({ Item: string; Sources: ({ Aliases: string[]; Weight: number })[] })[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "SearchEntryDto[]"
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "maxBlurCount",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "minBlurSimilarity",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "({ Item: string; Similarity: number; AbsoluteRight: boolean })[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "SearchResultDto[]",
+      "prototype": "PclVbShim.LauncherShim.SearchText(SearchEntryDto[] entries, string query, int maxBlurCount, double minBlurSimilarity)"
     }
   ],
   "classes": [],

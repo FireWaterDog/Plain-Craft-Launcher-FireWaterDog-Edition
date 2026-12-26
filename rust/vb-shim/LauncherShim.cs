@@ -7,6 +7,29 @@ namespace PclVbShim;
 /// 每个方法只做参数适配并直接调用 `Plain Craft Launcher 2.exe` 中的原始 VB 实现，
 /// 不复制任何逻辑；由 rust-anything 通过 record / diff / gate 校验 Rust 移植。
 /// </summary>
+
+/// <summary>搜索结果条目输入：对应 VB <c>ModBase.SearchEntry(Of T)</c> 的文本部分。</summary>
+public class SearchEntryDto
+{
+    public string Item { get; set; }
+    public SearchSourceDto[] Sources { get; set; }
+}
+
+/// <summary>文本搜索源：别名列表与权重。</summary>
+public class SearchSourceDto
+{
+    public string[] Aliases { get; set; }
+    public double Weight { get; set; }
+}
+
+/// <summary>搜索结果输出。</summary>
+public class SearchResultDto
+{
+    public string Item { get; set; }
+    public double Similarity { get; set; }
+    public bool AbsoluteRight { get; set; }
+}
+
 public static class LauncherShim
 {
     /// <summary>VB <c>ModBase.Val</c>：不会报错的 VB Val。</summary>
@@ -33,4 +56,58 @@ public static class LauncherShim
 
     /// <summary>VB <c>ModDownload.DlSourceModGet</c>：把 Mod 下载地址替换为镜像域名。</summary>
     public static string DlSourceModGet(string original) => PCL.ModDownload.DlSourceModGet(original);
+
+    private static PCL.ModBase.MyColor MakeColor(double a, double r, double g, double b)
+        => new PCL.ModBase.MyColor(a, r, g, b);
+
+    private static double[] ToArray(PCL.ModBase.MyColor color)
+        => new[] { color.A, color.R, color.G, color.B };
+
+    /// <summary>VB <c>MyColor.Hue</c>：HSL 色相分量插值。</summary>
+    public static double ColorHue(double v1, double v2, double vh)
+        => new PCL.ModBase.MyColor().Hue(v1, v2, vh);
+
+    /// <summary>VB <c>MyColor.Lerp</c>：两颜色按百分比插值并保留 6 位小数，返回 [A, R, G, B]。</summary>
+    public static double[] ColorLerp(
+        double aA, double aR, double aG, double aB,
+        double bA, double bR, double bG, double bB,
+        double percent)
+        => ToArray(PCL.ModBase.MyColor.Lerp(MakeColor(aA, aR, aG, aB), MakeColor(bA, bR, bG, bB), percent));
+
+    /// <summary>VB <c>MyColor.Round</c>：每个分量保留指定位小数，返回 [A, R, G, B]。</summary>
+    public static double[] ColorRound(double a, double r, double g, double b, int digits)
+        => ToArray(PCL.ModBase.MyColor.Round(MakeColor(a, r, g, b), digits));
+
+    /// <summary>VB <c>ModBase.Search</c>：按相似度返回匹配条目（含 Similarity/AbsoluteRight）。</summary>
+    public static SearchResultDto[] SearchText(SearchEntryDto[] entries, string query, int maxBlurCount, double minBlurSimilarity)
+    {
+        var list = new List<PCL.ModBase.SearchEntry<string>>();
+        if (entries != null)
+        {
+            foreach (var e in entries)
+            {
+                var sources = new List<PCL.ModBase.SearchSource>();
+                if (e.Sources != null)
+                {
+                    foreach (var src in e.Sources)
+                    {
+                        sources.Add(new PCL.ModBase.SearchSource(src.Aliases ?? new string[0], src.Weight));
+                    }
+                }
+                list.Add(new PCL.ModBase.SearchEntry<string> { Item = e.Item, SearchSource = sources });
+            }
+        }
+        var result = PCL.ModBase.Search(list, query ?? "", maxBlurCount, minBlurSimilarity);
+        var output = new SearchResultDto[result.Count];
+        for (int i = 0; i < result.Count; i++)
+        {
+            output[i] = new SearchResultDto
+            {
+                Item = result[i].Item,
+                Similarity = result[i].Similarity,
+                AbsoluteRight = result[i].AbsoluteRight,
+            };
+        }
+        return output;
+    }
 }

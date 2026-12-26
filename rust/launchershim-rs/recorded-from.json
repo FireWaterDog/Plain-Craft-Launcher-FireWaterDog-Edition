@@ -1,9 +1,9 @@
 {
   "unit": "rust/vb-shim/LauncherShim.cs",
   "files": 1,
-  "fingerprint": "983cc7c2f479cc89",
+  "fingerprint": "d202f165a265c86c",
   "file_sha256": {
-    "rust/vb-shim/LauncherShim.cs": "314d75f92e9b811b6e395fb849a3adcffc8a358a805aba0d35931362d3876219"
+    "rust/vb-shim/LauncherShim.cs": "ef3457db89035f427f119c535351cb75ef0467a956abfbcc49daede973bff17b"
   },
   "closure": 2,
   "producer": {
@@ -26,11 +26,11 @@
     "LC_MESSAGES": null,
     "LANG": "C.UTF-8"
   },
-  "cases": 1123,
-  "cases_hash": "6ef93ccffe12fa21",
-  "generated": 1123,
+  "cases": 2845,
+  "cases_hash": "d9cb156650f9e27f",
+  "generated": 2940,
   "dropped": 0,
-  "inapplicable": 0,
+  "inapplicable": 95,
   "explored": [],
   "sources": true,
   "runtime": {

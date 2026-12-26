@@ -4,11 +4,15 @@ Rust port of `rust/vb-shim/LauncherShim.cs`, bridged with a JSON dispatcher. Gen
 
 ## Functions
 
-- `Val` (`rust/vb-shim/LauncherShim.cs:13`)
-- `ClampToByte` (`rust/vb-shim/LauncherShim.cs:16`)
-- `ColorFromHsl` (`rust/vb-shim/LauncherShim.cs:19`)
-- `ColorFromHsl2` (`rust/vb-shim/LauncherShim.cs:27`)
-- `DlSourceModGet` (`rust/vb-shim/LauncherShim.cs:35`)
+- `Val` (`rust/vb-shim/LauncherShim.cs:36`)
+- `ClampToByte` (`rust/vb-shim/LauncherShim.cs:39`)
+- `ColorFromHsl` (`rust/vb-shim/LauncherShim.cs:42`)
+- `ColorFromHsl2` (`rust/vb-shim/LauncherShim.cs:50`)
+- `DlSourceModGet` (`rust/vb-shim/LauncherShim.cs:58`)
+- `ColorHue` (`rust/vb-shim/LauncherShim.cs:67`)
+- `ColorLerp` (`rust/vb-shim/LauncherShim.cs:71`)
+- `ColorRound` (`rust/vb-shim/LauncherShim.cs:78`)
+- `SearchText` (`rust/vb-shim/LauncherShim.cs:82`)
 
 ## Loop
 

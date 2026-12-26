@@ -87,6 +87,39 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
             let out = port::dl_source_mod_get(arg(args, 0)?)?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "ColorHue" => {
+            let out = port::color_hue(num(args, 0)?, num(args, 1)?, num(args, 2)?)?;
+            Ok(out_num(out))
+        }
+        "ColorLerp" => {
+            let out = port::color_lerp(
+                num(args, 0)?,
+                num(args, 1)?,
+                num(args, 2)?,
+                num(args, 3)?,
+                num(args, 4)?,
+                num(args, 5)?,
+                num(args, 6)?,
+                num(args, 7)?,
+                num(args, 8)?,
+            )?;
+            Ok(Value::Array(out.into_iter().map(out_num).collect()))
+        }
+        "ColorRound" => {
+            let out = port::color_round(
+                num(args, 0)?,
+                num(args, 1)?,
+                num(args, 2)?,
+                num(args, 3)?,
+                arg(args, 4)?,
+            )?;
+            Ok(Value::Array(out.into_iter().map(out_num).collect()))
+        }
+        "SearchText" => {
+            let out =
+                port::search_text(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?, num(args, 3)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }

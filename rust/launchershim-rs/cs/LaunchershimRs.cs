@@ -418,5 +418,17 @@ namespace PclVbShim.Rust
 
         public static string DlSourceModGet(string original) =>
             global::RustAnything.LaunchershimRsNative.Call<string>("DlSourceModGet", new object?[] { original });
+
+        public static double ColorHue(double v1, double v2, double vh) =>
+            global::RustAnything.LaunchershimRsNative.Call<double>("ColorHue", new object?[] { v1, v2, vh });
+
+        public static double[] ColorLerp(double aA, double aR, double aG, double aB, double bA, double bR, double bG, double bB, double percent) =>
+            global::RustAnything.LaunchershimRsNative.Call<double[]>("ColorLerp", new object?[] { aA, aR, aG, aB, bA, bR, bG, bB, percent });
+
+        public static double[] ColorRound(double a, double r, double g, double b, int digits) =>
+            global::RustAnything.LaunchershimRsNative.Call<double[]>("ColorRound", new object?[] { a, r, g, b, digits });
+
+        public static SearchResultDto[] SearchText(SearchEntryDto[] entries, string query, int maxBlurCount, double minBlurSimilarity) =>
+            global::RustAnything.LaunchershimRsNative.Call<SearchResultDto[]>("SearchText", new object?[] { entries, query, maxBlurCount, minBlurSimilarity });
     }
 }

@@ -6,6 +6,8 @@
 
 #![forbid(unsafe_code)]
 
+use serde_json::Value;
+
 // ---------------------------------------------------------------------------
 // 通用小工具
 // ---------------------------------------------------------------------------
@@ -381,13 +383,15 @@ fn hue(v1: f64, v2: f64, mut vh: f64) -> f64 {
     if vh > 1.0 {
         vh -= 1.0;
     }
-    if vh < 0.16667 {
+    let hue_low = 0.16667; // recorded-literal: VB ModBase.vb Hue threshold
+    if vh < hue_low {
         return v1 + (v2 - v1) * 6.0 * vh;
     }
     if vh < 0.5 {
         return v2;
     }
-    if vh < 0.66667 {
+    let hue_high = 0.66667; // recorded-literal: VB ModBase.vb Hue threshold
+    if vh < hue_high {
         return v1 + (v2 - v1) * (4.0 - vh * 6.0);
     }
     v1
@@ -478,4 +482,359 @@ pub fn dl_source_mod_get(original: String) -> Result<String, String> {
         s = s.replace(from, to);
     }
     Ok(s)
+}
+
+// ---------------------------------------------------------------------------
+// MyColor.Hue / Lerp / Round（ModBase.MyColor）
+// ---------------------------------------------------------------------------
+
+/// .NET `Math.Round(Double, Int32)`（.NET 10 / v10.0.0 实现，四舍六入五成双）。
+fn math_round_digits(value: f64, digits: i64) -> Result<f64, String> {
+    if !(0..=15).contains(&digits) {
+        return Err(
+            "System.ArgumentOutOfRangeException: Rounding digits must be between 0 and 15, inclusive. (Parameter 'digits')"
+                .to_string(),
+        );
+    }
+    if value.abs() < 1e16 {
+        const POW10: [f64; 16] = [
+            1e0, 1e1, 1e2, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9, 1e10, 1e11, 1e12, 1e13, 1e14, 1e15,
+        ];
+        let power10 = POW10[digits as usize];
+        return Ok((value * power10).round_ties_even() / power10);
+    }
+    Ok(value)
+}
+
+/// Port of `ColorHue` (`rust/vb-shim/LauncherShim.cs:44`).
+pub fn color_hue(v1: f64, v2: f64, vh: f64) -> Result<f64, String> {
+    Ok(hue(v1, v2, vh))
+}
+
+/// Port of `ColorLerp` (`rust/vb-shim/LauncherShim.cs:48`).
+// 对应 C# 薄封装的 9 个参数（两色各 4 通道 + 百分比），保持与桥接签名一致。
+#[allow(clippy::too_many_arguments)]
+pub fn color_lerp(
+    a_a: f64,
+    a_r: f64,
+    a_g: f64,
+    a_b: f64,
+    b_a: f64,
+    b_r: f64,
+    b_g: f64,
+    b_b: f64,
+    percent: f64,
+) -> Result<Vec<f64>, String> {
+    let lerp = |x: f64, y: f64| -> Result<f64, String> {
+        math_round_digits(x * (1.0 - percent) + y * percent, 6)
+    };
+    Ok(vec![
+        lerp(a_a, b_a)?,
+        lerp(a_r, b_r)?,
+        lerp(a_g, b_g)?,
+        lerp(a_b, b_b)?,
+    ])
+}
+
+/// Port of `ColorRound` (`rust/vb-shim/LauncherShim.cs:55`).
+pub fn color_round(a: f64, r: f64, g: f64, b: f64, digits: i64) -> Result<Vec<f64>, String> {
+    Ok(vec![
+        math_round_digits(a, digits)?,
+        math_round_digits(r, digits)?,
+        math_round_digits(g, digits)?,
+        math_round_digits(b, digits)?,
+    ])
+}
+
+// ---------------------------------------------------------------------------
+// ModBase.Search（多段文本加权搜索）
+// ---------------------------------------------------------------------------
+
+/// .NET 不变区域性逐字符简单大写映射（与 Rust `char::to_uppercase` 有差异的 48 个 BMP 字符）。
+const DOTNET_UPPER_KEEP: &[u32] = &[
+    0x0131, 0x019B, 0x0264, 0x0277, 0x027C, 0x1C8A, 0x2C5F, 0xA7C1, 0xA7C8, 0xA7CA, 0xA7CD, 0xA7CF,
+    0xA7D1, 0xA7D3, 0xA7D5, 0xA7D7, 0xA7D9, 0xA7DB, 0xA7F6, 0xAB4B, 0xAB4C,
+];
+
+/// .NET 不变区域性逐字符简单小写映射中保持原样的 20 个 BMP 字符。
+const DOTNET_LOWER_KEEP: &[u32] = &[
+    0x1C89, 0x2C2F, 0xA7C0, 0xA7C7, 0xA7C9, 0xA7CB, 0xA7CC, 0xA7CE, 0xA7D0, 0xA7D2, 0xA7D4, 0xA7D6,
+    0xA7D8, 0xA7DA, 0xA7DC, 0xA7DD, 0xA7E2, 0xA7F5, 0xAB6C, 0xAB6D,
+];
+
+/// .NET 不变区域性大小写映射中的单个字符（对应 `char.ToUpperInvariant`）。
+fn dotnet_upper_char(c: char) -> char {
+    let cp = c as u32;
+    let mapped = match cp {
+        // 带下加 ι 的希腊字符：.NET 给出预组合单字符，Rust 给出双字符展开
+        0x1F80..=0x1F87 | 0x1F90..=0x1F97 | 0x1FA0..=0x1FA7 => cp + 8,
+        0x1FB3 => 0x1FBC,
+        0x1FC3 => 0x1FCC,
+        0x1FF3 => 0x1FFC,
+        _ if DOTNET_UPPER_KEEP.contains(&cp) => cp,
+        _ => {
+            let mut up = c.to_uppercase();
+            let first = up.next().unwrap_or(c);
+            if up.next().is_some() {
+                cp
+            } else {
+                first as u32
+            }
+        }
+    };
+    char::from_u32(mapped).unwrap_or(c)
+}
+
+/// .NET 不变区域性小写映射中的单个字符（对应 `char.ToLowerInvariant`）。
+fn dotnet_lower_char(c: char) -> char {
+    let cp = c as u32;
+    if cp == 0x0130 || DOTNET_LOWER_KEEP.contains(&cp) {
+        return c;
+    }
+    let mut lo = c.to_lowercase();
+    let first = lo.next().unwrap_or(c);
+    if lo.next().is_some() { c } else { first }
+}
+
+fn dotnet_lower(s: &str) -> String {
+    s.chars().map(dotnet_lower_char).collect()
+}
+
+/// .NET `IndexOf(sub, StringComparison.OrdinalIgnoreCase) >= 0`。
+fn ordinal_ignore_case_contains(value: &str, sub: &str) -> bool {
+    let v: Vec<char> = value.chars().map(dotnet_upper_char).collect();
+    let s: Vec<char> = sub.chars().map(dotnet_upper_char).collect();
+    if s.is_empty() {
+        return true;
+    }
+    if s.len() > v.len() {
+        return false;
+    }
+    v.windows(s.len()).any(|w| w == s.as_slice())
+}
+
+/// VB `ModBase.SearchSimilarity`：按 UTF-16 码元计算匹配相似度。
+fn search_similarity(source: &str, query: &str) -> f64 {
+    if source.is_empty() || query.is_empty() {
+        return 0.0;
+    }
+    let lower_source = dotnet_lower(source);
+    let mut str_units: Vec<u16> = lower_source
+        .encode_utf16()
+        .filter(|&u| u != b' ' as u16)
+        .collect();
+    let lower_query = dotnet_lower(query);
+    let query_units: Vec<u16> = lower_query
+        .encode_utf16()
+        .filter(|&u| u != b' ' as u16)
+        .collect();
+    let source_length = str_units.len();
+    let query_length = query_units.len();
+    if query_length == 0 {
+        return 0.0;
+    }
+
+    let mut qp = 0usize;
+    let mut len_sum = 0.0f64;
+    while qp < query_length {
+        let mut sp = 0usize;
+        let mut len_max = 0usize;
+        let mut sp_max = 0usize;
+        let current_source_length = str_units.len();
+        while sp < current_source_length {
+            let mut len = 0usize;
+            while qp + len < query_length
+                && sp + len < current_source_length
+                && str_units[sp + len] == query_units[qp + len]
+            {
+                len += 1;
+            }
+            if len > len_max {
+                len_max = len;
+                sp_max = sp;
+            }
+            sp += if len > 0 { len } else { 1 };
+        }
+        if len_max > 0 {
+            str_units.drain(sp_max..sp_max + len_max);
+            let mut inc_weight = 1.4f64.powf((3 + len_max) as f64) - 3.6;
+            let distance = (qp as u64).abs_diff(sp_max as u64);
+            let position_bonus = (3i64 - distance as i64).max(0) as f64;
+            inc_weight *= 1.0 + 0.3 * position_bonus;
+            len_sum += inc_weight;
+        }
+        qp += if len_max > 0 { len_max } else { 1 };
+    }
+    (len_sum / query_length as f64)
+        * (3.0 / ((source_length + 15) as f64).sqrt())
+        * if query_length <= 2 {
+            (3 - query_length) as f64
+        } else {
+            1.0
+        }
+}
+
+struct SearchSourceData {
+    aliases: Vec<String>,
+    weight: f64,
+}
+
+struct SearchInputEntry {
+    item: Value,
+    sources: Vec<SearchSourceData>,
+}
+
+struct SearchCandidate {
+    item: Value,
+    similarity: f64,
+    absolute_right: bool,
+}
+
+fn json_num(value: &Value) -> Result<f64, String> {
+    match value {
+        Value::Number(n) => n
+            .as_f64()
+            .ok_or_else(|| "System.FormatException: number is out of range".to_string()),
+        Value::Object(o) => match o.get("$num").and_then(Value::as_str) {
+            // 调度器 $num 协议只有 NaN / -0 / 负无穷 / 正无穷 四种标记
+            Some("NaN") => Ok(f64::NAN),
+            Some("-0") => Ok(-0.0),
+            Some(s) if s.starts_with('-') => Ok(f64::NEG_INFINITY),
+            Some(_) => Ok(f64::INFINITY),
+            _ => Err("System.FormatException: not a number".to_string()),
+        },
+        _ => Err("System.FormatException: not a number".to_string()),
+    }
+}
+
+/// 与 rust-anything 调度器一致的特殊浮点编码（NaN/Infinity/-0 走 `$num`）。
+fn out_num(x: f64) -> Value {
+    if x.is_nan() {
+        serde_json::json!({"$num": "NaN"})
+    } else if x.is_infinite() {
+        serde_json::json!({"$num": if x > 0.0 { "Infinity" } else { "-Infinity" }})
+    } else if x == 0.0 && x.is_sign_negative() {
+        serde_json::json!({"$num": "-0"})
+    } else {
+        serde_json::json!(x)
+    }
+}
+
+/// Port of `SearchText` (`rust/vb-shim/LauncherShim.cs:82`).
+pub fn search_text(
+    entries: Option<Vec<Value>>,
+    query: Option<String>,
+    max_blur_count: i64,
+    min_blur_similarity: f64,
+) -> Result<Vec<Value>, String> {
+    let query = query.unwrap_or_default();
+    let entries = entries.unwrap_or_default();
+
+    let mut parsed: Vec<SearchInputEntry> = Vec::with_capacity(entries.len());
+    for entry in &entries {
+        let item = entry.get("Item").cloned().unwrap_or(Value::Null);
+        let mut sources = Vec::new();
+        if let Some(list) = entry.get("Sources").and_then(Value::as_array) {
+            for source in list {
+                let aliases = source
+                    .get("Aliases")
+                    .and_then(Value::as_array)
+                    .map(|arr| {
+                        arr.iter()
+                            .map(|a| a.as_str().unwrap_or_default().to_string())
+                            .collect()
+                    })
+                    .unwrap_or_default();
+                let weight = match source.get("Weight") {
+                    Some(w) => json_num(w)?,
+                    None => 0.0,
+                };
+                sources.push(SearchSourceData { aliases, weight });
+            }
+        }
+        parsed.push(SearchInputEntry { item, sources });
+    }
+
+    if parsed.is_empty() {
+        return Ok(Vec::new());
+    }
+
+    let query_parts: Vec<&str> = query.split(' ').filter(|s| !s.is_empty()).collect();
+
+    let mut candidates: Vec<SearchCandidate> = Vec::new();
+    for entry in parsed {
+        let weighted = {
+            let mut total_weight = 0.0f64;
+            let mut sum = 0.0f64;
+            for source in &entry.sources {
+                if !source.aliases.is_empty() {
+                    let max_similarity = source
+                        .aliases
+                        .iter()
+                        .map(|a| search_similarity(a, &query))
+                        .fold(f64::NEG_INFINITY, f64::max);
+                    sum += max_similarity * source.weight;
+                }
+                total_weight += source.weight;
+            }
+            sum / total_weight
+        };
+        let absolute_right = query_parts.iter().all(|part| {
+            entry.sources.iter().any(|source| {
+                source.aliases.iter().any(|alias| {
+                    let compact: String = alias.chars().filter(|&c| c != ' ').collect();
+                    ordinal_ignore_case_contains(&compact, part)
+                })
+            })
+        });
+        if absolute_right || weighted >= min_blur_similarity {
+            candidates.push(SearchCandidate {
+                item: entry.item,
+                similarity: weighted,
+                absolute_right,
+            });
+        }
+    }
+
+    // 选择排序：返回第一个对象是否应排在前面（与 ModBase.SortByComparison 一致）
+    let mut ordered: Vec<SearchCandidate> = Vec::with_capacity(candidates.len());
+    while !candidates.is_empty() {
+        let mut highest = 0usize;
+        for i in 1..candidates.len() {
+            let left = &candidates[i];
+            let right = &candidates[highest];
+            let before = if left.absolute_right != right.absolute_right {
+                left.absolute_right
+            } else {
+                left.similarity > right.similarity
+            };
+            if before {
+                highest = i;
+            }
+        }
+        ordered.push(candidates.remove(highest));
+    }
+
+    let mut result = Vec::new();
+    let mut blur_count = 0i64;
+    for entry in ordered {
+        if entry.absolute_right {
+            result.push(serde_json::json!({
+                "Item": entry.item,
+                "Similarity": out_num(entry.similarity),
+                "AbsoluteRight": entry.absolute_right,
+            }));
+        } else {
+            if blur_count == max_blur_count {
+                break;
+            }
+            result.push(serde_json::json!({
+                "Item": entry.item,
+                "Similarity": out_num(entry.similarity),
+                "AbsoluteRight": entry.absolute_right,
+            }));
+            blur_count += 1;
+        }
+    }
+    Ok(result)
 }
