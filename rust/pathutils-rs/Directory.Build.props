@@ -1,0 +1,17 @@
+<Project>
+  <!-- 与其它 MeloongCore 单元相同：Driver 直接编译 Shared 源码，不再引用 MeloongCore 项目。 -->
+  <ItemGroup>
+    <Using Include="ThrottleDebounce" />
+    <Using Include="System.Diagnostics.CodeAnalysis" />
+    <Using Include="System.Collections" />
+    <Using Include="System.Collections.Generic" />
+    <Using Include="System.Collections.Concurrent" />
+    <Using Include="System.Text" />
+    <Using Include="System.Net" />
+    <Using Include="System.Runtime.CompilerServices" />
+    <Using Include="System.Runtime.InteropServices" />
+    <Using Include="Newtonsoft.Json" />
+    <Using Include="Newtonsoft.Json.Linq" />
+    <Using Include="MeloongCore.Extensions" />
+  </ItemGroup>
+</Project>

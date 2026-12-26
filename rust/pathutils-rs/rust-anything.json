@@ -1,0 +1,238 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "MeloongCore/Shared/Utils/PathUtils.cs",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "pathutils-rs",
+  "exports": [
+    {
+      "name": "AddSlashSuffix",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 9,
+      "params": [
+        {
+          "name": "folder",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.AddSlashSuffix(string folder)"
+    },
+    {
+      "name": "RemoveSlashSuffix",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 15,
+      "params": [
+        {
+          "name": "folder",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.RemoveSlashSuffix(string folder)"
+    },
+    {
+      "name": "ToExtendedFormat",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 121,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.ToExtendedFormat(string pathName)"
+    },
+    {
+      "name": "RemoveExtendedPrefix",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 136,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.RemoveExtendedPrefix(string pathName)"
+    },
+    {
+      "name": "RemoveLastPart",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 155,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.RemoveLastPart(string pathName)"
+    },
+    {
+      "name": "GetLastPart",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 170,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.GetLastPart(string pathName)"
+    },
+    {
+      "name": "GetFileNameWithoutExtension",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 187,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.GetFileNameWithoutExtension(string pathName)"
+    },
+    {
+      "name": "GetExtension",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 200,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.GetExtension(string pathName)"
+    },
+    {
+      "name": "ForApi",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 253,
+      "params": [
+        {
+          "name": "pathName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "MeloongCore.PathUtils.ForApi(string pathName)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "ToShortPath",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 26,
+      "reason": "uses filesystem and Win32 P/Invoke (GetShortPathNameW/CreateFileW/RtlGenerate8dot3Name), not a pure function"
+    },
+    {
+      "name": "GetDiskName",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 209,
+      "reason": "uses `char`, a UTF-16 code unit"
+    },
+    {
+      "name": "ForCompare",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 220,
+      "reason": "reads the environment (`Path.GetFullPath`): the recording would hold this machine's value"
+    },
+    {
+      "name": "IsSame",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 231,
+      "reason": "calls ForCompare which uses Path.GetFullPath (environment dependent)"
+    },
+    {
+      "name": "Compare",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 243,
+      "reason": "calls ForCompare which uses Path.GetFullPath (environment dependent)"
+    },
+    {
+      "name": "IsParentOf",
+      "file": "MeloongCore/Shared/Utils/PathUtils.cs",
+      "line": 265,
+      "reason": "calls ForCompare which uses Path.GetFullPath (environment dependent)"
+    }
+  ]
+}
