@@ -225,10 +225,10 @@ pub fn refract(src: &Image, strength: f32, scale: f32, chroma: f32) -> Image {
             let nx = x as f32 / w;
             // 平滑位移场：两个方向的低频正弦叠加
             let dx = strength
-                * (((ny * scale * 6.28) + 0.6 * (ny * scale * 14.0).sin()).sin()
+                * (((ny * scale * std::f32::consts::TAU) + 0.6 * (ny * scale * 14.0).sin()).sin()
                     + 0.4 * (nx * scale * 11.0 + ny * scale * 3.0).cos());
             let dy = strength
-                * (((nx * scale * 6.28) + 0.6 * (nx * scale * 13.0).cos()).cos()
+                * (((nx * scale * std::f32::consts::TAU) + 0.6 * (nx * scale * 13.0).cos()).cos()
                     - 0.4 * (ny * scale * 9.0 + nx * scale * 2.0).sin());
             let fx = x as f32 + dx;
             let fy = y as f32 + dy;
