@@ -1,0 +1,9 @@
+[package]
+name = "validate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust port of PCL's ModValidate validation rules (pure Rust, no .NET)"
+
+[dependencies]
+fancy-regex = "0.16"
