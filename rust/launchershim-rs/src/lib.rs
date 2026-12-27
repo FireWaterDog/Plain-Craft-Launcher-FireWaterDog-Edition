@@ -217,6 +217,48 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
             let out = port::analyze_stack_keyword(arg(args, 0)?)?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "ValidateNullable" => {
+            let out = port::validate_nullable(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateNullOrEmpty" => {
+            let out = port::validate_null_or_empty(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateNullOrWhiteSpace" => {
+            let out = port::validate_null_or_white_space(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateInteger" => {
+            let out = port::validate_integer(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateLength" => {
+            let out = port::validate_length(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateExcept" => {
+            let out = port::validate_except(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateExceptSame" => {
+            let out = port::validate_except_same(
+                arg(args, 0)?,
+                arg(args, 1)?,
+                arg(args, 2)?,
+                arg(args, 3)?,
+            )?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateSame" => {
+            let out =
+                port::validate_same(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?, arg(args, 3)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "ValidateHttp" => {
+            let out = port::validate_http(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }

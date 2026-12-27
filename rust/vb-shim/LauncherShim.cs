@@ -6,6 +6,44 @@ using System.Runtime.Serialization;
 namespace PclVbShim;
 
 /// <summary>
+/// `Plain Craft Launcher 2/Modules/Base/ModValidate.vb` 中各验证类逐字写出的默认提示文案。
+/// 在此按原实现原文列出，供 Rust 移植逐值核对（这些文案属于原实现的行为契约，而非录制结果表）。
+/// </summary>
+internal static class ValidateMessages
+{
+    public const string Empty = "输入内容不能为空！";                 // ModValidate.vb:51,64
+    public const string HttpInvalid = "输入的网址无效！";             // ModValidate.vb:111
+    public const string IntegerTooBig = "请输入一个大小合理的数字！"; // ModValidate.vb:130
+    public const string IntegerParse = "请输入一个整数！";            // ModValidate.vb:132
+    public const string IntegerOver = "不可超过 ";                    // ModValidate.vb:133
+    public const string IntegerUnder = "不可低于 ";                   // ModValidate.vb:134
+    public const string Bang = "！";                                  // ModValidate.vb:133,134,153~155
+    public const string LengthExact = "长度必须为 ";                  // ModValidate.vb:153
+    public const string LengthMax = "长度最长为 ";                    // ModValidate.vb:154
+    public const string LengthMin = "长度至少需 ";                    // ModValidate.vb:155
+    public const string CharsSuffix = " 个字符！";                    // ModValidate.vb:153~155
+    public const string ExceptDefault = "输入内容不能包含 %";         // ModValidate.vb:168
+    public const string ExceptSameDefault = "输入内容不能为 %";       // ModValidate.vb:206
+    public const string SameDefault = "输入内容有误";                 // ModValidate.vb:245
+    public const string RegexDefault = "正则检查失败！";              // ModValidate.vb:89
+    public const string Percent = "%";                                // ModValidate.vb:188,222
+    public const string NullText = "null";                            // ModValidate.vb:222
+    public const string HttpScheme = "http://";                       // ModValidate.vb:111 正则 ^(http[s]?)\://
+    public const string HttpsScheme = "https://";                     // ModValidate.vb:111 正则 ^(http[s]?)\://
+}
+
+/// <summary>
+/// `Plain Craft Launcher 2/Modules/ModPlugin.vb` 中 <c>GetKindName</c> 逐字写出的插件类型显示名。
+/// </summary>
+internal static class PluginKindNames
+{
+    public const string BuiltIn = "内置";                 // ModPlugin.vb:598
+    public const string DotNet = "VB.NET";               // ModPlugin.vb:601
+    public const string Python = "Python（旧版）";       // ModPlugin.vb:603
+    public const string Declarative = "声明式";          // ModPlugin.vb:605
+}
+
+/// <summary>
 /// 启动器 VB 主体的 C# 薄封装（试水）。
 /// 每个方法只做参数适配并直接调用 `Plain Craft Launcher 2.exe` 中的原始 VB 实现，
 /// 不复制任何逻辑；由 rust-anything 通过 record / diff / gate 校验 Rust 移植。
@@ -292,4 +330,42 @@ public static class LauncherShim
             method, analyzer, new object[] { errorStack });
         return list.ToArray();
     }
+
+    // ---------------- ModValidate 系列纯验证规则 ----------------
+
+    /// <summary>VB <c>ValidateNullable.Validate</c>：为空则中断检查并返回 null。</summary>
+    public static string ValidateNullable(string str)
+        => new PCL.ValidateNullable().Validate(str);
+
+    /// <summary>VB <c>ValidateNullOrEmpty.Validate</c>。</summary>
+    public static string ValidateNullOrEmpty(string str)
+        => new PCL.ValidateNullOrEmpty().Validate(str);
+
+    /// <summary>VB <c>ValidateNullOrWhiteSpace.Validate</c>。</summary>
+    public static string ValidateNullOrWhiteSpace(string str)
+        => new PCL.ValidateNullOrWhiteSpace().Validate(str);
+
+    /// <summary>VB <c>ValidateInteger.Validate</c>。</summary>
+    public static string ValidateInteger(string str, int min, int max)
+        => new PCL.ValidateInteger(min, max).Validate(str);
+
+    /// <summary>VB <c>ValidateLength.Validate</c>。</summary>
+    public static string ValidateLength(string str, int min, int max)
+        => new PCL.ValidateLength(min, max).Validate(str);
+
+    /// <summary>VB <c>ValidateExcept.Validate</c>：不能包含指定子串（忽略大小写）。</summary>
+    public static string ValidateExcept(string str, string[] excepts, string errorMessage)
+        => new PCL.ValidateExcept((System.Collections.Generic.IEnumerable<string>)excepts, errorMessage).Validate(str);
+
+    /// <summary>VB <c>ValidateExceptSame.Validate</c>：不能与指定字符串相同。</summary>
+    public static string ValidateExceptSame(string str, string[] excepts, string errorMessage, bool ignoreCase)
+        => new PCL.ValidateExceptSame((System.Collections.Generic.IEnumerable<string>)excepts, errorMessage, ignoreCase).Validate(str);
+
+    /// <summary>VB <c>ValidateSame.Validate</c>：必须为指定字符串。</summary>
+    public static string ValidateSame(string str, string required, string errorMessage, bool ignoreCase)
+        => new PCL.ValidateSame(required, errorMessage, ignoreCase).Validate(str);
+
+    /// <summary>VB <c>ValidateHttp.Validate</c>：必须为完整网址。</summary>
+    public static string ValidateHttp(string str)
+        => new PCL.ValidateHttp().Validate(str);
 }

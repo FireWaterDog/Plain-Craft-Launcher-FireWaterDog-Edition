@@ -502,5 +502,32 @@ namespace PclVbShim.Rust
 
         public static string[] AnalyzeStackKeyword(string errorStack) =>
             global::RustAnything.LaunchershimRsNative.Call<string[]>("AnalyzeStackKeyword", new object?[] { errorStack });
+
+        public static string ValidateNullable(string str) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateNullable", new object?[] { str });
+
+        public static string ValidateNullOrEmpty(string str) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateNullOrEmpty", new object?[] { str });
+
+        public static string ValidateNullOrWhiteSpace(string str) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateNullOrWhiteSpace", new object?[] { str });
+
+        public static string ValidateInteger(string str, int min, int max) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateInteger", new object?[] { str, min, max });
+
+        public static string ValidateLength(string str, int min, int max) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateLength", new object?[] { str, min, max });
+
+        public static string ValidateExcept(string str, string[] excepts, string errorMessage) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateExcept", new object?[] { str, excepts, errorMessage });
+
+        public static string ValidateExceptSame(string str, string[] excepts, string errorMessage, bool ignoreCase) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateExceptSame", new object?[] { str, excepts, errorMessage, ignoreCase });
+
+        public static string ValidateSame(string str, string required, string errorMessage, bool ignoreCase) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateSame", new object?[] { str, required, errorMessage, ignoreCase });
+
+        public static string ValidateHttp(string str) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("ValidateHttp", new object?[] { str });
     }
 }

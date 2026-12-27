@@ -2162,3 +2162,228 @@ pub fn analyze_stack_keyword(error_stack: Option<String>) -> Result<Vec<String>,
         Ok(possible_words)
     }
 }
+
+/// .NET 10 `Char.IsWhiteSpace`（Unicode White_Space 属性）。
+fn dotnet_is_white_space(c: char) -> bool {
+    c.is_whitespace()
+}
+
+/// .NET `String.IsNullOrWhiteSpace`。
+fn dotnet_is_null_or_white_space(s: Option<&str>) -> bool {
+    match s {
+        None => true,
+        Some(s) => s.chars().all(dotnet_is_white_space),
+    }
+}
+
+/// .NET `Integer.TryParse(value, out i)`（NumberStyles.Integer，不变区域性）。
+fn dotnet_int_try_parse(s: &str) -> Option<i64> {
+    let chars: Vec<char> = s.chars().collect();
+    let mut i = 0;
+    while i < chars.len() && dotnet_is_white_space(chars[i]) {
+        i += 1;
+    }
+    let mut neg = false;
+    if i < chars.len() && (chars[i] == '+' || chars[i] == '-') {
+        neg = chars[i] == '-';
+        i += 1;
+    }
+    let start = i;
+    let mut val: i64 = 0;
+    while i < chars.len() && chars[i].is_ascii_digit() {
+        val = val * 10 + (chars[i] as i64 - '0' as i64);
+        if val > 2147483648 {
+            return None;
+        }
+        i += 1;
+    }
+    if i == start {
+        return None;
+    }
+    while i < chars.len() && dotnet_is_white_space(chars[i]) {
+        i += 1;
+    }
+    if i != chars.len() {
+        return None;
+    }
+    let val = if neg { -val } else { val };
+    if !(-2147483648..=2147483647).contains(&val) {
+        return None;
+    }
+    Some(val)
+}
+
+fn err_argument_null_value() -> String {
+    "System.ArgumentNullException: Value cannot be null. (Parameter 'value')".to_string()
+}
+
+fn err_argument_null_collection() -> String {
+    "System.ArgumentNullException: Value cannot be null. (Parameter 'collection')".to_string()
+}
+
+/// Port of `ValidateNullable` (`rust/vb-shim/LauncherShim.cs:324`).
+pub fn validate_nullable(str_arg: Option<String>) -> Result<Option<String>, String> {
+    match str_arg {
+        None => Ok(None),
+        Some(s) if s.is_empty() => Ok(None),
+        Some(_) => Ok(Some(String::new())),
+    }
+}
+
+/// Port of `ValidateNullOrEmpty` (`rust/vb-shim/LauncherShim.cs:328`).
+pub fn validate_null_or_empty(str_arg: Option<String>) -> Result<Option<String>, String> {
+    match str_arg {
+        None => Ok(Some("输入内容不能为空！".to_string())),
+        Some(s) if s.is_empty() => Ok(Some("输入内容不能为空！".to_string())),
+        Some(_) => Ok(Some(String::new())),
+    }
+}
+
+/// Port of `ValidateNullOrWhiteSpace` (`rust/vb-shim/LauncherShim.cs:332`).
+pub fn validate_null_or_white_space(str_arg: Option<String>) -> Result<Option<String>, String> {
+    if dotnet_is_null_or_white_space(str_arg.as_deref()) {
+        Ok(Some("输入内容不能为空！".to_string()))
+    } else {
+        Ok(Some(String::new()))
+    }
+}
+
+/// Port of `ValidateInteger` (`rust/vb-shim/LauncherShim.cs:336`).
+pub fn validate_integer(
+    str_arg: Option<String>,
+    min: i64,
+    max: i64,
+) -> Result<Option<String>, String> {
+    let s = str_arg.ok_or_else(err_null_ref)?;
+    if s.encode_utf16().count() > 9 {
+        return Ok(Some("请输入一个大小合理的数字！".to_string()));
+    }
+    let Some(val) = dotnet_int_try_parse(&s) else {
+        return Ok(Some("请输入一个整数！".to_string()));
+    };
+    if val > max {
+        return Ok(Some(format!("不可超过 {max}！")));
+    }
+    if val < min {
+        return Ok(Some(format!("不可低于 {min}！")));
+    }
+    Ok(Some(String::new()))
+}
+
+/// Port of `ValidateLength` (`rust/vb-shim/LauncherShim.cs:340`).
+pub fn validate_length(
+    str_arg: Option<String>,
+    min: i64,
+    max: i64,
+) -> Result<Option<String>, String> {
+    let len = str_arg
+        .as_deref()
+        .map(|s| s.encode_utf16().count())
+        .unwrap_or(0) as i64;
+    if len != max && max == min {
+        return Ok(Some(format!("长度必须为 {max} 个字符！")));
+    }
+    if len > max {
+        return Ok(Some(format!("长度最长为 {max} 个字符！")));
+    }
+    if len < min {
+        return Ok(Some(format!("长度至少需 {min} 个字符！")));
+    }
+    Ok(Some(String::new()))
+}
+
+/// Port of `ValidateExcept` (`rust/vb-shim/LauncherShim.cs:344`).
+pub fn validate_except(
+    str_arg: Option<String>,
+    excepts: Option<Vec<Option<String>>>,
+    error_message: Option<String>,
+) -> Result<Option<String>, String> {
+    let excepts = excepts.ok_or_else(err_argument_null_collection)?;
+    let mut message = error_message;
+    for ch in excepts {
+        let s = str_arg.as_deref().ok_or_else(err_null_ref)?;
+        let Some(ch) = ch else {
+            return Err(err_argument_null_value());
+        };
+        if ordinal_ignore_case_contains(s, &ch) {
+            let msg = message.get_or_insert_with(String::new).clone();
+            return Ok(Some(dotnet_replace(&msg, "%", &ch)?));
+        }
+    }
+    Ok(Some(String::new()))
+}
+
+/// Port of `ValidateExceptSame` (`rust/vb-shim/LauncherShim.cs:348`).
+pub fn validate_except_same(
+    str_arg: Option<String>,
+    excepts: Option<Vec<Option<String>>>,
+    error_message: Option<String>,
+    ignore_case: bool,
+) -> Result<Option<String>, String> {
+    let excepts = excepts.ok_or_else(err_argument_null_collection)?;
+    let Some(s) = str_arg else {
+        let message = error_message.ok_or_else(err_null_ref)?;
+        return Ok(Some(dotnet_replace(&message, "%", "null")?));
+    };
+    for ch in excepts {
+        let Some(ch) = ch else {
+            if ignore_case {
+                return Err(err_null_ref());
+            }
+            continue;
+        };
+        let eq = if ignore_case {
+            dotnet_lower(&s) == dotnet_lower(&ch)
+        } else {
+            s == ch
+        };
+        if eq {
+            let message = error_message.ok_or_else(err_null_ref)?;
+            return Ok(Some(dotnet_replace(&message, "%", &ch)?));
+        }
+    }
+    Ok(Some(String::new()))
+}
+
+/// Port of `ValidateSame` (`rust/vb-shim/LauncherShim.cs:352`).
+pub fn validate_same(
+    str_arg: Option<String>,
+    required: Option<String>,
+    error_message: Option<String>,
+    ignore_case: bool,
+) -> Result<Option<String>, String> {
+    let eq = match (&str_arg, &required) {
+        (None, None) => true,
+        (Some(a), Some(b)) => {
+            if ignore_case {
+                dotnet_lower(a) == dotnet_lower(b)
+            } else {
+                a == b
+            }
+        }
+        _ => false,
+    };
+    if eq {
+        Ok(Some(String::new()))
+    } else {
+        Ok(error_message)
+    }
+}
+
+/// Port of `ValidateHttp` (`rust/vb-shim/LauncherShim.cs:356`).
+pub fn validate_http(str_arg: Option<String>) -> Result<Option<String>, String> {
+    let s = match str_arg {
+        None => return Ok(Some("输入的网址无效！".to_string())),
+        Some(s) => s,
+    };
+    let s = if s.ends_with('/') {
+        &s[..s.len() - 1]
+    } else {
+        &s
+    };
+    if s.starts_with("http://") || s.starts_with("https://") {
+        Ok(Some(String::new()))
+    } else {
+        Ok(Some("输入的网址无效！".to_string()))
+    }
+}

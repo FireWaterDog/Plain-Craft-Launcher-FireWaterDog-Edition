@@ -2910,3 +2910,471 @@
 {"fn": "AnalyzeStackKeyword", "args": ["\tat oolloo.mod.Mod.run(Mod.java:1)"]}
 {"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Handler.inner$sub$Deep.run(Handler.java:3)"]}
 {"fn": "AnalyzeStackKeyword", "args": ["\tat x.y.z.A.b(B.java:1)\n\tat x.y.z.C.d(D.java:1)\n\tat x.y.z.E.f(F.java:1)\n\tat x.y.z.G.h(H.java:1)\n\tat x.y.z.I.j(J.java:1)\n\tat x.y.z.K.l(K.java:1)\n\tat x.y.z.M.n(M.java:1)\n\tat x.y.z.O.p(O.java:1)\n\tat x.y.z.Q.r(R.java:1)\n\tat x.y.z.S.t(T.java:1)\n\tat x.y.z.U.v(U.java:1)\n\tat x.y.z.W.x(W.java:1)"]}
+{"fn": "ValidateNullable", "args": [null]}
+{"fn": "ValidateNullOrEmpty", "args": [null]}
+{"fn": "ValidateNullOrWhiteSpace", "args": [null]}
+{"fn": "ValidateNullable", "args": [""]}
+{"fn": "ValidateNullOrEmpty", "args": [""]}
+{"fn": "ValidateNullOrWhiteSpace", "args": [""]}
+{"fn": "ValidateNullable", "args": [" "]}
+{"fn": "ValidateNullOrEmpty", "args": [" "]}
+{"fn": "ValidateNullOrWhiteSpace", "args": [" "]}
+{"fn": "ValidateNullable", "args": ["  "]}
+{"fn": "ValidateNullOrEmpty", "args": ["  "]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["  "]}
+{"fn": "ValidateNullable", "args": ["\t"]}
+{"fn": "ValidateNullOrEmpty", "args": ["\t"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["\t"]}
+{"fn": "ValidateNullable", "args": ["\n"]}
+{"fn": "ValidateNullOrEmpty", "args": ["\n"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["\n"]}
+{"fn": "ValidateNullable", "args": ["\r"]}
+{"fn": "ValidateNullOrEmpty", "args": ["\r"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["\r"]}
+{"fn": "ValidateNullable", "args": ["　"]}
+{"fn": "ValidateNullOrEmpty", "args": ["　"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["　"]}
+{"fn": "ValidateNullable", "args": [" "]}
+{"fn": "ValidateNullOrEmpty", "args": [" "]}
+{"fn": "ValidateNullOrWhiteSpace", "args": [" "]}
+{"fn": "ValidateNullable", "args": [""]}
+{"fn": "ValidateNullOrEmpty", "args": [""]}
+{"fn": "ValidateNullOrWhiteSpace", "args": [""]}
+{"fn": "ValidateNullable", "args": ["\u001c"]}
+{"fn": "ValidateNullOrEmpty", "args": ["\u001c"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["\u001c"]}
+{"fn": "ValidateNullable", "args": ["\u001f"]}
+{"fn": "ValidateNullOrEmpty", "args": ["\u001f"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["\u001f"]}
+{"fn": "ValidateNullable", "args": ["a"]}
+{"fn": "ValidateNullOrEmpty", "args": ["a"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["a"]}
+{"fn": "ValidateNullable", "args": [" a "]}
+{"fn": "ValidateNullOrEmpty", "args": [" a "]}
+{"fn": "ValidateNullOrWhiteSpace", "args": [" a "]}
+{"fn": "ValidateNullable", "args": ["0"]}
+{"fn": "ValidateNullOrEmpty", "args": ["0"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["0"]}
+{"fn": "ValidateNullable", "args": ["😀"]}
+{"fn": "ValidateNullOrEmpty", "args": ["😀"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["😀"]}
+{"fn": "ValidateNullable", "args": ["中文"]}
+{"fn": "ValidateNullOrEmpty", "args": ["中文"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["中文"]}
+{"fn": "ValidateNullable", "args": ["　x　"]}
+{"fn": "ValidateNullOrEmpty", "args": ["　x　"]}
+{"fn": "ValidateNullOrWhiteSpace", "args": ["　x　"]}
+{"fn": "ValidateInteger", "args": [null, 0, 100]}
+{"fn": "ValidateInteger", "args": [null, -5, 5]}
+{"fn": "ValidateInteger", "args": [null, 100, 0]}
+{"fn": "ValidateInteger", "args": ["", 0, 100]}
+{"fn": "ValidateInteger", "args": ["", -5, 5]}
+{"fn": "ValidateInteger", "args": ["", 100, 0]}
+{"fn": "ValidateInteger", "args": [" ", 0, 100]}
+{"fn": "ValidateInteger", "args": [" ", -5, 5]}
+{"fn": "ValidateInteger", "args": [" ", 100, 0]}
+{"fn": "ValidateInteger", "args": ["  ", 0, 100]}
+{"fn": "ValidateInteger", "args": ["  ", -5, 5]}
+{"fn": "ValidateInteger", "args": ["  ", 100, 0]}
+{"fn": "ValidateInteger", "args": ["0", 0, 100]}
+{"fn": "ValidateInteger", "args": ["0", -5, 5]}
+{"fn": "ValidateInteger", "args": ["0", 100, 0]}
+{"fn": "ValidateInteger", "args": ["5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["5", 100, 0]}
+{"fn": "ValidateInteger", "args": [" 5", 0, 100]}
+{"fn": "ValidateInteger", "args": [" 5", -5, 5]}
+{"fn": "ValidateInteger", "args": [" 5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["5 ", 0, 100]}
+{"fn": "ValidateInteger", "args": ["5 ", -5, 5]}
+{"fn": "ValidateInteger", "args": ["5 ", 100, 0]}
+{"fn": "ValidateInteger", "args": [" 5 ", 0, 100]}
+{"fn": "ValidateInteger", "args": [" 5 ", -5, 5]}
+{"fn": "ValidateInteger", "args": [" 5 ", 100, 0]}
+{"fn": "ValidateInteger", "args": ["+5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["+5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["+5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["-5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["-5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["-5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["00012", 0, 100]}
+{"fn": "ValidateInteger", "args": ["00012", -5, 5]}
+{"fn": "ValidateInteger", "args": ["00012", 100, 0]}
+{"fn": "ValidateInteger", "args": ["123456789", 0, 100]}
+{"fn": "ValidateInteger", "args": ["123456789", -5, 5]}
+{"fn": "ValidateInteger", "args": ["123456789", 100, 0]}
+{"fn": "ValidateInteger", "args": ["1234567890", 0, 100]}
+{"fn": "ValidateInteger", "args": ["1234567890", -5, 5]}
+{"fn": "ValidateInteger", "args": ["1234567890", 100, 0]}
+{"fn": "ValidateInteger", "args": ["2147483647", 0, 100]}
+{"fn": "ValidateInteger", "args": ["2147483647", -5, 5]}
+{"fn": "ValidateInteger", "args": ["2147483647", 100, 0]}
+{"fn": "ValidateInteger", "args": ["2147483648", 0, 100]}
+{"fn": "ValidateInteger", "args": ["2147483648", -5, 5]}
+{"fn": "ValidateInteger", "args": ["2147483648", 100, 0]}
+{"fn": "ValidateInteger", "args": ["-2147483648", 0, 100]}
+{"fn": "ValidateInteger", "args": ["-2147483648", -5, 5]}
+{"fn": "ValidateInteger", "args": ["-2147483648", 100, 0]}
+{"fn": "ValidateInteger", "args": ["-2147483649", 0, 100]}
+{"fn": "ValidateInteger", "args": ["-2147483649", -5, 5]}
+{"fn": "ValidateInteger", "args": ["-2147483649", 100, 0]}
+{"fn": "ValidateInteger", "args": ["1.5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["1.5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["1.5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["1e3", 0, 100]}
+{"fn": "ValidateInteger", "args": ["1e3", -5, 5]}
+{"fn": "ValidateInteger", "args": ["1e3", 100, 0]}
+{"fn": "ValidateInteger", "args": ["0x10", 0, 100]}
+{"fn": "ValidateInteger", "args": ["0x10", -5, 5]}
+{"fn": "ValidateInteger", "args": ["0x10", 100, 0]}
+{"fn": "ValidateInteger", "args": ["１２３", 0, 100]}
+{"fn": "ValidateInteger", "args": ["１２３", -5, 5]}
+{"fn": "ValidateInteger", "args": ["１２３", 100, 0]}
+{"fn": "ValidateInteger", "args": ["٥", 0, 100]}
+{"fn": "ValidateInteger", "args": ["٥", -5, 5]}
+{"fn": "ValidateInteger", "args": ["٥", 100, 0]}
+{"fn": "ValidateInteger", "args": ["999999999", 0, 100]}
+{"fn": "ValidateInteger", "args": ["999999999", -5, 5]}
+{"fn": "ValidateInteger", "args": ["999999999", 100, 0]}
+{"fn": "ValidateInteger", "args": ["-\t5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["-\t5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["-\t5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["+ 5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["+ 5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["+ 5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["--5", 0, 100]}
+{"fn": "ValidateInteger", "args": ["--5", -5, 5]}
+{"fn": "ValidateInteger", "args": ["--5", 100, 0]}
+{"fn": "ValidateInteger", "args": ["5-", 0, 100]}
+{"fn": "ValidateInteger", "args": ["5-", -5, 5]}
+{"fn": "ValidateInteger", "args": ["5-", 100, 0]}
+{"fn": "ValidateInteger", "args": [" twelve", 0, 100]}
+{"fn": "ValidateInteger", "args": [" twelve", -5, 5]}
+{"fn": "ValidateInteger", "args": [" twelve", 100, 0]}
+{"fn": "ValidateInteger", "args": ["9999999999", 0, 100]}
+{"fn": "ValidateInteger", "args": ["9999999999", -5, 5]}
+{"fn": "ValidateInteger", "args": ["9999999999", 100, 0]}
+{"fn": "ValidateInteger", "args": ["0", 0, 0]}
+{"fn": "ValidateInteger", "args": ["-5", 0, 0]}
+{"fn": "ValidateInteger", "args": ["999999999", 0, 0]}
+{"fn": "ValidateInteger", "args": ["5", 0, 0]}
+{"fn": "ValidateInteger", "args": ["0", -2147483648, 2147483647]}
+{"fn": "ValidateInteger", "args": ["-5", -2147483648, 2147483647]}
+{"fn": "ValidateInteger", "args": ["999999999", -2147483648, 2147483647]}
+{"fn": "ValidateInteger", "args": ["5", -2147483648, 2147483647]}
+{"fn": "ValidateLength", "args": [null, 0, 0]}
+{"fn": "ValidateLength", "args": [null, 1, 1]}
+{"fn": "ValidateLength", "args": [null, 2, 4]}
+{"fn": "ValidateLength", "args": [null, 3, 3]}
+{"fn": "ValidateLength", "args": [null, 5, 0]}
+{"fn": "ValidateLength", "args": [null, 0, 10]}
+{"fn": "ValidateLength", "args": [null, 10, 1]}
+{"fn": "ValidateLength", "args": [null, -1, 3]}
+{"fn": "ValidateLength", "args": ["", 0, 0]}
+{"fn": "ValidateLength", "args": ["", 1, 1]}
+{"fn": "ValidateLength", "args": ["", 2, 4]}
+{"fn": "ValidateLength", "args": ["", 3, 3]}
+{"fn": "ValidateLength", "args": ["", 5, 0]}
+{"fn": "ValidateLength", "args": ["", 0, 10]}
+{"fn": "ValidateLength", "args": ["", 10, 1]}
+{"fn": "ValidateLength", "args": ["", -1, 3]}
+{"fn": "ValidateLength", "args": ["a", 0, 0]}
+{"fn": "ValidateLength", "args": ["a", 1, 1]}
+{"fn": "ValidateLength", "args": ["a", 2, 4]}
+{"fn": "ValidateLength", "args": ["a", 3, 3]}
+{"fn": "ValidateLength", "args": ["a", 5, 0]}
+{"fn": "ValidateLength", "args": ["a", 0, 10]}
+{"fn": "ValidateLength", "args": ["a", 10, 1]}
+{"fn": "ValidateLength", "args": ["a", -1, 3]}
+{"fn": "ValidateLength", "args": ["ab", 0, 0]}
+{"fn": "ValidateLength", "args": ["ab", 1, 1]}
+{"fn": "ValidateLength", "args": ["ab", 2, 4]}
+{"fn": "ValidateLength", "args": ["ab", 3, 3]}
+{"fn": "ValidateLength", "args": ["ab", 5, 0]}
+{"fn": "ValidateLength", "args": ["ab", 0, 10]}
+{"fn": "ValidateLength", "args": ["ab", 10, 1]}
+{"fn": "ValidateLength", "args": ["ab", -1, 3]}
+{"fn": "ValidateLength", "args": ["abc", 0, 0]}
+{"fn": "ValidateLength", "args": ["abc", 1, 1]}
+{"fn": "ValidateLength", "args": ["abc", 2, 4]}
+{"fn": "ValidateLength", "args": ["abc", 3, 3]}
+{"fn": "ValidateLength", "args": ["abc", 5, 0]}
+{"fn": "ValidateLength", "args": ["abc", 0, 10]}
+{"fn": "ValidateLength", "args": ["abc", 10, 1]}
+{"fn": "ValidateLength", "args": ["abc", -1, 3]}
+{"fn": "ValidateLength", "args": ["abcd", 0, 0]}
+{"fn": "ValidateLength", "args": ["abcd", 1, 1]}
+{"fn": "ValidateLength", "args": ["abcd", 2, 4]}
+{"fn": "ValidateLength", "args": ["abcd", 3, 3]}
+{"fn": "ValidateLength", "args": ["abcd", 5, 0]}
+{"fn": "ValidateLength", "args": ["abcd", 0, 10]}
+{"fn": "ValidateLength", "args": ["abcd", 10, 1]}
+{"fn": "ValidateLength", "args": ["abcd", -1, 3]}
+{"fn": "ValidateLength", "args": ["😀", 0, 0]}
+{"fn": "ValidateLength", "args": ["😀", 1, 1]}
+{"fn": "ValidateLength", "args": ["😀", 2, 4]}
+{"fn": "ValidateLength", "args": ["😀", 3, 3]}
+{"fn": "ValidateLength", "args": ["😀", 5, 0]}
+{"fn": "ValidateLength", "args": ["😀", 0, 10]}
+{"fn": "ValidateLength", "args": ["😀", 10, 1]}
+{"fn": "ValidateLength", "args": ["😀", -1, 3]}
+{"fn": "ValidateLength", "args": ["😀😀", 0, 0]}
+{"fn": "ValidateLength", "args": ["😀😀", 1, 1]}
+{"fn": "ValidateLength", "args": ["😀😀", 2, 4]}
+{"fn": "ValidateLength", "args": ["😀😀", 3, 3]}
+{"fn": "ValidateLength", "args": ["😀😀", 5, 0]}
+{"fn": "ValidateLength", "args": ["😀😀", 0, 10]}
+{"fn": "ValidateLength", "args": ["😀😀", 10, 1]}
+{"fn": "ValidateLength", "args": ["😀😀", -1, 3]}
+{"fn": "ValidateLength", "args": ["中文", 0, 0]}
+{"fn": "ValidateLength", "args": ["中文", 1, 1]}
+{"fn": "ValidateLength", "args": ["中文", 2, 4]}
+{"fn": "ValidateLength", "args": ["中文", 3, 3]}
+{"fn": "ValidateLength", "args": ["中文", 5, 0]}
+{"fn": "ValidateLength", "args": ["中文", 0, 10]}
+{"fn": "ValidateLength", "args": ["中文", 10, 1]}
+{"fn": "ValidateLength", "args": ["中文", -1, 3]}
+{"fn": "ValidateLength", "args": ["中文a", 0, 0]}
+{"fn": "ValidateLength", "args": ["中文a", 1, 1]}
+{"fn": "ValidateLength", "args": ["中文a", 2, 4]}
+{"fn": "ValidateLength", "args": ["中文a", 3, 3]}
+{"fn": "ValidateLength", "args": ["中文a", 5, 0]}
+{"fn": "ValidateLength", "args": ["中文a", 0, 10]}
+{"fn": "ValidateLength", "args": ["中文a", 10, 1]}
+{"fn": "ValidateLength", "args": ["中文a", -1, 3]}
+{"fn": "ValidateLength", "args": ["a b", 0, 0]}
+{"fn": "ValidateLength", "args": ["a b", 1, 1]}
+{"fn": "ValidateLength", "args": ["a b", 2, 4]}
+{"fn": "ValidateLength", "args": ["a b", 3, 3]}
+{"fn": "ValidateLength", "args": ["a b", 5, 0]}
+{"fn": "ValidateLength", "args": ["a b", 0, 10]}
+{"fn": "ValidateLength", "args": ["a b", 10, 1]}
+{"fn": "ValidateLength", "args": ["a b", -1, 3]}
+{"fn": "ValidateExcept", "args": [null, null, "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, [], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, ["!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, [";", "!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, ["ab"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, [""], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, [null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": [null, ["!", null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", null, "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", [], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", ["!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", [";", "!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", ["ab"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", [""], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", [null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["", ["!", null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", null, "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", [], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", ["!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", [";", "!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", ["ab"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", [""], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", [null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["abc", ["!", null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", null, "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", [], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", ["!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", [";", "!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", ["ab"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", [""], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", [null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a;b", ["!", null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", null, "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", [], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", ["!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", [";", "!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", ["ab"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", [""], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", [null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["xABy", ["!", null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", null, "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", [], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", [";", "!"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", ["ab"], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", [""], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", [null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!", null], "输入内容不能包含 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!"], null]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!"], ""]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!"], "禁止 % 哦"]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!"], "%% 与 %"]}
+{"fn": "ValidateExcept", "args": ["a!b", ["!"], "无占位符"]}
+{"fn": "ValidateExcept", "args": ["abc", [""], "禁止 %"]}
+{"fn": "ValidateExcept", "args": ["abc", [null], "禁止 %"]}
+{"fn": "ValidateExcept", "args": ["a%b", ["!"], "禁止 %"]}
+{"fn": "ValidateExcept", "args": ["😀!", ["😀"], "禁止 %"]}
+{"fn": "ValidateExcept", "args": ["中文!", ["中"], "禁止 %"]}
+{"fn": "ValidateExcept", "args": [null, ["!"], "禁止 %"]}
+{"fn": "ValidateExcept", "args": ["abc", null, "禁止 %"]}
+{"fn": "ValidateExceptSame", "args": [null, null, "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": [null, null, "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": [null, [], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": [null, [], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": [null, ["CON", "PRN"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": [null, ["CON", "PRN"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": [null, ["CON"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": [null, ["CON"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": [null, [""], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": [null, [""], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": [null, [null], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": [null, [null], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["", null, "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["", null, "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["", [], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["", [], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["", ["CON", "PRN"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["", ["CON", "PRN"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["", ["CON"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["", ["CON"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["", [""], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["", [""], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["", [null], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["", [null], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", null, "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", null, "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", [], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", [], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON", "PRN"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON", "PRN"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", [""], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", [""], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", [null], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", [null], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["CON", null, "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["CON", null, "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["CON", [], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["CON", [], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["CON", ["CON", "PRN"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["CON", ["CON", "PRN"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["CON", ["CON"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["CON", ["CON"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["CON", [""], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["CON", [""], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["CON", [null], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["CON", [null], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", null, "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", null, "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", [], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", [], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", ["CON", "PRN"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", ["CON", "PRN"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", ["CON"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", ["CON"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", [""], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", [""], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", [null], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", [null], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", null, "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", null, "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", [], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", [], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", ["CON", "PRN"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", ["CON", "PRN"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", ["CON"], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", ["CON"], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", [""], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", [""], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", [null], "输入内容不能为 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", [null], "输入内容不能为 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], null, false]}
+{"fn": "ValidateExceptSame", "args": [null, ["CON"], null, false]}
+{"fn": "ValidateExceptSame", "args": [null, [], null, false]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "", false]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "禁止 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "%%", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", [null], "禁止 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", [""], "禁止 %", false]}
+{"fn": "ValidateExceptSame", "args": ["Con", ["CON"], "禁止 %", false]}
+{"fn": "ValidateExceptSame", "args": ["abc", null, "禁止 %", false]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], null, true]}
+{"fn": "ValidateExceptSame", "args": [null, ["CON"], null, true]}
+{"fn": "ValidateExceptSame", "args": [null, [], null, true]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "", true]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "禁止 %", true]}
+{"fn": "ValidateExceptSame", "args": ["con", ["CON"], "%%", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", [null], "禁止 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", [""], "禁止 %", true]}
+{"fn": "ValidateExceptSame", "args": ["Con", ["CON"], "禁止 %", true]}
+{"fn": "ValidateExceptSame", "args": ["abc", null, "禁止 %", true]}
+{"fn": "ValidateSame", "args": [null, null, "输入内容有误", false]}
+{"fn": "ValidateSame", "args": [null, null, "输入内容有误", true]}
+{"fn": "ValidateSame", "args": [null, "", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": [null, "", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": [null, "abc", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": [null, "abc", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": [null, "ABC", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": [null, "ABC", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["", null, "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["", null, "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["", "", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["", "", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["", "abc", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["", "abc", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["", "ABC", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["", "ABC", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["abc", null, "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["abc", null, "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["abc", "", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["abc", "", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["abc", "abc", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["abc", "abc", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["abc", "ABC", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["abc", "ABC", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["ABC", null, "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["ABC", null, "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["ABC", "", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["ABC", "", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["ABC", "abc", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["ABC", "abc", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["ABC", "ABC", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["ABC", "ABC", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["Abc", null, "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["Abc", null, "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["Abc", "", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["Abc", "", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["Abc", "abc", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["Abc", "abc", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["Abc", "ABC", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["Abc", "ABC", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": ["abc", "xyz", null, false]}
+{"fn": "ValidateSame", "args": ["abc", "ABC", null, true]}
+{"fn": "ValidateSame", "args": [null, null, null, false]}
+{"fn": "ValidateSame", "args": ["abc", "xyz", "", false]}
+{"fn": "ValidateSame", "args": ["abc", "ABC", "", true]}
+{"fn": "ValidateSame", "args": [null, null, "", false]}
+{"fn": "ValidateSame", "args": ["abc", "xyz", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["abc", "ABC", "输入内容有误", true]}
+{"fn": "ValidateSame", "args": [null, null, "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["abc", "xyz", "自定义", false]}
+{"fn": "ValidateSame", "args": ["abc", "ABC", "自定义", true]}
+{"fn": "ValidateSame", "args": [null, null, "自定义", false]}
+{"fn": "ValidateSame", "args": ["中文", "中文", "输入内容有误", false]}
+{"fn": "ValidateSame", "args": ["😀", "😀", "输入内容有误", true]}
+{"fn": "ValidateHttp", "args": [null]}
+{"fn": "ValidateHttp", "args": [""]}
+{"fn": "ValidateHttp", "args": ["/"]}
+{"fn": "ValidateHttp", "args": ["http://"]}
+{"fn": "ValidateHttp", "args": ["https://"]}
+{"fn": "ValidateHttp", "args": ["http://a.com"]}
+{"fn": "ValidateHttp", "args": ["https://a.com"]}
+{"fn": "ValidateHttp", "args": ["https://a.com/"]}
+{"fn": "ValidateHttp", "args": ["https://a.com//"]}
+{"fn": "ValidateHttp", "args": ["HTTP://a.com"]}
+{"fn": "ValidateHttp", "args": ["HTTPS://A.COM"]}
+{"fn": "ValidateHttp", "args": ["ftp://a.com"]}
+{"fn": "ValidateHttp", "args": ["http:/a.com"]}
+{"fn": "ValidateHttp", "args": ["https:a.com"]}
+{"fn": "ValidateHttp", "args": [" http://a.com"]}
+{"fn": "ValidateHttp", "args": ["ahttp://b.com"]}
+{"fn": "ValidateHttp", "args": ["http://中文"]}
+{"fn": "ValidateHttp", "args": ["https://😀"]}
+{"fn": "ValidateHttp", "args": ["https://a.com/path/"]}
+{"fn": "ValidateHttp", "args": ["http://"]}
+{"fn": "ValidateHttp", "args": ["//"]}
+{"fn": "ValidateHttp", "args": ["https://a.com/ /"]}
