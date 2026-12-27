@@ -1,0 +1,223 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "rust/cs-shim/PclCsShim.cs",
+  "language": "csharp",
+  "kind": "ffi",
+  "crate_name": "pclcs-shim-rs",
+  "exports": [
+    {
+      "name": "FromCurseForgeModLoaderType",
+      "file": "rust/cs-shim/PclCsShim.cs",
+      "line": 15,
+      "params": [
+        {
+          "name": "modLoaderType",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int",
+      "prototype": "PclCsBridge.PclCsShim.FromCurseForgeModLoaderType(int modLoaderType)"
+    },
+    {
+      "name": "ToCurseForgeModLoaderType",
+      "file": "rust/cs-shim/PclCsShim.cs",
+      "line": 19,
+      "params": [
+        {
+          "name": "loaders",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "int",
+      "prototype": "PclCsBridge.PclCsShim.ToCurseForgeModLoaderType(int loaders)"
+    },
+    {
+      "name": "WikiEntryText",
+      "file": "rust/cs-shim/PclCsShim.cs",
+      "line": 23,
+      "params": [
+        {
+          "name": "curseForgeSlug",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "modrinthSlug",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "id",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "chineseName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "popularity",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclCsBridge.PclCsShim.WikiEntryText(string curseForgeSlug, string modrinthSlug, int id, string chineseName, int popularity)"
+    },
+    {
+      "name": "OptiFineVersion",
+      "file": "rust/cs-shim/PclCsShim.cs",
+      "line": 32,
+      "params": [
+        {
+          "name": "instanceName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclCsBridge.PclCsShim.OptiFineVersion(string instanceName)"
+    },
+    {
+      "name": "McComponentsEquivalent",
+      "file": "rust/cs-shim/PclCsShim.cs",
+      "line": 50,
+      "params": [
+        {
+          "name": "minecraftVersion1",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "optiFineInstanceName1",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fabricApiVersion1",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "optiFabricVersion1",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "modLoaderKeys1",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "int[]"
+        },
+        {
+          "name": "modLoaderValues1",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "string[]"
+        },
+        {
+          "name": "minecraftVersion2",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "optiFineInstanceName2",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fabricApiVersion2",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "optiFabricVersion2",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "modLoaderKeys2",
+          "ts_type": "int[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "int[]"
+        },
+        {
+          "name": "modLoaderValues2",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "string[]"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "PclCsBridge.PclCsShim.McComponentsEquivalent(string minecraftVersion1, string optiFineInstanceName1, string fabricApiVersion1, string optiFabricVersion1, int[] modLoaderKeys1, string[] modLoaderValues1, string minecraftVersion2, string optiFineInstanceName2, string fabricApiVersion2, string optiFabricVersion2, int[] modLoaderKeys2, string[] modLoaderValues2)"
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true
+}

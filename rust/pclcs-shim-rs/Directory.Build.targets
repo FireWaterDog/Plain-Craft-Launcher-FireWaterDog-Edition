@@ -1,0 +1,11 @@
+<Project>
+  <!--
+    rust-anything 会把 PCLCS 的 ProjectReference（MeloongCore）下的源文件也复制进 Driver 的
+    Compile 项；而 rust/Directory.Build.props 又通过 ProjectReference 提供 MeloongCore.dll。
+    源码与元数据同时存在会产生 CS0121 二义性。这里移除复制进来的源文件，只保留
+    ProjectReference 提供的 MeloongCore.dll（PCLCS.dll 运行时也需要它）。
+  -->
+  <ItemGroup>
+    <Compile Remove="$(MSBuildThisFileDirectory)..\..\MeloongCore\**\*.cs" />
+  </ItemGroup>
+</Project>

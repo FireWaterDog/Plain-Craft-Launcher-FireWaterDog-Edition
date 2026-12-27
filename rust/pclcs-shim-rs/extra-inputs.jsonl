@@ -1,0 +1,275 @@
+{"fn": "FromCurseForgeModLoaderType", "args": [-2147483648]}
+{"fn": "FromCurseForgeModLoaderType", "args": [-1000]}
+{"fn": "FromCurseForgeModLoaderType", "args": [-8]}
+{"fn": "FromCurseForgeModLoaderType", "args": [-2]}
+{"fn": "FromCurseForgeModLoaderType", "args": [-1]}
+{"fn": "FromCurseForgeModLoaderType", "args": [0]}
+{"fn": "FromCurseForgeModLoaderType", "args": [1]}
+{"fn": "FromCurseForgeModLoaderType", "args": [2]}
+{"fn": "FromCurseForgeModLoaderType", "args": [3]}
+{"fn": "FromCurseForgeModLoaderType", "args": [4]}
+{"fn": "FromCurseForgeModLoaderType", "args": [5]}
+{"fn": "FromCurseForgeModLoaderType", "args": [6]}
+{"fn": "FromCurseForgeModLoaderType", "args": [7]}
+{"fn": "FromCurseForgeModLoaderType", "args": [8]}
+{"fn": "FromCurseForgeModLoaderType", "args": [9]}
+{"fn": "FromCurseForgeModLoaderType", "args": [15]}
+{"fn": "FromCurseForgeModLoaderType", "args": [16]}
+{"fn": "FromCurseForgeModLoaderType", "args": [17]}
+{"fn": "FromCurseForgeModLoaderType", "args": [23]}
+{"fn": "FromCurseForgeModLoaderType", "args": [31]}
+{"fn": "FromCurseForgeModLoaderType", "args": [32]}
+{"fn": "FromCurseForgeModLoaderType", "args": [100]}
+{"fn": "FromCurseForgeModLoaderType", "args": [255]}
+{"fn": "FromCurseForgeModLoaderType", "args": [256]}
+{"fn": "FromCurseForgeModLoaderType", "args": [1000]}
+{"fn": "FromCurseForgeModLoaderType", "args": [65536]}
+{"fn": "FromCurseForgeModLoaderType", "args": [2147483646]}
+{"fn": "FromCurseForgeModLoaderType", "args": [2147483647]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-2147483648]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-2147483647]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-1000]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-255]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-32]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-17]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-16]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-8]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-5]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-4]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-3]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-2]}
+{"fn": "ToCurseForgeModLoaderType", "args": [-1]}
+{"fn": "ToCurseForgeModLoaderType", "args": [0]}
+{"fn": "ToCurseForgeModLoaderType", "args": [1]}
+{"fn": "ToCurseForgeModLoaderType", "args": [2]}
+{"fn": "ToCurseForgeModLoaderType", "args": [3]}
+{"fn": "ToCurseForgeModLoaderType", "args": [4]}
+{"fn": "ToCurseForgeModLoaderType", "args": [5]}
+{"fn": "ToCurseForgeModLoaderType", "args": [6]}
+{"fn": "ToCurseForgeModLoaderType", "args": [7]}
+{"fn": "ToCurseForgeModLoaderType", "args": [8]}
+{"fn": "ToCurseForgeModLoaderType", "args": [9]}
+{"fn": "ToCurseForgeModLoaderType", "args": [10]}
+{"fn": "ToCurseForgeModLoaderType", "args": [11]}
+{"fn": "ToCurseForgeModLoaderType", "args": [12]}
+{"fn": "ToCurseForgeModLoaderType", "args": [13]}
+{"fn": "ToCurseForgeModLoaderType", "args": [14]}
+{"fn": "ToCurseForgeModLoaderType", "args": [15]}
+{"fn": "ToCurseForgeModLoaderType", "args": [16]}
+{"fn": "ToCurseForgeModLoaderType", "args": [17]}
+{"fn": "ToCurseForgeModLoaderType", "args": [18]}
+{"fn": "ToCurseForgeModLoaderType", "args": [19]}
+{"fn": "ToCurseForgeModLoaderType", "args": [20]}
+{"fn": "ToCurseForgeModLoaderType", "args": [21]}
+{"fn": "ToCurseForgeModLoaderType", "args": [22]}
+{"fn": "ToCurseForgeModLoaderType", "args": [23]}
+{"fn": "ToCurseForgeModLoaderType", "args": [24]}
+{"fn": "ToCurseForgeModLoaderType", "args": [25]}
+{"fn": "ToCurseForgeModLoaderType", "args": [26]}
+{"fn": "ToCurseForgeModLoaderType", "args": [27]}
+{"fn": "ToCurseForgeModLoaderType", "args": [28]}
+{"fn": "ToCurseForgeModLoaderType", "args": [29]}
+{"fn": "ToCurseForgeModLoaderType", "args": [30]}
+{"fn": "ToCurseForgeModLoaderType", "args": [31]}
+{"fn": "ToCurseForgeModLoaderType", "args": [32]}
+{"fn": "ToCurseForgeModLoaderType", "args": [33]}
+{"fn": "ToCurseForgeModLoaderType", "args": [47]}
+{"fn": "ToCurseForgeModLoaderType", "args": [48]}
+{"fn": "ToCurseForgeModLoaderType", "args": [63]}
+{"fn": "ToCurseForgeModLoaderType", "args": [64]}
+{"fn": "ToCurseForgeModLoaderType", "args": [100]}
+{"fn": "ToCurseForgeModLoaderType", "args": [127]}
+{"fn": "ToCurseForgeModLoaderType", "args": [128]}
+{"fn": "ToCurseForgeModLoaderType", "args": [255]}
+{"fn": "ToCurseForgeModLoaderType", "args": [256]}
+{"fn": "ToCurseForgeModLoaderType", "args": [1000]}
+{"fn": "ToCurseForgeModLoaderType", "args": [65535]}
+{"fn": "ToCurseForgeModLoaderType", "args": [65536]}
+{"fn": "ToCurseForgeModLoaderType", "args": [2147483646]}
+{"fn": "ToCurseForgeModLoaderType", "args": [2147483647]}
+{"fn": "WikiEntryText", "args": [null, null, 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": [null, null, 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": [null, null, -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": [null, null, 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": [null, null, -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": [null, null, 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": [null, null, -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": [null, null, 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["", "", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["", "", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["", "", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["", "", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["", "", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["", "", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["", "", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["", "", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["sodium", null, 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium", null, 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["sodium", null, -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["sodium", null, 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["sodium", null, -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["sodium", null, 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["sodium", null, -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium", null, 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": [null, "sodium", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": [null, "sodium", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": [null, "sodium", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": [null, "sodium", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": [null, "sodium", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": [null, "sodium", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": [null, "sodium", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": [null, "sodium", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium-extra", "sodium-extra-fabric", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["", null, 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["", null, 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["", null, -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["", null, 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["", null, -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["", null, 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["", null, -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["", null, 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": [null, "", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": [null, "", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": [null, "", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": [null, "", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": [null, "", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": [null, "", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": [null, "", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": [null, "", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["中文-slug", "中文", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["😀", "😀", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["a&b", "c|d", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["a\nb", "c\td", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", 0, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", 1, "钠", 1]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", -1, "钠", -1]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", 2147483647, "钠", 2147483647]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", -2147483648, "钠", -2147483648]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", 123, "钠", 456789]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", -42, "钠", 0]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium-extra", 0, "钠", -7]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, null, 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "钠", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "Sodium", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "中文 (Sodium)", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "a&b|c", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "😀 名称", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "多行\n名称", 100]}
+{"fn": "WikiEntryText", "args": ["sodium", "sodium", 10, "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", 100]}
+{"fn": "OptiFineVersion", "args": [null]}
+{"fn": "OptiFineVersion", "args": [""]}
+{"fn": "OptiFineVersion", "args": ["OptiFine_HD_U_E7"]}
+{"fn": "OptiFineVersion", "args": ["1.7.10-Forge10.13.4.1614-1.7.10-OptiFine_HD_U_E7"]}
+{"fn": "OptiFineVersion", "args": ["1.12.2-OptiFine_HD_U_G5"]}
+{"fn": "OptiFineVersion", "args": ["a-OptiFine_b-OptiFine_c"]}
+{"fn": "OptiFineVersion", "args": ["abc-OptiFine_"]}
+{"fn": "OptiFineVersion", "args": ["-OptiFine_"]}
+{"fn": "OptiFineVersion", "args": ["-OptiFine_x"]}
+{"fn": "OptiFineVersion", "args": ["x-optifine_y"]}
+{"fn": "OptiFineVersion", "args": ["x-OPTIFINE_y"]}
+{"fn": "OptiFineVersion", "args": ["-OptiFine_-OptiFine_"]}
+{"fn": "OptiFineVersion", "args": ["前缀-OptiFine_后缀-尾巴"]}
+{"fn": "OptiFineVersion", "args": ["中文-OptiFine_高清"]}
+{"fn": "OptiFineVersion", "args": ["😀-OptiFine_😀"]}
+{"fn": "OptiFineVersion", "args": ["---OptiFine_--"]}
+{"fn": "OptiFineVersion", "args": ["OptiFine_-OptiFine_HD"]}
+{"fn": "OptiFineVersion", "args": ["\t-OptiFine_x\n"]}
+{"fn": "OptiFineVersion", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-OptiFine_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"]}
+{"fn": "OptiFineVersion", "args": ["1.20.1-OptiFine_1.0.1"]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", "a-OptiFine_b", "0.15", "1.0", [1], ["47.1"], "1.20.1", "x-OptiFine_b", "0.15", "1.0", [1], ["47.1"]]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [], [], "1.20.1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": [null, null, null, null, [], [], null, null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["", "", "", "", [], [], "", "", "", "", [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [], [], "1.20.2", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [], [], null, null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": [null, null, null, null, [], [], "1.20.1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", "a-OptiFine_b", null, null, [], [], "1.20.1", "a-OptiFine_c", null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, "0.15", null, [], [], "1.20.1", null, "0.16", null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, "1.0", [], [], "1.20.1", null, null, "1.1", [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [1], ["47.1"], "1.20.1", null, null, null, [1], ["47.2"]]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [1], ["47.1"], "1.20.1", null, null, null, [4], ["47.1"]]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [1], ["47.1"], "1.20.1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [1, 4], ["47.1", "0.15"], "1.20.1", null, null, null, [1], ["47.1"]]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [], [], "1.20.1", null, null, null, [1], ["47.1"]]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [1, 4, 16], ["a", "b", "c"], "1.20.1", null, null, null, [16, 2, 1], ["c", "2", "a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1", null, null, null, [1, 4, 16], ["a", "b", "c"], "1.20.1", null, null, null, [16, 4, 1], ["c", "b", "a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1, 1], ["a", "b"], "1", null, null, null, [1], ["b"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1, 1], ["a", "b"], "1", null, null, null, [1], ["a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1, 2, 3], ["a", "b"], "1", null, null, null, [1, 2], ["a", "b"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1, 2, 3], ["a"], "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1], ["a", "b", "c"], "1", null, null, null, [1], ["a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, null, [], "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [], null, "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1], null, "1", null, null, null, [1], ["a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, null, ["a"], "1", null, null, null, [1], ["a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, null, null, null, null, null, null, null, null]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [8], ["x"], "1", null, null, null, [8], ["x"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [8], ["x"], "1", null, null, null, [16], ["x"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [-1], ["x"], "1", null, null, null, [-1], ["x"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [-1], ["x"], "1", null, null, null, [1], ["x"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [23], ["all"], "1", null, null, null, [23], ["all"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [0], ["none"], "1", null, null, null, [0], ["none"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [0], ["none"], "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1], [null], "1", null, null, null, [1], [null]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1], [null], "1", null, null, null, [1], ["a"]]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, null, [1], ["a"], "1", null, null, null, [1], [null]]}
+{"fn": "McComponentsEquivalent", "args": ["1", "", null, null, [], [], "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, "", null, [], [], "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", null, null, "", [], [], "1", null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["", null, null, null, [], [], null, null, null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", "abc", null, null, [], [], "1", "abc", null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1", "abc", null, null, [], [], "1", "ABC", null, null, [], []]}
+{"fn": "McComponentsEquivalent", "args": ["1.20.1-中文", "名前-OptiFine_版本", "织物", "光", [1, 4], ["1", "2"], "1.20.1-中文", "不同的-OptiFine_版本", "织物", "光", [4, 1], ["2", "1"]]}
+{"fn": "McComponentsEquivalent", "args": ["😀", "😀-OptiFine_😀", "😀", "😀", [16], ["😀"], "😀", "x-OptiFine_😀", "😀", "😀", [16], ["😀"]]}

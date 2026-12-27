@@ -1,0 +1,1037 @@
+{"fn":"FromCurseForgeModLoaderType","args":[1],"ok":1,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[100],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[2],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[-1],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[255],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[42],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[2147483647],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[7],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[0],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[-2147483648],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[-100],"ok":0,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[-7],"ok":0,"post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[-100],"error":"传入的枚举值 -100 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[1],"ok":1,"post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[255],"error":"传入的枚举值 255 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[-2147483648],"error":"传入的枚举值 -2147483648 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[-1],"error":"传入的枚举值 -1 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[2147483647],"error":"传入的枚举值 2147483647 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[0],"ok":0,"post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[100],"ok":0,"post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[42],"ok":0,"post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[2],"ok":3,"post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[7],"error":"传入的枚举值 Forge, LiteLoader, Fabric 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"ToCurseForgeModLoaderType","args":[-7],"error":"传入的枚举值 -7 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["E","tab\tseparated",255,"HELLO",7],"ok":"E&tab\tseparated|255|HELLO，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["ab","a\uD83D\uDE00b\uD83D\uDE00c",100,"a\uD83D\uDE00b\uD83D\uDE00c",42],"ok":"ab&a\uD83D\uDE00b\uD83D\uDE00c|100|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["  padded  abc","line1\nline2",255,":",-1],"ok":"  padded  abc&line1\nline2|255|:，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["straße","a.b.c",2147483647,"ns:key.path",0],"ok":"straße&a.b.c|2147483647|ns:key.path，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["HELLO","hello world",2147483647,"src/a/b.ts",2],"ok":"HELLO&hello world|2147483647|src/a/b.ts，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["HELLO","emoji \uD83D\uDC4D\uD83C\uDFFD mix",-2147483648,"Hello Worlda:b:c",100],"ok":"HELLO&emoji \uD83D\uDC4D\uD83C\uDFFD mix|-2147483648|Hello Worlda:b:c，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["ns:ke","\uFEFFbomns:key.path",1,"İstanbul",255],"ok":"ns:ke&\uFEFFbomns:key.path|1|İstanbul，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["ünïcödé","hello world",255,"a.b.c",100],"ok":"ünïcödé&hello world|255|a.b.c，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixline1\nline2","a",-2147483648,"emoji \uD83D\uDC4D\uD83C\uDFFD mix",2147483647],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixline1\nline2&a|-2147483648|emoji \uD83D\uDC4D\uD83C\uDFFD mix，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["line1\nline2","hello world",255,"a",2147483647],"ok":"line1\nline2&hello world|255|a，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbo","HELLO",-1,"\uFEFFbom",0],"ok":"\uFEFFbo&HELLO|-1|\uFEFFbom，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["İstanbul",":",1,":",2147483647],"ok":"İstanbul&:|1|:，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} items","  padded  ",2,"dde",100],"ok":"{name} has {count} items&  padded  |2|dde，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["a..b","a..b",7,"日本語のテキスト",1],"ok":"a..b&a..b|7|日本語のテキスト，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["",":",100,"abc",7],"ok":"&:|100|abc，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["m","key_name-1",42,"İstanbul",2147483647],"ok":"m&key_name-1|42|İstanbul，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["straße","abc",7,"",100],"ok":"straße&abc|7|，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","aß",7,"straße",2147483647],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&aß|7|straße，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","a",-1,"\uD83D\uDE00",7],"ok":"\uD83D\uDE00&a|-1|\uD83D\uDE00，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["a..b","İstanbul",255,"日本語のテキスト",2147483647],"ok":"a..b&İstanbul|255|日本語のテキスト，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a\uD83D\uDE00b\uD83D\uDE00c","./x/**/*.json",100,"\uD83D\uDE00b",1],"ok":"a\uD83D\uDE00b\uD83D\uDE00c&./x/**/*.json|100|\uD83D\uDE00b，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["straße","a\uD83D\uDE00b\uD83D\uDE00c",0,"é",1],"ok":"straße&a\uD83D\uDE00b\uD83D\uDE00c|0|é，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","hello world",1,"tab\tseparatedab",42],"ok":"\uD83D\uDE00&hello world|1|tab\tseparatedab，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["ab","line1\nline2",42,"ab",1],"ok":"ab&line1\nline2|42|ab，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["straße","abab",-100,"line1\nline2",-2147483648],"ok":"straße&abab|-100|line1\nline2，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["src/a/b.ts","tab\tseparated",7,"  padded  :",7],"ok":"src/a/b.ts&tab\tseparated|7|  padded  :，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["a","s",1,"src/a/b.ts",-1],"ok":"a&s|1|src/a/b.ts，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["İstanbul",".leadinga.b.c",-100,"bul",-1],"ok":"İstanbul&.leadinga.b.c|-100|bul，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["c","ab",255,"a\uD83D\uDE00b\uD83D\uDE00c",1],"ok":"c&ab|255|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["l","İstanbul",255,"ns:key.path",42],"ok":"l&İstanbul|255|ns:key.path，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":[".leading","ünïcödé",1,"\uD83D\uDE00",2],"ok":".leading&ünïcödé|1|\uD83D\uDE00，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["é","Hello World",0,"hello world",7],"ok":"é&Hello World|0|hello world，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["src/a/b.ts","  padded  é",0,"日本語のテキストa\uD83D\uDE00b\uD83D\uDE00c",100],"ok":"src/a/b.ts&  padded  é|0|日本語のテキストa\uD83D\uDE00b\uD83D\uDE00c，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} itemstrailing.","\uD83D\uDE00",-1,"a\uD83D\uDE00b\uD83D\uDE00c",2147483647],"ok":"{name} has {count} itemstrailing.&\uD83D\uDE00|-1|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a\uD83D\uDE00b\uD83D\uDE00c","aa",42,"trailing.HELLO",1],"ok":"a\uD83D\uDE00b\uD83D\uDE00c&aa|42|trailing.HELLO，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["src/a/b.ts","om",1,"\uFEFFbom",2],"ok":"src/a/b.ts&om|1|\uFEFFbom，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","line1\nline2",0,"{name} has {count} items",100],"ok":"\uD83D\uDE00&line1\nline2|0|{name} has {count} items，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["İstanbul","a",-1,"line1\nline2",100],"ok":"İstanbul&a|-1|line1\nline2，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["src/a/b.tsab","  padded  ",1,"a.b.c\uD83D\uDE00",42],"ok":"src/a/b.tsab&  padded  |1|a.b.c\uD83D\uDE00，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["HELLO","a",-100,"\uD83D\uDE00",42],"ok":"HELLO&a|-100|\uD83D\uDE00，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["key_name-1","ΣΊΣΥΦΟΣ",-100,"é",-1],"ok":"key_name-1&ΣΊΣΥΦΟΣ|-100|é，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","日本語のテキスト",2147483647,"HELLO",2],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&日本語のテキスト|2147483647|HELLO，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキスト","\uD83D\uDE00",255,".leading",1],"ok":"日本語のテキスト&\uD83D\uDE00|255|.leading，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["hello world","",100,"a:b:c",1],"ok":"hello world&|100|a:b:c，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["trailing.","é",42,"t",1],"ok":"trailing.&é|42|t，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["HELLO","́",0,"é",255],"ok":"HELLO&́|0|é，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["HELLO","abc",2,"",42],"ok":"HELLO&abc|2|，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキスト","ra",255,"trailing.",255],"ok":"日本語のテキスト&ra|255|trailing.，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a.b.csrc/a/b.ts","a\uD83D\uDE00",-1,"\uFEFFbom",2147483647],"ok":"a.b.csrc/a/b.ts&a\uD83D\uDE00|-1|\uFEFFbom，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a:b:c","a",2,"hello world",255],"ok":"a:b:c&a|2|hello world，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["ünïcödé","",2147483647,"日本語のテキスト",42],"ok":"ünïcödé&|2147483647|日本語のテキスト，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["abca\uD83D\uDE00b\uD83D\uDE00c","./x/**/*.json",-1,"./x/**/*.json",-100],"ok":"abca\uD83D\uDE00b\uD83D\uDE00c&./x/**/*.json|-1|./x/**/*.json，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":[":","src/a/b.ts",1,"a:b:c",2147483647],"ok":":&src/a/b.ts|1|a:b:c，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a\uD83D\uDE00b\uD83D\uDE00c","e",0,"straße",7],"ok":"a\uD83D\uDE00b\uD83D\uDE00c&e|0|straße，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":[":",":",-100,"./x/**/*.json",100],"ok":":&:|-100|./x/**/*.json，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["abtab\tseparated","abca",2147483647,"emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c",-2147483648],"ok":"abtab\tseparated&abca|2147483647|emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} items","hello",7,"key_name-1",255],"ok":"{name} has {count} items&hello|7|key_name-1，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a..b",".B",1,"abc",2],"ok":"a..b&.B|1|abc，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":[" mi","Hello World",-100,"emoji \uD83D\uDC4D\uD83C\uDFFD mix",42],"ok":" mi&Hello World|-100|emoji \uD83D\uDC4D\uD83C\uDFFD mix，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ","a",1,"{name} has {count} items",100],"ok":"ΣΊΣΥΦΟΣ&a|1|{name} has {count} items，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","hellostraße",1,"a..b",7],"ok":"\uD83D\uDE00&hellostraße|1|a..b，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["straße","ünïcödé",2,"\uFEFFbom",2],"ok":"straße&ünïcödé|2|\uFEFFbom，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ  padded  ","ns:key.path",-2147483648,"  padded  ",7],"ok":"ΣΊΣΥΦΟΣ  padded  &ns:key.path|-2147483648|  padded  ，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["R",":",-1,"hello world",2147483647],"ok":"R&:|-1|hello world，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキスト","hello",-1,"ns:key.path",0],"ok":"日本語のテキスト&hello|-1|ns:key.path，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["a..b","abtrailing.",100,"a\uD83D\uDE00b\uD83D\uDE00c",-2147483648],"ok":"a..b&abtrailing.|100|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["key_name-1","{name} has {count} items",2147483647,"İstanbul",-1],"ok":"key_name-1&{name} has {count} items|2147483647|İstanbul，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbomünïcödé","HELLO",2147483647,"日本語のテキスト.leading",-2147483648],"ok":"\uFEFFbomünïcödé&HELLO|2147483647|日本語のテキスト.leading，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","straßehello world",2147483647,"emoji \uD83D\uDC4D\uD83C\uDFFD mixns:key.path",255],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&straßehello world|2147483647|emoji \uD83D\uDC4D\uD83C\uDFFD mixns:key.path，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":[":a.b.c","ab",2147483647,".",-2147483648],"ok":":a.b.c&ab|2147483647|.，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["..b","\uD83D\uDE00",255,"a..b",255],"ok":"..b&\uD83D\uDE00|255|a..b，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a..b  padded  ","hello",7,"a.",-2147483648],"ok":"a..b  padded  &hello|7|a.，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["stanbul","İstanbula\uD83D\uDE00b\uD83D\uDE00c",-2147483648,"ünïcödé",255],"ok":"stanbul&İstanbula\uD83D\uDE00b\uD83D\uDE00c|-2147483648|ünïcödé，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a:b:c","hello world",255,"ab",7],"ok":"a:b:c&hello world|255|ab，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["a:b:c","aba:b:c",2147483647,"a:b:ca",2147483647],"ok":"a:b:c&aba:b:c|2147483647|a:b:ca，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ",-2147483648,"é",-2147483648],"ok":"ΣΊΣΥΦΟΣ&ΣΊΣΥΦΟΣ|-2147483648|é，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["é","日本語のテキスト",255,"key_name-1",2147483647],"ok":"é&日本語のテキスト|255|key_name-1，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a..b","abc",1,":",1],"ok":"a..b&abc|1|:，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["} H","{name} has {count} items\uFEFFbom",-2147483648,"trailing.",0],"ok":"} H&{name} has {count} items\uFEFFbom|-2147483648|trailing.，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["straße","./x/**/*.json",-1,"ΣΊΣΥΦΟΣ",-1],"ok":"straße&./x/**/*.json|-1|ΣΊΣΥΦΟΣ，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ","ab",7,"\uFEFFbom",-1],"ok":"ΣΊΣΥΦΟΣ&ab|7|\uFEFFbom，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["key_name-1ab","éstraße",0,"./x/**/*.json",-2147483648],"ok":"key_name-1ab&éstraße|0|./x/**/*.json，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":[".leading","a..b",2,"hello world{name} has {count} items",-2147483648],"ok":".leading&a..b|2|hello world{name} has {count} items，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbom","éab",-1,"a.b.c",42],"ok":"\uFEFFbom&éab|-1|a.b.c，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":[".leading","  padded  ",-2147483648,"hello world",-100],"ok":".leading&  padded  |-2147483648|hello world，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["abc","a:b:c",-100,"key_name-1trailing.",2],"ok":"abc&a:b:c|-100|key_name-1trailing.，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["a..b","src/a/b.ts",7,"Hello World",100],"ok":"a..b&src/a/b.ts|7|Hello World，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":[":",":",2147483647,"straße",2147483647],"ok":":&:|2147483647|straße，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["é.leading","line1\nline2",255,"ΣΊΣΥΦΟΣ",42],"ok":"é.leading&line1\nline2|255|ΣΊΣΥΦΟΣ，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["hello","abc",-1,"key_name-1",-100],"ok":"hello&abc|-1|key_name-1，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":[":","straße",255,":",255],"ok":":&straße|255|:，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a:b:c","Hello World",255,"ünïcödé",-100],"ok":"a:b:c&Hello World|255|ünïcödé，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ{name} has {count} items","a..b",-1,"hello world",-1],"ok":"ΣΊΣΥΦΟΣ{name} has {count} items&a..b|-1|hello world，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} items","line1\nline2",7," has {count}",255],"ok":"{name} has {count} items&line1\nline2|7| has {count}，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["straße",":",-100,":",-2147483648],"ok":"straße&:|-100|:，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["abc","hellohello",-1,"a",2],"ok":"abc&hellohello|-1|a，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ","a.b.chello",100,"",2147483647],"ok":"ΣΊΣΥΦΟΣ&a.b.chello|100|，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["hello","straße",-2147483648,"ΣΊΣΥΦΟΣ",42],"ok":"hello&straße|-2147483648|ΣΊΣΥΦΟΣ，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["  padded  ΣΊΣΥΦΟΣ","{name} has {count} items",42,"abc./x/**/*.json",-100],"ok":"  padded  ΣΊΣΥΦΟΣ&{name} has {count} items|42|abc./x/**/*.json，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["a\uD83D\uDE00b\uD83D\uDE00c","\uD83D\uDE00",-2147483648,"a.b.c",2],"ok":"a\uD83D\uDE00b\uD83D\uDE00c&\uD83D\uDE00|-2147483648|a.b.c，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキスト","キ",2,"emoji \uD83D\uDC4D\uD83C\uDFFD mix",-100],"ok":"日本語のテキスト&キ|2|emoji \uD83D\uDC4D\uD83C\uDFFD mix，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["line1\nline2","trailing.",42,"Hello Worldé",-100],"ok":"line1\nline2&trailing.|42|Hello Worldé，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":[".leadingHello World","emoji \uD83D\uDC4D\uD83C\uDFFD mix",7,"a",100],"ok":".leadingHello World&emoji \uD83D\uDC4D\uD83C\uDFFD mix|7|a，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["",":",1,".leading",2147483647],"ok":"&:|1|.leading，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbom","{name} has {count} items",-1," i",255],"ok":"\uFEFFbom&{name} has {count} items|-1| i，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a.b.c","b",1,"ab",-1],"ok":"a.b.c&b|1|ab，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["  padded  Hello World","Hello World",-100,"ns:key.path",255],"ok":"  padded  Hello World&Hello World|-100|ns:key.path，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["straße","emoji \uD83D\uDC4D\uD83C\uDFFD mix",2147483647,"ns:key.path",2],"ok":"straße&emoji \uD83D\uDC4D\uD83C\uDFFD mix|2147483647|ns:key.path，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["ünïcödé","a",2147483647,"./x/**/*.json",100],"ok":"ünïcödé&a|2147483647|./x/**/*.json，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["abab","trailing.",100,"a\uD83D\uDE00b\uD83D\uDE00c",2147483647],"ok":"abab&trailing.|100|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["key_name-1src/a/b.ts","./x/**/*.json",-1,"a:b:c",100],"ok":"key_name-1src/a/b.ts&./x/**/*.json|-1|a:b:c，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["  padded  ","日本語のテキスト",7,"line1\nline2",1],"ok":"  padded  &日本語のテキスト|7|line1\nline2，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} items","  padded  ",42,"\uD83D\uDE00",7],"ok":"{name} has {count} items&  padded  |42|\uD83D\uDE00，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["HELLO","İstanbul",-2147483648,"",255],"ok":"HELLO&İstanbul|-2147483648|，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["HELLO","line1\nline2",7,"in",100],"ok":"HELLO&line1\nline2|7|in，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["ünïcödé\uD83D\uDE00","a.b.ca\uD83D\uDE00b\uD83D\uDE00c",1,"nïcöd",100],"ok":"ünïcödé\uD83D\uDE00&a.b.ca\uD83D\uDE00b\uD83D\uDE00c|1|nïcöd，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣa:b:c","straßeé",0,".leading",-1],"ok":"ΣΊΣΥΦΟΣa:b:c&straßeé|0|.leading，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["trailing.","日本語のテキスト",100,":",255],"ok":"trailing.&日本語のテキスト|100|:，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["","b",-100,"İstanbul",0],"ok":"&b|-100|İstanbul，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","ab",-2147483648,"a\uD83D\uDE00b\uD83D\uDE00c",255],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&ab|-2147483648|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["a..ba..b","emoji \uD83D\uDC4D\uD83C\uDFFD mix",255,"  padded  ",42],"ok":"a..ba..b&emoji \uD83D\uDC4D\uD83C\uDFFD mix|255|  padded  ，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbom","\uFEFFb",42,"HELLO",2147483647],"ok":"\uFEFFbom&\uFEFFb|42|HELLO，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a:b:c","\uD83D\uDE00a:b:c",7,"c",0],"ok":"a:b:c&\uD83D\uDE00a:b:c|7|c，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbom{name} has {count} items","\uFEFFbom",1,"straße",2147483647],"ok":"\uFEFFbom{name} has {count} items&\uFEFFbom|1|straße，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["é","line1\nline2",2,"Hello World",-100],"ok":"é&line1\nline2|2|Hello World，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["line1\nline2","ne2",2,"tab\tseparated",7],"ok":"line1\nline2&ne2|2|tab\tseparated，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["ab","abc",2,"straße",255],"ok":"ab&abc|2|straße，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","./x/**/*.jsonab",2147483647,"a\uD83D\uDE00b\uD83D\uDE00c",2147483647],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&./x/**/*.jsonab|2147483647|a\uD83D\uDE00b\uD83D\uDE00c，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} items:","ab",0,"a\uFEFFbom",1],"ok":"{name} has {count} items:&ab|0|a\uFEFFbom，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["trailing.","src/a/b.ts",2147483647,"İstanbul",42],"ok":"trailing.&src/a/b.ts|2147483647|İstanbul，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbom","日本語のテキストa",0,"src/a/b.tsabc",7],"ok":"\uFEFFbom&日本語のテキストa|0|src/a/b.tsabc，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["a\uD83D\uDE00b\uD83D\uDE00ctrailing.","g",-2147483648,"日本語のテキスト",-2147483648],"ok":"a\uD83D\uDE00b\uD83D\uDE00ctrailing.&g|-2147483648|日本語のテキスト，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["ns:key.path","ΣΊΣΥΦΟΣ",7,"ünïcödé",2147483647],"ok":"ns:key.path&ΣΊΣΥΦΟΣ|7|ünïcödé，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["ünïcödé","é",42,"src/a/b.ts",1],"ok":"ünïcödé&é|42|src/a/b.ts，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":[":","a\uD83D\uDE00b\uD83D\uDE00ctrailing.",-1,"./x/**/*.json",0],"ok":":&a\uD83D\uDE00b\uD83D\uDE00ctrailing.|-1|./x/**/*.json，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["é","É",0,"ab",2],"ok":"é&É|0|ab，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["  padded  ","a",1,"DDED ",42],"ok":"  padded  &a|1|DDED ，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["tab\tseparatedHELLO","straße日本語のテキスト",1,"ünïcödé",7],"ok":"tab\tseparatedHELLO&straße日本語のテキスト|1|ünïcödé，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","src/a/b.ts",42,"key_name-1",-100],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&src/a/b.ts|42|key_name-1，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","ns:key.path",-1,"trailing.",2],"ok":"./x/**/*.json&ns:key.path|-1|trailing.，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["a:b:c",":",-2147483648,"line1\nline2",7],"ok":"a:b:c&:|-2147483648|line1\nline2，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["key_name-1","trailing.",7,"straße",-2147483648],"ok":"key_name-1&trailing.|7|straße，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":[":","  ",2,"  padded  ",-2147483648],"ok":":&  |2|  padded  ，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["  padded  tab\tseparated","́",100,"é",2147483647],"ok":"  padded  tab\tseparated&́|100|é，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキスト",":",7,"hello world",7],"ok":"日本語のテキスト&:|7|hello world，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["éline1\nline2","{name} has {count} items",2,"ünïcödé",1],"ok":"éline1\nline2&{name} has {count} items|2|ünïcödé，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["abkey_name-1","src/a/b.tsstraße",-1,"./x/**/*.json",2],"ok":"abkey_name-1&src/a/b.tsstraße|-1|./x/**/*.json，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["a.b.c",".leading",0,"key_name-1",2],"ok":"a.b.c&.leading|0|key_name-1，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["b.c","a..b",-100,"a.b.c",100],"ok":"b.c&a..b|-100|a.b.c，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["ab","straße",-2147483648,"Hello World",0],"ok":"ab&straße|-2147483648|Hello World，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["ns:key.path","hello world",0,"a..b",255],"ok":"ns:key.path&hello world|0|a..b，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["hello world","tab\tseparated",-2147483648,"line1\nline2",2147483647],"ok":"hello world&tab\tseparated|-2147483648|line1\nline2，浏览量 2147483647","post":true}
+{"fn":"WikiEntryText","args":["a",".leading",100,"ns:key.path",100],"ok":"a&.leading|100|ns:key.path，浏览量 100","post":true}
+{"fn":"WikiEntryText","args":["a.leading","tab\tseparated",-1,"lead",1],"ok":"a.leading&tab\tseparated|-1|lead，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["line1\nline2","has",2147483647,"{name} has {count} items",0],"ok":"line1\nline2&has|2147483647|{name} has {count} items，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["1\n","trailing.",-100,"line1\nline2",7],"ok":"1\n&trailing.|-100|line1\nline2，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["Hello Wo","hello",7,"Hello World",2],"ok":"Hello Wo&hello|7|Hello World，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["HELLO","ünïcödé",1,"  padded  ",255],"ok":"HELLO&ünïcödé|1|  padded  ，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["HELLO","line1\nline2hello world",1,"ünïcödé",-1],"ok":"HELLO&line1\nline2hello world|1|ünïcödé，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキストé","  padded  ",42,":",255],"ok":"日本語のテキストé&  padded  |42|:，浏览量 255","post":true}
+{"fn":"WikiEntryText","args":["Hello World","src/a/b.ts",0,"/",0],"ok":"Hello World&src/a/b.ts|0|/，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["key_name-1","1",255,"ab",-1],"ok":"key_name-1&1|255|ab，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["  padded  a:b:c","hello world",-2147483648,"HELLO  padded  ",-2147483648],"ok":"  padded  a:b:c&hello world|-2147483648|HELLO  padded  ，浏览量 -2147483648","post":true}
+{"fn":"WikiEntryText","args":["ab","ünïcödé",7,"trailing.",7],"ok":"ab&ünïcödé|7|trailing.，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["ünïcödé","{name} has {count} items",-100,"{name} has {count} items",0],"ok":"ünïcödé&{name} has {count} items|-100|{name} has {count} items，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","日本語のテキスト",-100,"a.b.c",-100],"ok":"\uD83D\uDE00&日本語のテキスト|-100|a.b.c，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["HELLO","key_name-1",100,"ns:key.path",-100],"ok":"HELLO&key_name-1|100|ns:key.path，浏览量 -100","post":true}
+{"fn":"WikiEntryText","args":["ünïcödéabc","line1\nline2",0,"abc",0],"ok":"ünïcödéabc&line1\nline2|0|abc，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["HELLO{name} has {count} items","epa",100,"tab\tseparated:",2],"ok":"HELLO{name} has {count} items&epa|100|tab\tseparated:，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","a\uD83D\uDE00b\uD83D\uDE00c",1,"a.b.c",7],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&a\uD83D\uDE00b\uD83D\uDE00c|1|a.b.c，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["{name} has {count} items","{name} has {count} items",0,"\uD83D\uDE00",0],"ok":"{name} has {count} items&{name} has {count} items|0|\uD83D\uDE00，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["ey.pa","ns:key.path",255,"\uD83D\uDE00",1],"ok":"ey.pa&ns:key.path|255|\uD83D\uDE00，浏览量 1","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣhello world","日本語のテキスト",2147483647,"tab\tseparated",7],"ok":"ΣΊΣΥΦΟΣhello world&日本語のテキスト|2147483647|tab\tseparated，浏览量 7","post":true}
+{"fn":"WikiEntryText","args":["日本語のテキスト./x/**/*.json","Hello World",1,"aline1\nline2",-1],"ok":"日本語のテキスト./x/**/*.json&Hello World|1|aline1\nline2，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","ji \uD83D\uDC4D\uD83C\uDFFD ",2,"emoji \uD83D\uDC4D\uD83C\uDFFD mix",0],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix&ji \uD83D\uDC4D\uD83C\uDFFD |2|emoji \uD83D\uDC4D\uD83C\uDFFD mix，浏览量 0","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ:","ΦΟΣ",0,"ünïcödéabc",2],"ok":"ΣΊΣΥΦΟΣ:&ΦΟΣ|0|ünïcödéabc，浏览量 2","post":true}
+{"fn":"WikiEntryText","args":["héllo wörld","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"héllo wörld&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"\uD83D\uDC4D\uD83C\uDFFD thumbs&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["日本語","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"日本語&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["é","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"é&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["İstanbul","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"İstanbul&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["straße","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"straße&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["ılık ırmak","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"ılık ırmak&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["a\u00A0b","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"a\u00A0b&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["ΣΊΣΥΦΟΣ","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"ΣΊΣΥΦΟΣ&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["a\uD83D\uDE00b","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"a\uD83D\uDE00b&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["\uFEFFbom","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"\uFEFFbom&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["a²b x½ y①","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"a²b x½ y①&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["aⅠb Ⅻ","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"aⅠb Ⅻ&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["a\uD801\uDC00b \uD835\uDC00bc","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"a\uD801\uDC00b \uD835\uDC00bc&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["कि ٣٤","\uD83D\uDE00İstanbul",2147483647,"HELLO",42],"ok":"कि ٣٤&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","héllo wörld",2147483647,"HELLO",42],"ok":"./x/**/*.json&héllo wörld|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDC4D\uD83C\uDFFD thumbs",2147483647,"HELLO",42],"ok":"./x/**/*.json&\uD83D\uDC4D\uD83C\uDFFD thumbs|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","日本語",2147483647,"HELLO",42],"ok":"./x/**/*.json&日本語|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","",2147483647,"HELLO",42],"ok":"./x/**/*.json&|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","é",2147483647,"HELLO",42],"ok":"./x/**/*.json&é|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","İstanbul",2147483647,"HELLO",42],"ok":"./x/**/*.json&İstanbul|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","straße",2147483647,"HELLO",42],"ok":"./x/**/*.json&straße|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","ılık ırmak",2147483647,"HELLO",42],"ok":"./x/**/*.json&ılık ırmak|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family",2147483647,"HELLO",42],"ok":"./x/**/*.json&\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","a\u00A0b",2147483647,"HELLO",42],"ok":"./x/**/*.json&a\u00A0b|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","ΣΊΣΥΦΟΣ",2147483647,"HELLO",42],"ok":"./x/**/*.json&ΣΊΣΥΦΟΣ|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","a\uD83D\uDE00b",2147483647,"HELLO",42],"ok":"./x/**/*.json&a\uD83D\uDE00b|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uFEFFbom",2147483647,"HELLO",42],"ok":"./x/**/*.json&\uFEFFbom|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","a²b x½ y①",2147483647,"HELLO",42],"ok":"./x/**/*.json&a²b x½ y①|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","aⅠb Ⅻ",2147483647,"HELLO",42],"ok":"./x/**/*.json&aⅠb Ⅻ|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","a\uD801\uDC00b \uD835\uDC00bc",2147483647,"HELLO",42],"ok":"./x/**/*.json&a\uD801\uDC00b \uD835\uDC00bc|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","कि ٣٤",2147483647,"HELLO",42],"ok":"./x/**/*.json&कि ٣٤|2147483647|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",-7,"HELLO",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|-7|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",-1,"HELLO",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|-1|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",0,"HELLO",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|0|HELLO，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"héllo wörld",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|héllo wörld，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"\uD83D\uDC4D\uD83C\uDFFD thumbs",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|\uD83D\uDC4D\uD83C\uDFFD thumbs，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"日本語",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|日本語，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"é",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|é，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"İstanbul",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|İstanbul，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"straße",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|straße，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"ılık ırmak",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|ılık ırmak，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"a\u00A0b",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|a\u00A0b，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"ΣΊΣΥΦΟΣ",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|ΣΊΣΥΦΟΣ，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"a\uD83D\uDE00b",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|a\uD83D\uDE00b，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"\uFEFFbom",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|\uFEFFbom，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"a²b x½ y①",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|a²b x½ y①，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"aⅠb Ⅻ",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|aⅠb Ⅻ，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"a\uD801\uDC00b \uD835\uDC00bc",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|a\uD801\uDC00b \uD835\uDC00bc，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"कि ٣٤",42],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|कि ٣٤，浏览量 42","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"HELLO",-7],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 -7","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"HELLO",-1],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 -1","post":true}
+{"fn":"WikiEntryText","args":["./x/**/*.json","\uD83D\uDE00İstanbul",2147483647,"HELLO",0],"ok":"./x/**/*.json&\uD83D\uDE00İstanbul|2147483647|HELLO，浏览量 0","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödé"],"ok":"ünïcödé","post":true}
+{"fn":"OptiFineVersion","args":["日本語のテキスト  padded  "],"ok":"日本語のテキスト  padded  ","post":true}
+{"fn":"OptiFineVersion","args":["hello world{name} has {count} items"],"ok":"hello world{name} has {count} items","post":true}
+{"fn":"OptiFineVersion","args":[".leadingHello World"],"ok":".leadingHello World","post":true}
+{"fn":"OptiFineVersion","args":["a..b"],"ok":"a..b","post":true}
+{"fn":"OptiFineVersion","args":["abemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"abemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["Hello WorldHello World"],"ok":"Hello WorldHello World","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} items"],"ok":"{name} has {count} items","post":true}
+{"fn":"OptiFineVersion","args":["hello"],"ok":"hello","post":true}
+{"fn":"OptiFineVersion","args":["ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["a:b:c"],"ok":"a:b:c","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.path"],"ok":"ns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2"],"ok":"line1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["abc\uFEFFbom"],"ok":"abc\uFEFFbom","post":true}
+{"fn":"OptiFineVersion","args":["é"],"ok":"é","post":true}
+{"fn":"OptiFineVersion","args":["a"],"ok":"a","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00"],"ok":"\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["日本語のテキスト"],"ok":"日本語のテキスト","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödéİstanbul"],"ok":"ünïcödéİstanbul","post":true}
+{"fn":"OptiFineVersion","args":["hello worldab"],"ok":"hello worldab","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparated"],"ok":"tab\tseparated","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["  padded    padded  "],"ok":"  padded    padded  ","post":true}
+{"fn":"OptiFineVersion","args":["HELLO"],"ok":"HELLO","post":true}
+{"fn":"OptiFineVersion","args":[":"],"ok":":","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1"],"ok":"key_name-1","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} itemshello world"],"ok":"{name} has {count} itemshello world","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbom"],"ok":"\uFEFFbom","post":true}
+{"fn":"OptiFineVersion","args":["İstanbul"],"ok":"İstanbul","post":true}
+{"fn":"OptiFineVersion","args":["straße"],"ok":"straße","post":true}
+{"fn":"OptiFineVersion","args":["a..bstraße"],"ok":"a..bstraße","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.pathstraße"],"ok":"ns:key.pathstraße","post":true}
+{"fn":"OptiFineVersion","args":["abc"],"ok":"abc","post":true}
+{"fn":"OptiFineVersion","args":["src/a/b.ts"],"ok":"src/a/b.ts","post":true}
+{"fn":"OptiFineVersion","args":["ab./x/**/*.json"],"ok":"ab./x/**/*.json","post":true}
+{"fn":"OptiFineVersion","args":["trailing."],"ok":"trailing.","post":true}
+{"fn":"OptiFineVersion","args":[".leading"],"ok":".leading","post":true}
+{"fn":"OptiFineVersion","args":["HELLO:"],"ok":"HELLO:","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} itemsa"],"ok":"{name} has {count} itemsa","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} itemsabc"],"ok":"{name} has {count} itemsabc","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"\uD83D\uDE00emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":[".leadingab"],"ok":".leadingab","post":true}
+{"fn":"OptiFineVersion","args":["helloline1\nline2"],"ok":"helloline1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixstraße"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixstraße","post":true}
+{"fn":"OptiFineVersion","args":["hello world"],"ok":"hello world","post":true}
+{"fn":"OptiFineVersion","args":[""],"ok":"","post":true}
+{"fn":"OptiFineVersion","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"key_name-1a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["helloΣΊΣΥΦΟΣ"],"ok":"helloΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["straßea:b:c"],"ok":"straßea:b:c","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.pathHELLO"],"ok":"ns:key.pathHELLO","post":true}
+{"fn":"OptiFineVersion","args":["a:b:cemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"a:b:cemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix\uD83D\uDE00"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["./x/**/*.json"],"ok":"./x/**/*.json","post":true}
+{"fn":"OptiFineVersion","args":["İstanbula.b.c"],"ok":"İstanbula.b.c","post":true}
+{"fn":"OptiFineVersion","args":["straße日本語のテキスト"],"ok":"straße日本語のテキスト","post":true}
+{"fn":"OptiFineVersion","args":["a.b.c"],"ok":"a.b.c","post":true}
+{"fn":"OptiFineVersion","args":["ab"],"ok":"ab","post":true}
+{"fn":"OptiFineVersion","args":["éHello World"],"ok":"éHello World","post":true}
+{"fn":"OptiFineVersion","args":["a:"],"ok":"a:","post":true}
+{"fn":"OptiFineVersion","args":["HELLOΣΊΣΥΦΟΣ"],"ok":"HELLOΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["aHELLO"],"ok":"aHELLO","post":true}
+{"fn":"OptiFineVersion","args":["Hello World"],"ok":"Hello World","post":true}
+{"fn":"OptiFineVersion","args":["a\uD83D\uDE00b\uD83D\uDE00ckey_name-1"],"ok":"a\uD83D\uDE00b\uD83D\uDE00ckey_name-1","post":true}
+{"fn":"OptiFineVersion","args":["a..bemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"a..bemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["  padded  "],"ok":"  padded  ","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparated\uD83D\uDE00"],"ok":"tab\tseparated\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worldstraße"],"ok":"Hello Worldstraße","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1日本語のテキスト"],"ok":"key_name-1日本語のテキスト","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2a.b.c"],"ok":"line1\nline2a.b.c","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFboma"],"ok":"\uFEFFboma","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbomns:key.path"],"ok":"\uFEFFbomns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["abcsrc/a/b.ts"],"ok":"abcsrc/a/b.ts","post":true}
+{"fn":"OptiFineVersion","args":["ΣΊΣΥΦΟΣa.b.c"],"ok":"ΣΊΣΥΦΟΣa.b.c","post":true}
+{"fn":"OptiFineVersion","args":["ΣΊΣΥΦΟΣ\uD83D\uDE00"],"ok":"ΣΊΣΥΦΟΣ\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00\uD83D\uDE00"],"ok":"\uD83D\uDE00\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["abİstanbul"],"ok":"abİstanbul","post":true}
+{"fn":"OptiFineVersion","args":["helloHello World"],"ok":"helloHello World","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1hello world"],"ok":"key_name-1hello world","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.patha:b:c"],"ok":"ns:key.patha:b:c","post":true}
+{"fn":"OptiFineVersion","args":["HELLOab"],"ok":"HELLOab","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worldns:key.path"],"ok":"Hello Worldns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["abcünïcödé"],"ok":"abcünïcödé","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixtrailing."],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixtrailing.","post":true}
+{"fn":"OptiFineVersion","args":["a:b:cHELLO"],"ok":"a:b:cHELLO","post":true}
+{"fn":"OptiFineVersion","args":["hello worldΣΊΣΥΦΟΣ"],"ok":"hello worldΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2é"],"ok":"line1\nline2é","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.patha..b"],"ok":"ns:key.patha..b","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worldkey_name-1"],"ok":"Hello Worldkey_name-1","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbom:"],"ok":"\uFEFFbom:","post":true}
+{"fn":"OptiFineVersion","args":["a.b.ckey_name-1"],"ok":"a.b.ckey_name-1","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2tab\tseparated"],"ok":"line1\nline2tab\tseparated","post":true}
+{"fn":"OptiFineVersion","args":["src/a/b.tsΣΊΣΥΦΟΣ"],"ok":"src/a/b.tsΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["aa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"aa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2\uD83D\uDE00"],"ok":"line1\nline2\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["hello:"],"ok":"hello:","post":true}
+{"fn":"OptiFineVersion","args":["日本語のテキストtrailing."],"ok":"日本語のテキストtrailing.","post":true}
+{"fn":"OptiFineVersion","args":["straßea..b"],"ok":"straßea..b","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbomünïcödé"],"ok":"\uFEFFbomünïcödé","post":true}
+{"fn":"OptiFineVersion","args":["straßea\uD83D\uDE00b\uD83D\uDE00c"],"ok":"straßea\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["HELLOsrc/a/b.ts"],"ok":"HELLOsrc/a/b.ts","post":true}
+{"fn":"OptiFineVersion","args":["İstanbulabc"],"ok":"İstanbulabc","post":true}
+{"fn":"OptiFineVersion","args":["日本語のテキストa.b.c"],"ok":"日本語のテキストa.b.c","post":true}
+{"fn":"OptiFineVersion","args":["hello world\uD83D\uDE00"],"ok":"hello world\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["abline1\nline2"],"ok":"abline1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["a\uD83D\uDE00b\uD83D\uDE00ca.b.c"],"ok":"a\uD83D\uDE00b\uD83D\uDE00ca.b.c","post":true}
+{"fn":"OptiFineVersion","args":["helloa.b.c"],"ok":"helloa.b.c","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödétrailing."],"ok":"ünïcödétrailing.","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbomHELLO"],"ok":"\uFEFFbomHELLO","post":true}
+{"fn":"OptiFineVersion","args":["hello worldkey_name-1"],"ok":"hello worldkey_name-1","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worldé"],"ok":"Hello Worldé","post":true}
+{"fn":"OptiFineVersion","args":["trailing.ünïcödé"],"ok":"trailing.ünïcödé","post":true}
+{"fn":"OptiFineVersion","args":["aa.b.c"],"ok":"aa.b.c","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparatedns:key.path"],"ok":"tab\tseparatedns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["a\uD83D\uDE00b\uD83D\uDE00chello world"],"ok":"a\uD83D\uDE00b\uD83D\uDE00chello world","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparatedHELLO"],"ok":"tab\tseparatedHELLO","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbomemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"\uFEFFbomemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} itemssrc/a/b.ts"],"ok":"{name} has {count} itemssrc/a/b.ts","post":true}
+{"fn":"OptiFineVersion","args":["éline1\nline2"],"ok":"éline1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["trailing.ns:key.path"],"ok":"trailing.ns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödé{name} has {count} items"],"ok":"ünïcödé{name} has {count} items","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.pathns:key.path"],"ok":"ns:key.pathns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["ab\uFEFFbom"],"ok":"ab\uFEFFbom","post":true}
+{"fn":"OptiFineVersion","args":["abca"],"ok":"abca","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixa","post":true}
+{"fn":"OptiFineVersion","args":["./x/**/*.json{name} has {count} items"],"ok":"./x/**/*.json{name} has {count} items","post":true}
+{"fn":"OptiFineVersion","args":["helloa..b"],"ok":"helloa..b","post":true}
+{"fn":"OptiFineVersion","args":["./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["straßeemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"straßeemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["é{name} has {count} items"],"ok":"é{name} has {count} items","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} itemsa.b.c"],"ok":"{name} has {count} itemsa.b.c","post":true}
+{"fn":"OptiFineVersion","args":["ΣΊΣΥΦΟΣstraße"],"ok":"ΣΊΣΥΦΟΣstraße","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1a"],"ok":"key_name-1a","post":true}
+{"fn":"OptiFineVersion","args":["a.b.chello"],"ok":"a.b.chello","post":true}
+{"fn":"OptiFineVersion","args":["hello worldhello world"],"ok":"hello worldhello world","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worldhello world"],"ok":"Hello Worldhello world","post":true}
+{"fn":"OptiFineVersion","args":["abkey_name-1"],"ok":"abkey_name-1","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparateda:b:c"],"ok":"tab\tseparateda:b:c","post":true}
+{"fn":"OptiFineVersion","args":["HELLOstraße"],"ok":"HELLOstraße","post":true}
+{"fn":"OptiFineVersion","args":["é.leading"],"ok":"é.leading","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödéa.b.c"],"ok":"ünïcödéa.b.c","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00ab"],"ok":"\uD83D\uDE00ab","post":true}
+{"fn":"OptiFineVersion","args":["a.b.cns:key.path"],"ok":"a.b.cns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["abcİstanbul"],"ok":"abcİstanbul","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2  padded  "],"ok":"line1\nline2  padded  ","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparatedtrailing."],"ok":"tab\tseparatedtrailing.","post":true}
+{"fn":"OptiFineVersion","args":["abc.leading"],"ok":"abc.leading","post":true}
+{"fn":"OptiFineVersion","args":["straßeline1\nline2"],"ok":"straßeline1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["./x/**/*.jsona..b"],"ok":"./x/**/*.jsona..b","post":true}
+{"fn":"OptiFineVersion","args":["hello world\uFEFFbom"],"ok":"hello world\uFEFFbom","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["a..ba"],"ok":"a..ba","post":true}
+{"fn":"OptiFineVersion","args":[":a.b.c"],"ok":":a.b.c","post":true}
+{"fn":"OptiFineVersion","args":["hello worldHELLO"],"ok":"hello worldHELLO","post":true}
+{"fn":"OptiFineVersion","args":["a..bsrc/a/b.ts"],"ok":"a..bsrc/a/b.ts","post":true}
+{"fn":"OptiFineVersion","args":["Hello World./x/**/*.json"],"ok":"Hello World./x/**/*.json","post":true}
+{"fn":"OptiFineVersion","args":["a:b:c日本語のテキスト"],"ok":"a:b:c日本語のテキスト","post":true}
+{"fn":"OptiFineVersion","args":["abcHELLO"],"ok":"abcHELLO","post":true}
+{"fn":"OptiFineVersion","args":["ns:key.path\uFEFFbom"],"ok":"ns:key.path\uFEFFbom","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1abc"],"ok":"key_name-1abc","post":true}
+{"fn":"OptiFineVersion","args":["line1\nline2ns:key.path"],"ok":"line1\nline2ns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödéHello World"],"ok":"ünïcödéHello World","post":true}
+{"fn":"OptiFineVersion","args":["HELLOa..b"],"ok":"HELLOa..b","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} items.leading"],"ok":"{name} has {count} items.leading","post":true}
+{"fn":"OptiFineVersion","args":[".leadinga\uD83D\uDE00b\uD83D\uDE00c"],"ok":".leadinga\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worldİstanbul"],"ok":"Hello Worldİstanbul","post":true}
+{"fn":"OptiFineVersion","args":["aé"],"ok":"aé","post":true}
+{"fn":"OptiFineVersion","args":["éa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"éa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["a\uD83D\uDE00b\uD83D\uDE00cns:key.path"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cns:key.path","post":true}
+{"fn":"OptiFineVersion","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix./x/**/*.json"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix./x/**/*.json","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödéHELLO"],"ok":"ünïcödéHELLO","post":true}
+{"fn":"OptiFineVersion","args":["trailing.ΣΊΣΥΦΟΣ"],"ok":"trailing.ΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["é  padded  "],"ok":"é  padded  ","post":true}
+{"fn":"OptiFineVersion","args":["a..bline1\nline2"],"ok":"a..bline1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["日本語のテキストHello World"],"ok":"日本語のテキストHello World","post":true}
+{"fn":"OptiFineVersion","args":["ésrc/a/b.ts"],"ok":"ésrc/a/b.ts","post":true}
+{"fn":"OptiFineVersion","args":["İstanbultab\tseparated"],"ok":"İstanbultab\tseparated","post":true}
+{"fn":"OptiFineVersion","args":["ünïcödéa:b:c"],"ok":"ünïcödéa:b:c","post":true}
+{"fn":"OptiFineVersion","args":["İstanbulhello world"],"ok":"İstanbulhello world","post":true}
+{"fn":"OptiFineVersion","args":["İstanbulİstanbul"],"ok":"İstanbulİstanbul","post":true}
+{"fn":"OptiFineVersion","args":["Hello Worlda..b"],"ok":"Hello Worlda..b","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00:"],"ok":"\uD83D\uDE00:","post":true}
+{"fn":"OptiFineVersion","args":["éa"],"ok":"éa","post":true}
+{"fn":"OptiFineVersion","args":["İstanbulΣΊΣΥΦΟΣ"],"ok":"İstanbulΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["abtab\tseparated"],"ok":"abtab\tseparated","post":true}
+{"fn":"OptiFineVersion","args":["a:b:cline1\nline2"],"ok":"a:b:cline1\nline2","post":true}
+{"fn":"OptiFineVersion","args":["Hello WorldΣΊΣΥΦΟΣ"],"ok":"Hello WorldΣΊΣΥΦΟΣ","post":true}
+{"fn":"OptiFineVersion","args":["a..b./x/**/*.json"],"ok":"a..b./x/**/*.json","post":true}
+{"fn":"OptiFineVersion","args":["\uFEFFbomkey_name-1"],"ok":"\uFEFFbomkey_name-1","post":true}
+{"fn":"OptiFineVersion","args":["hello worldhello"],"ok":"hello worldhello","post":true}
+{"fn":"OptiFineVersion","args":["éhello"],"ok":"éhello","post":true}
+{"fn":"OptiFineVersion","args":["hello\uD83D\uDE00"],"ok":"hello\uD83D\uDE00","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00a.b.c"],"ok":"\uD83D\uDE00a.b.c","post":true}
+{"fn":"OptiFineVersion","args":["helloa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"helloa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"OptiFineVersion","args":["abcemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"abcemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"OptiFineVersion","args":["key_name-1trailing."],"ok":"key_name-1trailing.","post":true}
+{"fn":"OptiFineVersion","args":["{name} has {count} itemstrailing."],"ok":"{name} has {count} itemstrailing.","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00é"],"ok":"\uD83D\uDE00é","post":true}
+{"fn":"OptiFineVersion","args":["tab\tseparated./x/**/*.json"],"ok":"tab\tseparated./x/**/*.json","post":true}
+{"fn":"OptiFineVersion","args":["héllo wörld"],"ok":"héllo wörld","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"ok":"\uD83D\uDC4D\uD83C\uDFFD thumbs","post":true}
+{"fn":"OptiFineVersion","args":["日本語"],"ok":"日本語","post":true}
+{"fn":"OptiFineVersion","args":["ılık ırmak"],"ok":"ılık ırmak","post":true}
+{"fn":"OptiFineVersion","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"ok":"\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","post":true}
+{"fn":"OptiFineVersion","args":["a\u00A0b"],"ok":"a\u00A0b","post":true}
+{"fn":"OptiFineVersion","args":["a\uD83D\uDE00b"],"ok":"a\uD83D\uDE00b","post":true}
+{"fn":"OptiFineVersion","args":["a²b x½ y①"],"ok":"a²b x½ y①","post":true}
+{"fn":"OptiFineVersion","args":["aⅠb Ⅻ"],"ok":"aⅠb Ⅻ","post":true}
+{"fn":"OptiFineVersion","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":"a\uD801\uDC00b \uD835\uDC00bc","post":true}
+{"fn":"OptiFineVersion","args":["कि ٣٤"],"ok":"कि ٣٤","post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b","abca","src/a/b.ts","a:b:c",[-1,255,255],["key_name-1"],"key_name-1","\uD83D\uDE00","A","line1\nline2",[2147483647,-1],["Hello World"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a:b:c","a..b","","abc",[],["\uD83D\uDE00","key_name-1  padded  "],"hello world","ab","src/a/b.ts","\uD83D\uDE00",[-1,42],["hello world"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["","straße","本","\uD83D\uDE00",[2147483647],["HELLO",":"],"日本語のテキスト",":","a","",[100,2,100],["trailing.","straßesrc/a/b.ts"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a","a.b.c","a\uD83D\uDE00b\uD83D\uDE00c","a:b:c",[255],[":","İstanbul"],"hello","a..b","a.b.c","\uFEFFbom{name} has {count} items",[-100],[":hello world","key_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b./x/**/*.json","path","ns:key.path","abc./x/**/*.json",[2,1],["日本語のテキスト","src/a/b.ts"],"\uD83D\uDE00","\uFEFFbomΣΊΣΥΦΟΣ","ünïcödé","straße.leading",[],["a.b.cé","tab\tseparated","trailing."]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["G","trailing.","trailing.trailing.","{name} has {count} items",[100,2147483647],["  padded  ","a:b:c"],"hello","tab\tseparated","key_name-1","ΣΊΣΥΦΟΣ",[0],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a:b:c","é","trailing.","HELLO",[],[],"line1\nline2","hello world","İstanbul",":ab",[0,2147483647],["é{name} has {count} items",":straße","line1\nline2"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..ba","ünïcödé","HELLO","ünïcödé",[100],[],"aİstanbul","ns:key.path","key_name-1","a\uD83D\uDE00b\uD83D\uDE00c",[1],["a","key_name-1","ünïcödéabc"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["Hello World","\uFEFFbom","ΣΊΣΥΦΟΣ","ünïcödéé",[42,1,-1],[""],"a","hello world","line1\nline2","key_name-1ΣΊΣΥΦΟΣ",[100],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b",".leading","ns:key.path","\uD83D\uDE00",[255,7],[],"tab\tseparated\uD83D\uDE00","tab\tseparated","ΣΊΣΥΦΟΣa","a",[255],["hello","./x/**/*.json","hello world"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["src/a/b.ts","hello world","hello","s",[],["a:b:c","a","İstanbul"],"a.b.c  padded  ",":","hello world","ab",[],["./x/**/*.json",""]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["","a","  padded  ","Hello World",[],[],"{name} has {count} items","ünïcödé","src/a/b.tsa",".leading",[2,2147483647],["\uFEFFbom","\uD83D\uDE00./x/**/*.json"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["  padded  src/a/b.ts","{name} has {count} items","İstanbul","a\uD83D\uDE00b\uD83D\uDE00c",[1,100,-2147483648],["key_name-1trailing."],"a\uD83D\uDE00b\uD83D\uDE00c","ünïcödé","straße","c",[],["a..bab","straße",".leading"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello world",":","\uD83D\uDE00","./x/**/*.json",[-100,-100],["  padded  straße"],"a","hello","line1\nline2a:b:c","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[100,100],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["src/a/b.ts","emoji \uD83D\uDC4D\uD83C\uDFFD mixİstanbul","  padded  ","{name} has {count} items",[2,42],[],"./x/**/*.json","  padded  ","a.b.cünïcödé","a.b.c",[7],["straße","日本語のテキスト"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2","a:b:c","日本語のテキストab","abc",[],["src/a/b.tsstraße",":"],"A:B:C","a:b:c","src/a/b.ts","Hello World",[2147483647,2,0],[".leading","Hello World","ab"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2","straße","a..b","hello",[],["\uFEFFbom"],"İstanbul","./x/**/*.json","hello","",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["  padded  a.b.c","key_name-1","hello world","{name} has {count} items",[2147483647],["a:b:cΣΊΣΥΦΟΣ"],"straße","ΣΊΣΥΦΟΣ","key_name-1trailing.","emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c",[0,255,100],["abc./x/**/*.json","aline1\nline2",".leading"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} itemsab","","line1\nline2","hello world",[],["é","a\uD83D\uDE00b\uD83D\uDE00c","ΣΊΣΥΦΟΣİstanbul"],"a.b.c","ab","\uFEFFbom","src/a/b.ts",[7],[":"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a:b:c","line1\nline2","\uFEFFbom",":",[],["İstanbula"],"ΣΊΣΥΦΟΣ","İstanbul./x/**/*.json","a:b:c","a..b",[7,-2147483648],["Hello Worldé","key_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} items",".b","hello","  padded  ",[],["aemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"a\uD83D\uDE00b\uD83D\uDE00ca..b","日本語のテキストtab\tseparated","é  padded  ","",[2147483647,2],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2","\uD83D\uDE00","helloHello World","hello",[],[],"a.b.c","ünïcödé","a..b","line1\nline2",[7,-1],["emoji \uD83D\uDC4D\uD83C\uDFFD mix","emoji \uD83D\uDC4D\uD83C\uDFFD mix"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ab","a",":\uFEFFbom","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[-100],[".leadinga.b.c","  padded  "],"ΣΊΣΥΦΟΣ","./x/**/*.jsonkey_name-1","\uFEFFbom","hello world",[],["\uFEFFbom"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["trailing.","line1\nline2","a.b.c","ab",[42,255,7],[],"HELLO","HELLO","a:b:ca",".leading",[255],["\uD83D\uDE00a\uD83D\uDE00b\uD83D\uDE00c","日本語のテキスト./x/**/*.json"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["/**/*.jsona.","日本語のテキスト","./x/**/*.json","abc",[100],["\uD83D\uDE00","key_name-1"],"a:b:c","./x/**/*.jsona..b","a","src/a/b.ts",[0],["HELLO","src/a/b.ts","\uD83D\uDE00a"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","Hello World","a","a:b:c",[],["key_name-1"],"a.b.c","{name} has {count} items","tab\tseparatedemoji \uD83D\uDC4D\uD83C\uDFFD mix","日本語のテキスト",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a:b:c","a.b.c","straße","",[100,100,42],["ab","helloİstanbul"],"a..b","{name} has {count} itemshello","a..","ΣΊΣΥΦΟΣé",[],["hello world"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} itemsa..b","ΣΊΣΥΦΟΣ",":c","\uD83D\uDE00",[],["a"],":","é","a:b:c","HELLO",[-100,42],["a\uD83D\uDE00b\uD83D\uDE00c","é"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b","./x/**/*.json","a..b","abc",[2],["emoji \uD83D\uDC4D\uD83C\uDFFD mixemoji \uD83D\uDC4D\uD83C\uDFFD mix","trailing."],"","ab","emoji \uD83D\uDC4D\uD83C\uDFFD mix","aba:b:c",[],["a:b:c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b","a","a\uD83D\uDE00b\uD83D\uDE00c","\uFEFFbom",[],[],"abc","ns:key.path","  padded  .leading","ns:key.path",[-1,2],["tab\tseparated","line1\nline2"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello world","ing","HELLO","ΣΊΣΥΦΟΣ",[-1,2,255],["İstanbul","key_name-1","akey_name-1"],"Hello World",".leadingünïcödé","ns:key.path","tab\tseparated",[-1,7],["日本語のテキスト","hello","line1\nline2"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["tab\tseparated","a\uD83D\uDE00b\uD83D\uDE00c","key_name-1","a:b:c",[2147483647],[],".leadingstraße","hello","./x/**/*.jsonstraße","ünïcödéΣΊΣΥΦΟΣ",[],[""]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["Hello World","a日本語のテキスト","hello world日本語のテキスト",":",[2147483647,100],["ns:key.path","straße","ΣΊΣΥΦΟΣ"],"  padded  ","\uD83D\uDE00","a:b:c","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[255],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straßens:key.path","","straße","ED",[2],["hello world"],"ΣΊΣΥΦΟΣ","tab\tseparated","HELLO","ΣΊΣΥΦΟΣ",[0,2147483647,42],["  padded  ","key_name-1","ΣΊΣΥΦΟΣ"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello\uFEFFbom","tab\tseparated","straße",":",[-100],[],"","hello","ünïcödé","İstanbul",[0],["straße","abc"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["C","HELLO",".leading","a\uD83D\uDE00b\uD83D\uDE00ca:b:c",[],[],"\uFEFFbom",".leading","HELLO","abc",[255,2147483647],["ünïcödé"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ünïcödéa","{name} has {count} items","trailing.","ΣΊΣΥΦΟΣ",[],[],"ΣΊΣΥΦΟΣ","ilin","abc","trailing.",[7,2,0],["日本語のテキスト","hello world"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","straße","emoji \uD83D\uDC4D\uD83C\uDFFD mix","a:b:c",[],["ab","ΣΊΣΥΦΟΣ{name} has {count} items","key_name-1"],"./x/**/*.json","İstanbul","src/a/b.ts","  padded  ",[42],["ΣΊΣΥΦΟΣ"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","key_name-1","  padded  ","straße",[100],["İstanbul","tab\tseparated"],"a","ünïcödé","ΣΊΣΥΦΟΣ","日本語のテキストHELLO",[7,7],["ns:key.path","a:b:c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["d","{name} has {count} items","tab\tseparated.leading","İstanbul\uFEFFbom",[],["a:b:c./x/**/*.json"],"ünïcödé","ns:key.path","straße","a.b.c",[2,2],["HELLO","HELLO","é"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a",":",".leading","ünïcödé",[255,2],["","Hello World"],"{name} has {count} items","a\uD83D\uDE00b\uD83D\uDE00c","abc","line1\nline2",[-100,0],["İstanbul",":",""]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["D","HELLO","ünïcödé","İstanbultab\tseparated",[],[],"src/a/b.ts",".leading","日本語のテキスト",".leading",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ\uFEFFbom","\uD83D\uDE00","./x/**/*.json","ünïcödé",[0,0],["Hello World","straße"],":hello world","é","key_name-1","./x/**/*.json",[100],["straße","ΣΊΣΥΦΟΣsrc/a/b.ts"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} items","ns:key.pathhello","line1\nline2","İstanbul",[2],[],"étab\tseparated","ns:key.pathtrailing.","a","ünïcödé",[42,100],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["./x/**/*.json","a..b","abchello world","{name} has {count} itemsé",[-100],[],"a.b.c","éemoji \uD83D\uDC4D\uD83C\uDFFD mix","straße","abc",[255,2147483647,-100],["ünïcödé"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["",":","İstanbul{name} has {count} items","é",[],["./x/**/*.json","trailing.",""],"日本語のテキスト","\uD83D\uDE00","tab\tseparated","\uD83D\uDE00",[1,0,100],["a"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straße",":","a","Hello World",[1,1,42],[".leading  padded  ","\uD83D\uDE00","Hello Worldabc"],"","\uD83D\uDE00","{name} has {count} items","line1\nline2",[-2147483648],["日本語のテキストstraße"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello",".leading","ünïcödé","bo",[255],[],"HELLO","\uFEFFbom","é","hello",[100],["a\uD83D\uDE00b\uD83D\uDE00c","emoji \uD83D\uDC4D\uD83C\uDFFD mix","Hello World"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ünïcödé","ΣΊΣΥΦΟΣ","{name} has {count} items","Hello World",[-100],["trailing.ns:key.path"],"trailing.{name} has {count} items","straßetrailing.","","trailing.",[0,42],["ns:key.path"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","a.b.c","line1\nline2",".leading",[-1],[],"abc","  padded  ","./x/**/*.json","hello",[0],["İstanbul","\uFEFFbom"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a\uD83D\uDE00b\uD83D\uDE00c","ab","trailing.","trailing.",[],["HELLO","a..b","{name} has {count} items"],"{name} has {count} items","a..b","","hello",[0,-1],["tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straße","İstanbul","\uD83D\uDE00","{name} has {count} items",[255],[],"a.b.c","abc","\uFEFFbom","{name} has {count} items",[],["src/a/b.ts",".leading"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a","ünïcödé","src/a/b.ts",".leading./x/**/*.json",[42,-1,42],[],"  padded  ","\uFEFFbom","a:b:c","a\uD83D\uDE00b\uD83D\uDE00c",[7],["emoji \uD83D\uDC4D\uD83C\uDFFD mix"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} items","ns:key.patha:b:c","hello world","straßeHELLO",[],["Hello World","İstanbul","tab\tseparated.leading"],":","a\uD83D\uDE00b\uD83D\uDE00c","key_name-1","ns:key.path",[2147483647,255,255],["日本語のテキスト","  padded  ","HELLOkey_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["HELLO","abc","tab\tseparated","ΣΊΣΥΦΟΣ",[],["./x/**/*.json","emoji \uD83D\uDC4D\uD83C\uDFFD mix","\uD83D\uDE00"],"./x/**/*.jsonhello world","  padded  ","straße","ns:key.path",[255],["tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straße","a\uD83D\uDE00b\uD83D\uDE00c","a","abc.leading",[100,100],["HELLO{name} has {count} items",".leading",".leading"],"ΣΊΣΥΦΟΣ","straße{name} has {count} items","ünïcödé","hello world",[100,1],["hello"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ","ünïcödé","","ΣΊΣΥΦΟΣtab\tseparated",[255,0],["src/a/b.ts"],"  padded  ",".leading","a","  padded  \uD83D\uDE00",[],["é"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["src/a/b.ts","日本語のテキスト","é","HELLO",[],["é","tab\tseparated","abc"],"a:b:c","ünïcödé","a..b","ünïcödé",[2,255],["Hello World","Hello World","\uFEFFbom"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["HELLO","Hello World","trailing.","éΣΊΣ",[-1],["helloünïcödé","Hello World"],"tab\tseparated","a\uD83D\uDE00b\uD83D\uDE00c","İstanbul","éΣΊΣΥΦΟΣ",[100,1],["a\uD83D\uDE00b\uD83D\uDE00c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a","a\uD83D\uDE00b\uD83D\uDE00c","日本語のテキスト",":",[1],["Hello World"],"\uFEFFbom","line1\nline2src/a/b.ts","hello","trailing.ns:key.path",[42,7,-2147483648],["a:b:c","hello"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} items","tab\tseparated","\uD83D\uDE00",":",[-100,2147483647],["","a.b.c"],"hello world","./x/**/*.json","é","a.b.cemoji \uD83D\uDC4D\uD83C\uDFFD mix",[],["ab","{name} has {count} items","{name} has {count} items"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a","trailing.",":","src/a/b.ts",[1],[],"hello world","emoji \uD83D\uDC4D\uD83C\uDFFD mix","a:b:c","./x/**/*.json",[2147483647],["abchello world","tab\tseparated","日本語のテキストab"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","{name} has {count} items","tab\tseparated","abc",[0,-100],["é","abcline1\nline2","a.b.c"],"ns:key.path","ünïcödé","{name} has {count} itemsünïcödé","tab\tseparated",[],["straße",":","  padded  "]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} items","ΣΊΣΥΦΟΣ","hello world","OM",[],[],"\uFEFFbom","a.b.c","日本語のテキストHELLO","  padded  ",[],["\uFEFFbomkey_name-1","hello world","straße"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["./x/**/*.json","abc","a:b:c","ünïcödé",[],["é","a.b.ca.b.c",".leading"],".leading","key_name-1","ab","trailing.",[],["straße","tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","m","{name} has {count} items","\uFEFFbom",[2147483647,-1,1],[],"abc","é","a.b.c","  padded  ",[-2147483648,-100],["./x/**/*.json","Hello World","./x/**/*.jsonns:key.path"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["key_name-1","hello world","src/a/b.tstab\tseparated","ns:key.path",[1,0,0],["Hello World"],"ab","a..bİstanbul","a:b:c","Hello World",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello\uFEFFbom","  padded  ","line1\nline2","tab\tseparated",[100,100,2147483647],["日本語のテキスト"],"a:b:c","Hello World",":","ab{name} has {count} items",[],["HELLOkey_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbultab\tseparated","./x/**/*.jsonHELLO","\uFEFFbomsrc/a/b.ts","key_name-1",[42,7,-2147483648],["HELLO"],"a:b:c","ns:key.path","{name} has {count} items","tanbultab\ts",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ス","ünïcödé","日本語のテキスト","日本語のテキスト",[1],["straße","İstanbul","./x/**/*.json"],"a.b.c","a\uD83D\uDE00b\uD83D\uDE00c","tab\tseparated","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[2],["abc","İstanbul"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["src/a/b.tsemoji \uD83D\uDC4D\uD83C\uDFFD mix","日本語のテキスト","  padded  src/a/b.ts","key_name-1",[1,0,-100],["ab",":"],"line1\nline2abc","é","a/b.tsemoji \uD83D\uDC4D","trailing.",[2,0],["src/a/b.ts"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straßea..b","İstanbul","a","e",[-2147483648,2],["aHELLO","ünïcödé"],"ns:key.path.leading","a\uD83D\uDE00b\uD83D\uDE00c","straße","",[],["\uFEFFbom","a.b.c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2\uFEFFbom","ünïcödé","\uFEFFbom","スト",[],["./x/**/*.jsontab\tseparated","a","a:b:c"],"  padded  ","日本語のテキスト","ΣΊΣΥΦΟΣ","\uD83D\uDE00",[255],["é"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straße","ns:key.pathsrc/a/b.ts","TRA","a\uD83D\uDE00b\uD83D\uDE00c",[2],["a.b.c"],"./x/**/*.json",":HELLO","a:b:c\uD83D\uDE00","key_name-1",[0,2147483647],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello","","\uFEFFbom","straße",[100,-100,2147483647],["src/a/b.ts"],"a","tab\tseparatedstraße","  padded  ","RASS",[100],["emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c","a\uD83D\uDE00b\uD83D\uDE00c./x/**/*.json","trailing."]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["abc","C","日本語のテキストkey_name-1","日本語のテキスト",[-1,2147483647],[],"a:b:c","  padded  ","src/a/b.ts","trailing.  padded  ",[2,-2147483648,100],["trailing.:","src/a/b.ts"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ns:key.path","İstanbul","key_name-1","ns:key.path",[2147483647,7,2],["a:b:c","a","ns:key.pathsrc/a/b.ts"],"ul","ab","\uD83D\uDE00./x/**/*.json","\uFEFFbom",[100],["key_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ab","a..bsrc/a/b.ts","a.b.c","ab",[0],[],"Hello World","日本語のテキスト","İstanbul","trailing.",[-1],["İstanbul","\uFEFFbom"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["{name} has {count} items","emoji \uD83D\uDC4D\uD83C\uDFFD mix","trailing.key_name-1","hello",[],["straße","a..bstraße"],"./x/**/*.jsonünïcödé","helloİstanbul","\uFEFFbom","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[-2147483648,255],["HELLO"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","hello","tab\tseparated","a\uD83D\uDE00b\uD83D\uDE00c",[42,2147483647],["\uD83D\uDE00"],"ünïcödé","a:b:c","日本語のテキスト","a\uD83D\uDE00b\uD83D\uDE00c",[],["line1\nline2\uD83D\uDE00","HELLO",""]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","a","日本語のテキスト","éHELLO",[255,-1],[],"key_name-1","a..b","\uFEFFbom","a..b",[-1,0,0],["trailing.","tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["HELLO","日本語のテキスト","./x/**/*.json","HELLOabc",[],[],"/*","İstanbul",":hello world","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[-1,1],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["HELLO{name} has {count} items","emoji \uD83D\uDC4D\uD83C\uDFFD mix","./x/**/*.jsona..b","ΣΊΣΥΦΟΣa.b.c",[100],["tab\tseparated","a:b:c"],"é","emoji \uD83D\uDC4D\uD83C\uDFFD mix","emoji \uD83D\uDC4D\uD83C\uDFFD mixns:key.path","a:b:cstraße",[-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","line1\nline2","emoji \uD83D\uDC4D\uD83C\uDFFD mixİstanbul",".leading",[2],[],"hello world","{name} has {count} items",".leading",".leading",[-100],["src/a/b.ts"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ab","straßetab\tseparated","hello","emoji \uD83D\uDC4D\uD83C\uDFFD mixHELLO",[7,7],["a:b:c"],"a","İstanbul","a",".leading",[-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uD83D\uDE00","é",".leading","tab\tseparated",[],["a\uD83D\uDE00b\uD83D\uDE00c"],"\uD83D\uDE00","ünïcödé","key_name-1","é",[],["key_name-1","./x/**/*.json","ab"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uD83D\uDE00",":",":","a..b",[2],["a.b.c",".leading","a"],"tab\tseparated",":","trailing.","  padded  a.b.c",[7,2147483647,42],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ",".leading","é","a.b.c",[2],[".leading","ünïcödé","Hello World"],"  padded  ","ns:key.pathünïcödé","a",":",[-100,-100,7],[""]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello","{name} has {count} items","src/a/b.ts","",[],["日本語のテキスト","tab\tseparated"],"\uFEFFbom","straße","key_name-1","hello world",[],["abc",".leadingİstanbul","ünïcödé\uFEFFbom"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ünïcödé","a:b:c","ns:key.path","a\uD83D\uDE00b\uD83D\uDE00ctab\tseparated",[],["emoji \uD83D\uDC4D\uD83C\uDFFD mixünïcödé"],"Hello World","line1\nline2","ab","日本語のテキスト",[1,2147483647],["helloline1\nline2","ab","ΣΊΣΥΦΟΣ"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ünïcödé","a..b","a\uD83D\uDE00b\uD83D\uDE00c","",[255,255,255],[".leading","\uD83D\uDE00","\uFEFFbom"],"t","src/a/b.ts","trailing.line1\nline2","hello",[255,0],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[".leading","ns:key.path","\uD83D\uDE00","{name} has {count} items",[42,-1,100],["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"","İstanbulİstanbul","}",":",[100],["Hello World","日本語のテキスト","HELLO"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["","hello world","\uD83D\uDE00","emoji \uD83D\uDC4D\uD83C\uDFFD mix",[],["ΣΊΣΥΦΟΣ","ns:key.path","a:b:c"],":","a","a\uD83D\uDE00b\uD83D\uDE00c","src/a/b.ts",[100,2147483647,255],["ns:key.pathline1\nline2","hello world"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[".leading","\uD83D\uDE00","é","ΣΊΣΥΦΟΣ",[2147483647],["ns:key.path./x/**/*.json","hello world"],"a.b.c","abc","a","",[-2147483648,-1],["é","日本語のテキスト"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["abc"," WORL","Hello World","./x/**/*.json",[-100,0],["ab\uD83D\uDE00","hello worldstraße","line1\nline2"],"line1\nline2","ΣΊΣΥΦΟΣ","straße","a:b:c",[100,42],["İstanbul"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello","\uFEFFbom",":","ΣΊΣΥΦΟΣ",[],[".leading","İstanbul"],"  padded  ","İstanbulline1\nline2","a:b:c","\uFEFFbom",[2,-100,0],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..bé","HELLO",".leading","trailing.",[],["Hello World","hello","é"],"line1\nline2","ünïcödé",".leading",":",[100,2],["line1\nline2","tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2","ΣΊΣΥΦΟΣ","İstanbulHello World","éhello",[255,0,2],["HELLO","HELLO",""],"trailing.","ns:key.path","o","",[0,2],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uFEFFbom","tab\tseparatedabc","ab","a",[7,42,42],["\uD83D\uDE00ab","日本語のテキスト","a"],"straßea:b:c","","","Hello World",[],["ΣΊΣΥΦΟΣ"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a\uD83D\uDE00b\uD83D\uDE00cabc","hello","ünïcödé","日本語のテキスト",[],["\uFEFFbom","\uFEFFbom"],".leadinga\uD83D\uDE00b\uD83D\uDE00c","hello","  padded  a..b","straße",[255],["HELLO","straße","  padded  "]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[".leading","İstanbulhello world","  padded  ","ns:key.path:",[],["a","emoji \uD83D\uDC4D\uD83C\uDFFD mix","  padded  "],"hello","\uD83D\uDE00","a.b.c"," ",[2,-2147483648],["./x/**/*.jsonns:key.path","straße","a.b.c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["abünïcödé","İstanbul","\uD83D\uDE00","é{name} has {count} items",[],["tab\tseparated","trailing."],"HELLO","\uFEFFbom","t","ns:key.path",[0,100,42],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[".leadingtab\tseparated","ab","ns:key.path","trailing.",[1],[],"key_name-1","straße","emoji \uD83D\uDC4D\uD83C\uDFFD mix","\uD83D\uDE00",[255,100],["ünïcödéHELLO"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["abc","é","Hello World","a\uD83D\uDE00b\uD83D\uDE00c",[],["Hello World"],"\uFEFFbomhello world","ünïcödé","src/a/b.tsa..b","{name} has {count} items",[-2147483648],["Hello World"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["","İstanbul","tab\tseparated","line1\nline2",[7,-2147483648],[],"emoji \uD83D\uDC4D\uD83C\uDFFD mix  padded  ","  padded  ","\uD83D\uDE00","\uD83D\uDE00",[2147483647],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["HELLOstraße",".leading","tab\tseparated","key_name-1",[],["\uD83D\uDE00{name} has {count} items","tab\tseparated"],"l","\uD83D\uDE00","src/a/b.ts","line1\nline2",[-100],["emoji \uD83D\uDC4D\uD83C\uDFFD mix","a:b:c","ΣΊΣΥΦΟΣ"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":ΣΊΣΥΦΟΣ","a..b","Hello World",":",[],["abc","a\uD83D\uDE00b\uD83D\uDE00c"],"","é","ab","src/a/b.ts",[-100,2],["HELLO","tab\tseparatedHello World","\uD83D\uDE00"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[".leading./x/**/*.json","ab","hello world","ns:key.path",[-1,100,42],["astraße"],"日本語のテキスト","ns:key.path","AT","trailing.İstanbul",[-100],["a","","key_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["tab\tseparated","a","key_name-1",":",[-100],[],"line1\nline2HELLO","ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ","é",[100],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a.b.c","İstanbul","{name} has {count} items","HELLO.leading",[],["\uFEFFboma.b.c","abc"],"H","line1\nline2","ünïcödé",":hello",[255],["key_name-1","emoji \uD83D\uDC4D\uD83C\uDFFD mix","abcünïcödé"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["Hello World","line1\nline2","ns:key.path","ünïcödé",[-2147483648,7,0],[":","HELLO\uD83D\uDE00","straße"],"n","İstanbul","emoji \uD83D\uDC4D\uD83C\uDFFD mix","trailing.",[255],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["trailing.","abctrailing.","abc","a:b:c",[],["abc","straße"],"din",".leading","hello world","emoji \uD83D\uDC4D\uD83C\uDFFD mix.leading",[1,-1],["ünïcödé","abc"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","a..b","key_name-1","Hello World",[100,2],[":","ΣΊΣΥΦΟΣ","key_name-1"],"a:b:c","\uD83D\uDE00é",":","ns:key.path",[1,-2147483648],["a\uD83D\uDE00b\uD83D\uDE00c","HELLO"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uD83D\uDE00","tab\tseparated","a:b:csrc/a/b.ts","a\uD83D\uDE00b\uD83D\uDE00c",[42,42],["İstanbula..b","key_name-1","ünïcödé"],"ab","\tseparat","ünïcödé","tab\tseparated",[7,-2147483648,2147483647],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","a","Hello World","a\uD83D\uDE00b\uD83D\uDE00c",[-100,0,42],["trailing."],"emoji \uD83D\uDC4D\uD83C\uDFFD mix","","abc","İstanbu",[-1],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a:b:cHELLO","A:B:CHE","trailing.","Hello Worlda..b",[],["./x/**/*.json"],"tab\tseparated",".leading","hello","  padded  ",[],["hello\uD83D\uDE00","ab","  padded  "]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["e1\nli","a..b","tab\tseparated","  padded  ",[100,-1,7],["日本語のテキスト"],"a.b.c","line1\nline2","HELLOline1\nline2",".leading",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a.b.ca","日本語のテキスト","line1\nline2","\uD83D\uDE00",[100],[],"\uFEFFbom","","日本語のテキスト  padded  ","straße",[2,-100],["trailing.","trailing.","tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","a","Hello World","İstanbul",[-100,1,-2147483648],[],"hello","HELLOabc","","a:b:c",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ","ns:key.path","  padded  ","Hello World",[255,100],["a..bstraße","ab","İstanbul:"]," PADD","é","éhello","Hello World",[-2147483648,255],["日本語のテキストab","a:b:cé","tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["trailing.","hello","a","HELLOsrc/a/b.ts",[2147483647],["hello worldhello","\uFEFFbom.leading"],"a:b:c","  padded  ","{name} has {count} itemskey_name-1","abc",[-100],["src/a/b.ts","ΣΊΣΥΦΟΣhello world","a.b.c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straße","ünïcödéa\uD83D\uDE00b\uD83D\uDE00c","日本語のテキスト","a.b.c",[42],["src/a/b.ts\uD83D\uDE00"],"hello","hello world","src/a/b.ts","hello worldHello World",[2147483647,42],["ns:key.path"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ünïcödé","{name} has {count} itemsstraße","A..B","{name} has {count} itemshello world",[1,1],["a.b.c","é"],"Hello Worlda..b","straße","a:b:ckey_name-1","key_name-1",[0,255],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2","ünïcödé","\uD83D\uDE00a\uD83D\uDE00b\uD83D\uDE00c","{name} has {count} items",[],[],"helloa\uD83D\uDE00b\uD83D\uDE00c","hello","dé","ab.leading",[1,1],["tab\tseparated"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ","\uD83D\uDE00ΣΊΣΥΦΟΣ","abcHello World",":",[-2147483648,7,-2147483648],[],"./x/**/*.json","İstanbul","a..b","a",[0,0],[".leadinga\uD83D\uDE00b\uD83D\uDE00c","日本語のテキスト"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["om","{name} has {count} items","\uFEFFbom","trailing.",[-1],["\uFEFFbom","hello","ns:key.path"],"HELLO","./x/**/*.json","hello","\uD83D\uDE00",[],["日本語のテキスト"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ünïcödé:","/**/*.jsonHello Worl","tab\tseparated","./x/**/*.json",[],["abc","key_name-1./x/**/*.json"],"é","HELLOns:key.path","İstanbula:b:c","./x/**/*.jsonHello World",[0,2,7],["trailing.","line1\nline2","straße  padded  "]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["./x/**/*.jsonline1\nline2","Hello World","","  padded  ",[0,0,1],["hello world","emoji \uD83D\uDC4D\uD83C\uDFFD mix","straße"],".leading","straße","\uD83D\uDE00","a:b:c",[100],["key_name-1"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣa:b:c","./x/**/*.json",":","a.b.cabc",[42,-1],[],"Hello World","tab\tseparated","abc",".c",[1],["a..b"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["trailing.","\uD83D\uDE00","ΣΊΣΥΦΟΣ","\uD83D\uDE00abc",[7,42],["","abc"],"a.b.c","{name} has {count} items","a","line1\nline2",[-100],["a..b"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a","a..b","{name} has {count} items","a\uD83D\uDE00b\uD83D\uDE00c",[],[],"a\uD83D\uDE00b\uD83D\uDE00c","a..b","akey_name-1",".leading",[-1,2],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["key_name-1","İstanbul","stanbu","a",[100,255],[],"a\uD83D\uDE00b\uD83D\uDE00c","hello world","tab\tseparated","line1\nline2",[],["ünïcödé"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["line1\nline2","c","é:","ns:key.path",[255,-2147483648,100],[".leading","src/a/b.ts"],"emoji \uD83D\uDC4D\uD83C\uDFFD mix","abc","./x/**/*.json","HELLO",[2,255,-1],["ünïcödé","emoji \uD83D\uDC4D\uD83C\uDFFD mix"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a:b:c\uD83D\uDE00","ünïcödéΣΊΣΥΦΟΣ","a..b","a\uD83D\uDE00b\uD83D\uDE00c",[],["ünïcödéHELLO","İstanbul","hello"],"ab","a..b","日本語のテキスト",":",[1,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["hello","abc","a:b:c\uFEFFbom","HELLOHello World",[-1],["  padded  "],"tab\tseparated","d  ","  padded  ","{name} has {count} items",[-100,-1,100],["a.b.c","a..b  padded  "]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","a:b:c","a:b:c",".leading",[],["\uD83D\uDE00","line1\nline2"],"emoji \uD83D\uDC4D\uD83C\uDFFD mix","straße","ns:key.path","a..b",[],["trailing.","ünïcödé","HELLO"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[".leading","a\uD83D\uDE00b\uD83D\uDE00cstraße","abc",":",[255,-2147483648,42],["trailing.","hello world","./x/**/*.json"],"hello worl","hello world","ab","a",[2147483647],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","İstanbul","",".leading",[-1,-1],[".leading","straße","tab\tseparated"],"a","ANB","é","ΣΊΣΥΦΟΣİstanbul",[-100,100],["{name} has {count} items","İstanbul","a:b:c\uD83D\uDE00"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b","İstanbulHello World","trailing.","a.b.c",[42],["hello","a:b:c","ünïcödé"],"line1\nline2","","key_name-1",".leading\uFEFFbom",[1],[":","emoji \uD83D\uDC4D\uD83C\uDFFD mix","trailing."]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","\uFEFFbom","hello","./x/**/*.jsontrailing.",[],["trailing.","a:b:c"],":line1\nline2","u","  padded  tab\tseparated","ΣΊΣΥΦΟΣ",[],["hello\uFEFFbom","HELLO"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["abc","a..b","A..B","src/a/b.tssrc/a/b.ts",[-2147483648],["  padded  ","ünïcödé"],"HELLO","{name} has {count} itemsns:key.path","abc","ab",[0,7],["\uD83D\uDE00","abc"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ","Hello World","hello","hello",[],["./x/**/*.json","日本語のテキスト"],"\uD83D\uDE00","a:b:cHELLO","\uFEFFbom","ns:key.path",[-100,-2147483648,0],["{name} has {count} items",":","hello"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["tab\tseparated","日本語のテキスト","  padded  ","\uFEFFbom",[0,0,-1],[],"e","tab\tseparated","a:b:c","é",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["key_name-1","a..bhello world","abca:b:c","é",[255],["line1\nline2\uFEFFbom","src/a/b.ts","ab"],"\uD83D\uDE00","","tab\tseparated","a:b:c",[42,-1],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a..b","hello world","./x/**/*.json","a.b.c",[-1],["line1\nline2","abc"],"ünïcödé","./x/**/*.json","日本語のテキスト",":  padded  ",[],["tab\tseparated","é"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΥΦ","abc","line1\nline2","é",[-2147483648,2147483647],["a"],"\uFEFFbom","  padded  ",".leadingline1\nline2","ΣΊΣΥΦΟΣ",[],["tab\tseparated",".leading","Hello Worldsrc/a/b.ts"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["trailing.","é\uD83D\uDE00","emoji \uD83D\uDC4D\uD83C\uDFFD mix{name} has {count} items","a..b",[100,7],[],"straßeé","a\uD83D\uDE00b\uD83D\uDE00c","S","{name} has {count} itemsHELLO",[-2147483648],["line1\nline2","src/a/b.tshello","ΣΊΣΥΦΟΣ"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ab","src/a/b.ts","  padded  ","日本語のテキスト",[255],[],"\uFEFFbomhello","éİstanbul","straße",".leading",[],["a\uD83D\uDE00b\uD83D\uDE00c"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixünïcödé","line1\nline2","Hello World","a",[255],["a:b:cΣΊΣΥΦΟΣ","src/a/b.tsΣΊΣΥΦΟΣ","日本語のテキスト日本語のテキスト"],"日本語のテキスト","tab\tseparated","a..b","hello",[],["line1\nline2"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a","a.b.c","hello world","a",[7,255],["./x/**/*.json","src/a/b.ts"],"a..b","日本語のテキストabc","İstanbul","tab\tseparated",[1],["a","./x/**/*.json"]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a\uD83D\uDE00b\uD83D\uDE00c","ab","a\uD83D\uDE00b\uD83D\uDE00ca:b:c","hello world",[-1],["hello world","hello"],"ns:key.path","src/a/b.ts","tab\tseparated","İstanbulsrc/a/b.ts",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["abcHello World","a.b.c",":a:b:c","",[42,0],["HELLO"],"é","\uD83D\uDE00line1\nline2","\uD83D\uDE00","a.b.cabc",[-1,-2147483648,-100],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["héllo wörld","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["日本語","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["é","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["İstanbul","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["straße","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ılık ırmak","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a\u00A0b","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["ΣΊΣΥΦΟΣ","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a\uD83D\uDE00b","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["\uFEFFbom","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a²b x½ y①","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["aⅠb Ⅻ","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["a\uD801\uDC00b \uD835\uDC00bc","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":["कि ٣٤","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","héllo wörld","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","\uD83D\uDC4D\uD83C\uDFFD thumbs","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","日本語","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","é","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","İstanbul","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","straße","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ılık ırmak","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","a\u00A0b","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ΣΊΣΥΦΟΣ","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","a\uD83D\uDE00b","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","\uFEFFbom","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","a²b x½ y①","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","aⅠb Ⅻ","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","a\uD801\uDC00b \uD835\uDC00bc","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","कि ٣٤","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","héllo wörld","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","\uD83D\uDC4D\uD83C\uDFFD thumbs","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","日本語","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","é","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","İstanbul","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","straße","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","ılık ırmak","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a\u00A0b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","ΣΊΣΥΦΟΣ","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a\uD83D\uDE00b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","\uFEFFbom","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a²b x½ y①","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","aⅠb Ⅻ","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a\uD801\uDC00b \uD835\uDC00bc","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","कि ٣٤","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","héllo wörld",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","\uD83D\uDC4D\uD83C\uDFFD thumbs",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","日本語",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","é",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","İstanbul",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","straße",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","ılık ırmak",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","a\u00A0b",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","ΣΊΣΥΦΟΣ",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","a\uD83D\uDE00b",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","\uFEFFbom",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","a²b x½ y①",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","aⅠb Ⅻ",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","a\uD801\uDC00b \uD835\uDC00bc",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","कि ٣٤",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],[],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["b","a","B","é","10","9","a"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"héllo wörld","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDC4D\uD83C\uDFFD thumbs","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"日本語","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"é","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"İstanbul","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"straße","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"ılık ırmak","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"a\u00A0b","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"ΣΊΣΥΦΟΣ","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"a\uD83D\uDE00b","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uFEFFbom","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"a²b x½ y①","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"aⅠb Ⅻ","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"a\uD801\uDC00b \uD835\uDC00bc","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"कि ٣٤","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","héllo wörld","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","\uD83D\uDC4D\uD83C\uDFFD thumbs","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","日本語","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","é","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","İstanbul","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","straße","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","ılık ırmak","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","a\u00A0b","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","ΣΊΣΥΦΟΣ","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","a\uD83D\uDE00b","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","\uFEFFbom","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","a²b x½ y①","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","aⅠb Ⅻ","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","a\uD801\uDC00b \uD835\uDC00bc","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","कि ٣٤","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","héllo wörld","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","\uD83D\uDC4D\uD83C\uDFFD thumbs","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","日本語","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","é","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","İstanbul","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","straße","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","ılık ırmak","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","a\u00A0b","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","ΣΊΣΥΦΟΣ","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","a\uD83D\uDE00b","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","\uFEFFbom","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","a²b x½ y①","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","aⅠb Ⅻ","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","a\uD801\uDC00b \uD835\uDC00bc","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","कि ٣٤","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","héllo wörld",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","\uD83D\uDC4D\uD83C\uDFFD thumbs",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","日本語",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","é",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","İstanbul",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","straße",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","ılık ırmak",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","a\u00A0b",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","ΣΊΣΥΦΟΣ",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","a\uD83D\uDE00b",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","\uFEFFbom",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","a²b x½ y①",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aⅠb Ⅻ",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","a\uD801\uDC00b \uD835\uDC00bc",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","कि ٣٤",[42,-100,-2147483648],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[],[]],"ok":false,"post":true}
+{"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],["b","a","B","é","10","9","a"]],"ok":false,"post":true}
+{"fn":"FromCurseForgeModLoaderType","args":[-2147483648],"ok":0,"post":true,"from":{"source":"inputs","line":1,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[-1000],"ok":0,"post":true,"from":{"source":"inputs","line":2,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[-8],"ok":0,"post":true,"from":{"source":"inputs","line":3,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[-2],"ok":0,"post":true,"from":{"source":"inputs","line":4,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[-1],"ok":0,"post":true,"from":{"source":"inputs","line":5,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[0],"ok":0,"post":true,"from":{"source":"inputs","line":6,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[1],"ok":1,"post":true,"from":{"source":"inputs","line":7,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[2],"ok":0,"post":true,"from":{"source":"inputs","line":8,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[3],"ok":2,"post":true,"from":{"source":"inputs","line":9,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[4],"ok":4,"post":true,"from":{"source":"inputs","line":10,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[5],"ok":0,"post":true,"from":{"source":"inputs","line":11,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[6],"ok":16,"post":true,"from":{"source":"inputs","line":12,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[7],"ok":0,"post":true,"from":{"source":"inputs","line":13,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[8],"ok":0,"post":true,"from":{"source":"inputs","line":14,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[9],"ok":0,"post":true,"from":{"source":"inputs","line":15,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[15],"ok":0,"post":true,"from":{"source":"inputs","line":16,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[16],"ok":0,"post":true,"from":{"source":"inputs","line":17,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[17],"ok":0,"post":true,"from":{"source":"inputs","line":18,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[23],"ok":0,"post":true,"from":{"source":"inputs","line":19,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[31],"ok":0,"post":true,"from":{"source":"inputs","line":20,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[32],"ok":0,"post":true,"from":{"source":"inputs","line":21,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[100],"ok":0,"post":true,"from":{"source":"inputs","line":22,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[255],"ok":0,"post":true,"from":{"source":"inputs","line":23,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[256],"ok":0,"post":true,"from":{"source":"inputs","line":24,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[1000],"ok":0,"post":true,"from":{"source":"inputs","line":25,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[65536],"ok":0,"post":true,"from":{"source":"inputs","line":26,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[2147483646],"ok":0,"post":true,"from":{"source":"inputs","line":27,"file":"extra-inputs.jsonl"}}
+{"fn":"FromCurseForgeModLoaderType","args":[2147483647],"ok":0,"post":true,"from":{"source":"inputs","line":28,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-2147483648],"error":"传入的枚举值 -2147483648 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":29,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-2147483647],"ok":0,"post":true,"from":{"source":"inputs","line":30,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-1000],"ok":0,"post":true,"from":{"source":"inputs","line":31,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-255],"ok":0,"post":true,"from":{"source":"inputs","line":32,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-32],"error":"传入的枚举值 -32 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":33,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-17],"error":"传入的枚举值 -17 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":34,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-16],"ok":0,"post":true,"from":{"source":"inputs","line":35,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-8],"ok":0,"post":true,"from":{"source":"inputs","line":36,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-5],"error":"传入的枚举值 -5 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":37,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-4],"error":"传入的枚举值 -4 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":38,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-3],"error":"传入的枚举值 -3 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":39,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-2],"error":"传入的枚举值 -2 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":40,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[-1],"error":"传入的枚举值 -1 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":41,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[0],"ok":0,"post":true,"from":{"source":"inputs","line":42,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[1],"ok":1,"post":true,"from":{"source":"inputs","line":43,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[2],"ok":3,"post":true,"from":{"source":"inputs","line":44,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[3],"error":"传入的枚举值 Forge, LiteLoader 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":45,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[4],"ok":4,"post":true,"from":{"source":"inputs","line":46,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[5],"error":"传入的枚举值 Forge, Fabric 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":47,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[6],"error":"传入的枚举值 LiteLoader, Fabric 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":48,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[7],"error":"传入的枚举值 Forge, LiteLoader, Fabric 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":49,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[8],"error":"传入的枚举值 8 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":50,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[9],"ok":0,"post":true,"from":{"source":"inputs","line":51,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[10],"ok":0,"post":true,"from":{"source":"inputs","line":52,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[11],"error":"传入的枚举值 11 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":53,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[12],"ok":0,"post":true,"from":{"source":"inputs","line":54,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[13],"error":"传入的枚举值 13 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":55,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[14],"error":"传入的枚举值 14 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":56,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[15],"error":"传入的枚举值 15 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":57,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[16],"ok":6,"post":true,"from":{"source":"inputs","line":58,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[17],"error":"传入的枚举值 Forge, NeoForge 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":59,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[18],"error":"传入的枚举值 LiteLoader, NeoForge 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":60,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[19],"error":"传入的枚举值 Forge, LiteLoader, NeoForge 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":61,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[20],"error":"传入的枚举值 Fabric, NeoForge 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":62,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[21],"error":"传入的枚举值 Forge, Fabric, NeoForge 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":63,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[22],"error":"传入的枚举值 LiteLoader, Fabric, NeoForge 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":64,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[23],"error":"传入的枚举值 All 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":65,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[24],"ok":0,"post":true,"from":{"source":"inputs","line":66,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[25],"error":"传入的枚举值 25 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":67,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[26],"error":"传入的枚举值 26 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":68,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[27],"error":"传入的枚举值 27 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":69,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[28],"error":"传入的枚举值 28 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":70,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[29],"error":"传入的枚举值 29 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":71,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[30],"error":"传入的枚举值 30 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":72,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[31],"error":"传入的枚举值 31 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":73,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[32],"error":"传入的枚举值 32 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":74,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[33],"ok":0,"post":true,"from":{"source":"inputs","line":75,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[47],"error":"传入的枚举值 47 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":76,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[48],"ok":0,"post":true,"from":{"source":"inputs","line":77,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[63],"error":"传入的枚举值 63 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":78,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[64],"error":"传入的枚举值 64 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":79,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[100],"ok":0,"post":true,"from":{"source":"inputs","line":80,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[127],"error":"传入的枚举值 127 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":81,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[128],"error":"传入的枚举值 128 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":82,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[255],"error":"传入的枚举值 255 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":83,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[256],"error":"传入的枚举值 256 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":84,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[1000],"error":"传入的枚举值 1000 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":85,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[65535],"error":"传入的枚举值 65535 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":86,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[65536],"error":"传入的枚举值 65536 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":87,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[2147483646],"error":"传入的枚举值 2147483646 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":88,"file":"extra-inputs.jsonl"}}
+{"fn":"ToCurseForgeModLoaderType","args":[2147483647],"error":"传入的枚举值 2147483647 并非单个 Mod Loader (Parameter 'loaders')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":89,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,0,"钠",0],"ok":"&|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":90,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,1,"钠",1],"ok":"&|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":91,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,-1,"钠",-1],"ok":"&|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":92,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,2147483647,"钠",2147483647],"ok":"&|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":93,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,-2147483648,"钠",-2147483648],"ok":"&|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":94,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,123,"钠",456789],"ok":"&|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":95,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,-42,"钠",0],"ok":"&|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":96,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,null,0,"钠",-7],"ok":"&|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":97,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",0,"钠",0],"ok":"&|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":98,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",1,"钠",1],"ok":"&|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":99,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",-1,"钠",-1],"ok":"&|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":100,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",2147483647,"钠",2147483647],"ok":"&|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":101,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",-2147483648,"钠",-2147483648],"ok":"&|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":102,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",123,"钠",456789],"ok":"&|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":103,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",-42,"钠",0],"ok":"&|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":104,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["","",0,"钠",-7],"ok":"&|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":105,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",0,"钠",0],"ok":"sodium&sodium|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":106,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",1,"钠",1],"ok":"sodium&sodium|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":107,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",-1,"钠",-1],"ok":"sodium&sodium|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":108,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",2147483647,"钠",2147483647],"ok":"sodium&sodium|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":109,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",-2147483648,"钠",-2147483648],"ok":"sodium&sodium|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":110,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",123,"钠",456789],"ok":"sodium&sodium|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":111,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",-42,"钠",0],"ok":"sodium&sodium|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":112,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",0,"钠",-7],"ok":"sodium&sodium|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":113,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,0,"钠",0],"ok":"sodium&|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":114,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,1,"钠",1],"ok":"sodium&|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":115,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,-1,"钠",-1],"ok":"sodium&|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":116,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,2147483647,"钠",2147483647],"ok":"sodium&|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":117,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,-2147483648,"钠",-2147483648],"ok":"sodium&|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":118,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,123,"钠",456789],"ok":"sodium&|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":119,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,-42,"钠",0],"ok":"sodium&|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":120,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium",null,0,"钠",-7],"ok":"sodium&|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":121,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",0,"钠",0],"ok":"&sodium|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":122,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",1,"钠",1],"ok":"&sodium|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":123,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",-1,"钠",-1],"ok":"&sodium|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":124,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",2147483647,"钠",2147483647],"ok":"&sodium|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":125,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",-2147483648,"钠",-2147483648],"ok":"&sodium|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":126,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",123,"钠",456789],"ok":"&sodium|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":127,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",-42,"钠",0],"ok":"&sodium|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":128,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"sodium",0,"钠",-7],"ok":"&sodium|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":129,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",0,"钠",0],"ok":"sodium-extra&sodium-extra-fabric|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":130,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",1,"钠",1],"ok":"sodium-extra&sodium-extra-fabric|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":131,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",-1,"钠",-1],"ok":"sodium-extra&sodium-extra-fabric|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":132,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",2147483647,"钠",2147483647],"ok":"sodium-extra&sodium-extra-fabric|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":133,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",-2147483648,"钠",-2147483648],"ok":"sodium-extra&sodium-extra-fabric|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":134,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",123,"钠",456789],"ok":"sodium-extra&sodium-extra-fabric|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":135,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",-42,"钠",0],"ok":"sodium-extra&sodium-extra-fabric|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":136,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium-extra","sodium-extra-fabric",0,"钠",-7],"ok":"sodium-extra&sodium-extra-fabric|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":137,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,0,"钠",0],"ok":"&|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":138,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,1,"钠",1],"ok":"&|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":139,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,-1,"钠",-1],"ok":"&|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":140,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,2147483647,"钠",2147483647],"ok":"&|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":141,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,-2147483648,"钠",-2147483648],"ok":"&|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":142,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,123,"钠",456789],"ok":"&|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":143,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,-42,"钠",0],"ok":"&|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":144,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["",null,0,"钠",-7],"ok":"&|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":145,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",0,"钠",0],"ok":"&|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":146,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",1,"钠",1],"ok":"&|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":147,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",-1,"钠",-1],"ok":"&|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":148,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",2147483647,"钠",2147483647],"ok":"&|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":149,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",-2147483648,"钠",-2147483648],"ok":"&|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":150,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",123,"钠",456789],"ok":"&|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":151,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",-42,"钠",0],"ok":"&|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":152,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":[null,"",0,"钠",-7],"ok":"&|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":153,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",0,"钠",0],"ok":"中文-slug&中文|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":154,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",1,"钠",1],"ok":"中文-slug&中文|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":155,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",-1,"钠",-1],"ok":"中文-slug&中文|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":156,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",2147483647,"钠",2147483647],"ok":"中文-slug&中文|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":157,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",-2147483648,"钠",-2147483648],"ok":"中文-slug&中文|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":158,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",123,"钠",456789],"ok":"中文-slug&中文|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":159,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",-42,"钠",0],"ok":"中文-slug&中文|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":160,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["中文-slug","中文",0,"钠",-7],"ok":"中文-slug&中文|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":161,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",0,"钠",0],"ok":"\uD83D\uDE00&\uD83D\uDE00|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":162,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",1,"钠",1],"ok":"\uD83D\uDE00&\uD83D\uDE00|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":163,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",-1,"钠",-1],"ok":"\uD83D\uDE00&\uD83D\uDE00|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":164,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",2147483647,"钠",2147483647],"ok":"\uD83D\uDE00&\uD83D\uDE00|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":165,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",-2147483648,"钠",-2147483648],"ok":"\uD83D\uDE00&\uD83D\uDE00|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":166,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",123,"钠",456789],"ok":"\uD83D\uDE00&\uD83D\uDE00|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":167,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",-42,"钠",0],"ok":"\uD83D\uDE00&\uD83D\uDE00|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":168,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["\uD83D\uDE00","\uD83D\uDE00",0,"钠",-7],"ok":"\uD83D\uDE00&\uD83D\uDE00|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":169,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",0,"钠",0],"ok":"a&b&c|d|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":170,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",1,"钠",1],"ok":"a&b&c|d|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":171,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",-1,"钠",-1],"ok":"a&b&c|d|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":172,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",2147483647,"钠",2147483647],"ok":"a&b&c|d|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":173,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",-2147483648,"钠",-2147483648],"ok":"a&b&c|d|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":174,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",123,"钠",456789],"ok":"a&b&c|d|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":175,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",-42,"钠",0],"ok":"a&b&c|d|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":176,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a&b","c|d",0,"钠",-7],"ok":"a&b&c|d|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":177,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",0,"钠",0],"ok":"a\nb&c\td|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":178,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",1,"钠",1],"ok":"a\nb&c\td|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":179,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",-1,"钠",-1],"ok":"a\nb&c\td|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":180,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",2147483647,"钠",2147483647],"ok":"a\nb&c\td|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":181,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",-2147483648,"钠",-2147483648],"ok":"a\nb&c\td|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":182,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",123,"钠",456789],"ok":"a\nb&c\td|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":183,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",-42,"钠",0],"ok":"a\nb&c\td|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":184,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["a\nb","c\td",0,"钠",-7],"ok":"a\nb&c\td|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":185,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",0,"钠",0],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":186,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",1,"钠",1],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":187,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",-1,"钠",-1],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":188,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",2147483647,"钠",2147483647],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":189,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",-2147483648,"钠",-2147483648],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":190,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",123,"钠",456789],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":191,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",-42,"钠",0],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":192,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",0,"钠",-7],"ok":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":193,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",0,"钠",0],"ok":"sodium&sodium-extra|0|钠，浏览量 0","post":true,"from":{"source":"inputs","line":194,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",1,"钠",1],"ok":"sodium&sodium-extra|1|钠，浏览量 1","post":true,"from":{"source":"inputs","line":195,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",-1,"钠",-1],"ok":"sodium&sodium-extra|-1|钠，浏览量 -1","post":true,"from":{"source":"inputs","line":196,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",2147483647,"钠",2147483647],"ok":"sodium&sodium-extra|2147483647|钠，浏览量 2147483647","post":true,"from":{"source":"inputs","line":197,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",-2147483648,"钠",-2147483648],"ok":"sodium&sodium-extra|-2147483648|钠，浏览量 -2147483648","post":true,"from":{"source":"inputs","line":198,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",123,"钠",456789],"ok":"sodium&sodium-extra|123|钠，浏览量 456789","post":true,"from":{"source":"inputs","line":199,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",-42,"钠",0],"ok":"sodium&sodium-extra|-42|钠，浏览量 0","post":true,"from":{"source":"inputs","line":200,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium-extra",0,"钠",-7],"ok":"sodium&sodium-extra|0|钠，浏览量 -7","post":true,"from":{"source":"inputs","line":201,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,null,100],"ok":"sodium&sodium|10|，浏览量 100","post":true,"from":{"source":"inputs","line":202,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"",100],"ok":"sodium&sodium|10|，浏览量 100","post":true,"from":{"source":"inputs","line":203,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"钠",100],"ok":"sodium&sodium|10|钠，浏览量 100","post":true,"from":{"source":"inputs","line":204,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"Sodium",100],"ok":"sodium&sodium|10|Sodium，浏览量 100","post":true,"from":{"source":"inputs","line":205,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"中文 (Sodium)",100],"ok":"sodium&sodium|10|中文 (Sodium)，浏览量 100","post":true,"from":{"source":"inputs","line":206,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"a&b|c",100],"ok":"sodium&sodium|10|a&b|c，浏览量 100","post":true,"from":{"source":"inputs","line":207,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"\uD83D\uDE00 名称",100],"ok":"sodium&sodium|10|\uD83D\uDE00 名称，浏览量 100","post":true,"from":{"source":"inputs","line":208,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"多行\n名称",100],"ok":"sodium&sodium|10|多行\n名称，浏览量 100","post":true,"from":{"source":"inputs","line":209,"file":"extra-inputs.jsonl"}}
+{"fn":"WikiEntryText","args":["sodium","sodium",10,"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",100],"ok":"sodium&sodium|10|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx，浏览量 100","post":true,"from":{"source":"inputs","line":210,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":[null],"ok":null,"post":true,"from":{"source":"inputs","line":211,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":[""],"ok":"","post":true,"from":{"source":"inputs","line":212,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["OptiFine_HD_U_E7"],"ok":"OptiFine_HD_U_E7","post":true,"from":{"source":"inputs","line":213,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["1.7.10-Forge10.13.4.1614-1.7.10-OptiFine_HD_U_E7"],"ok":"HD_U_E7","post":true,"from":{"source":"inputs","line":214,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["1.12.2-OptiFine_HD_U_G5"],"ok":"HD_U_G5","post":true,"from":{"source":"inputs","line":215,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["a-OptiFine_b-OptiFine_c"],"ok":"c","post":true,"from":{"source":"inputs","line":216,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["abc-OptiFine_"],"ok":"","post":true,"from":{"source":"inputs","line":217,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["-OptiFine_"],"ok":"","post":true,"from":{"source":"inputs","line":218,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["-OptiFine_x"],"ok":"x","post":true,"from":{"source":"inputs","line":219,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["x-optifine_y"],"ok":"x-optifine_y","post":true,"from":{"source":"inputs","line":220,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["x-OPTIFINE_y"],"ok":"x-OPTIFINE_y","post":true,"from":{"source":"inputs","line":221,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["-OptiFine_-OptiFine_"],"ok":"","post":true,"from":{"source":"inputs","line":222,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["前缀-OptiFine_后缀-尾巴"],"ok":"后缀-尾巴","post":true,"from":{"source":"inputs","line":223,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["中文-OptiFine_高清"],"ok":"高清","post":true,"from":{"source":"inputs","line":224,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["\uD83D\uDE00-OptiFine_\uD83D\uDE00"],"ok":"\uD83D\uDE00","post":true,"from":{"source":"inputs","line":225,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["---OptiFine_--"],"ok":"--","post":true,"from":{"source":"inputs","line":226,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["OptiFine_-OptiFine_HD"],"ok":"HD","post":true,"from":{"source":"inputs","line":227,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["\t-OptiFine_x\n"],"ok":"x\n","post":true,"from":{"source":"inputs","line":228,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-OptiFine_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"],"ok":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","post":true,"from":{"source":"inputs","line":229,"file":"extra-inputs.jsonl"}}
+{"fn":"OptiFineVersion","args":["1.20.1-OptiFine_1.0.1"],"ok":"1.0.1","post":true,"from":{"source":"inputs","line":230,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1","a-OptiFine_b","0.15","1.0",[1],["47.1"],"1.20.1","x-OptiFine_b","0.15","1.0",[1],["47.1"]],"ok":true,"post":true,"from":{"source":"inputs","line":231,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[],[],"1.20.1",null,null,null,[],[]],"ok":true,"post":true,"from":{"source":"inputs","line":232,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":[null,null,null,null,[],[],null,null,null,null,[],[]],"ok":true,"post":true,"from":{"source":"inputs","line":233,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["","","","",[],[],"","","","",[],[]],"ok":true,"post":true,"from":{"source":"inputs","line":234,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[],[],"1.20.2",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":235,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[],[],null,null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":236,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":[null,null,null,null,[],[],"1.20.1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":237,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1","a-OptiFine_b",null,null,[],[],"1.20.1","a-OptiFine_c",null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":238,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,"0.15",null,[],[],"1.20.1",null,"0.16",null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":239,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,"1.0",[],[],"1.20.1",null,null,"1.1",[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":240,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[1],["47.1"],"1.20.1",null,null,null,[1],["47.2"]],"ok":false,"post":true,"from":{"source":"inputs","line":241,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[1],["47.1"],"1.20.1",null,null,null,[4],["47.1"]],"ok":false,"post":true,"from":{"source":"inputs","line":242,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[1],["47.1"],"1.20.1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":243,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[1,4],["47.1","0.15"],"1.20.1",null,null,null,[1],["47.1"]],"ok":false,"post":true,"from":{"source":"inputs","line":244,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[],[],"1.20.1",null,null,null,[1],["47.1"]],"ok":false,"post":true,"from":{"source":"inputs","line":245,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[1,4,16],["a","b","c"],"1.20.1",null,null,null,[16,2,1],["c","2","a"]],"ok":false,"post":true,"from":{"source":"inputs","line":246,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1",null,null,null,[1,4,16],["a","b","c"],"1.20.1",null,null,null,[16,4,1],["c","b","a"]],"ok":true,"post":true,"from":{"source":"inputs","line":247,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1,1],["a","b"],"1",null,null,null,[1],["b"]],"ok":true,"post":true,"from":{"source":"inputs","line":248,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1,1],["a","b"],"1",null,null,null,[1],["a"]],"ok":false,"post":true,"from":{"source":"inputs","line":249,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1,2,3],["a","b"],"1",null,null,null,[1,2],["a","b"]],"ok":true,"post":true,"from":{"source":"inputs","line":250,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1,2,3],["a"],"1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":251,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1],["a","b","c"],"1",null,null,null,[1],["a"]],"ok":true,"post":true,"from":{"source":"inputs","line":252,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,null,[],"1",null,null,null,[],[]],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":253,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[],null,"1",null,null,null,[],[]],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":254,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1],null,"1",null,null,null,[1],["a"]],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":255,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,null,["a"],"1",null,null,null,[1],["a"]],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":256,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,null,null,null,null,null,null,null,null],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":257,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[8],["x"],"1",null,null,null,[8],["x"]],"ok":true,"post":true,"from":{"source":"inputs","line":258,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[8],["x"],"1",null,null,null,[16],["x"]],"ok":false,"post":true,"from":{"source":"inputs","line":259,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[-1],["x"],"1",null,null,null,[-1],["x"]],"ok":true,"post":true,"from":{"source":"inputs","line":260,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[-1],["x"],"1",null,null,null,[1],["x"]],"ok":false,"post":true,"from":{"source":"inputs","line":261,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[23],["all"],"1",null,null,null,[23],["all"]],"ok":true,"post":true,"from":{"source":"inputs","line":262,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[0],["none"],"1",null,null,null,[0],["none"]],"ok":true,"post":true,"from":{"source":"inputs","line":263,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[0],["none"],"1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":264,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1],[null],"1",null,null,null,[1],[null]],"ok":true,"post":true,"from":{"source":"inputs","line":265,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1],[null],"1",null,null,null,[1],["a"]],"ok":false,"post":true,"from":{"source":"inputs","line":266,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,null,[1],["a"],"1",null,null,null,[1],[null]],"ok":false,"post":true,"from":{"source":"inputs","line":267,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1","",null,null,[],[],"1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":268,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,"",null,[],[],"1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":269,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1",null,null,"",[],[],"1",null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":270,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["",null,null,null,[],[],null,null,null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":271,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1","abc",null,null,[],[],"1","abc",null,null,[],[]],"ok":true,"post":true,"from":{"source":"inputs","line":272,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1","abc",null,null,[],[],"1","ABC",null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":273,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["1.20.1-中文","名前-OptiFine_版本","织物","光",[1,4],["1","2"],"1.20.1-中文","不同的-OptiFine_版本","织物","光",[4,1],["2","1"]],"ok":true,"post":true,"from":{"source":"inputs","line":274,"file":"extra-inputs.jsonl"}}
+{"fn":"McComponentsEquivalent","args":["\uD83D\uDE00","\uD83D\uDE00-OptiFine_\uD83D\uDE00","\uD83D\uDE00","\uD83D\uDE00",[16],["\uD83D\uDE00"],"\uD83D\uDE00","x-OptiFine_\uD83D\uDE00","\uD83D\uDE00","\uD83D\uDE00",[16],["\uD83D\uDE00"]],"ok":true,"post":true,"from":{"source":"inputs","line":275,"file":"extra-inputs.jsonl"}}

@@ -8,10 +8,18 @@
     <!-- VB 启动器本体程序集（仅本地/CI 已构建时存在）；用于 vb-shim 单元的薄封装引用 -->
     <PclVbExe Condition="'$(PclVbExe)' == '' and Exists('$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\bin\Plain Craft Launcher 2.exe')">$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\bin\Plain Craft Launcher 2.exe</PclVbExe>
     <PclVbExe Condition="'$(PclVbExe)' == '' and Exists('$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\obj\Release\Plain Craft Launcher 2.exe')">$(MSBuildThisFileDirectory)..\Plain Craft Launcher 2\obj\Release\Plain Craft Launcher 2.exe</PclVbExe>
+    <!-- PCLCS 程序集（仅本地/CI 已构建时存在）；用于 cs-shim 单元的薄封装引用 -->
+    <PclCsDll Condition="'$(PclCsDll)' == '' and Exists('$(MSBuildThisFileDirectory)..\PCLCS\bin\PCLCS.dll')">$(MSBuildThisFileDirectory)..\PCLCS\bin\PCLCS.dll</PclCsDll>
   </PropertyGroup>
   <ItemGroup Condition="'$(PclVbExe)' != ''">
     <Reference Include="PlainCraftLauncher2">
       <HintPath>$(PclVbExe)</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PclCsDll)' != ''">
+    <Reference Include="PCLCS">
+      <HintPath>$(PclCsDll)</HintPath>
       <Private>true</Private>
     </Reference>
   </ItemGroup>
