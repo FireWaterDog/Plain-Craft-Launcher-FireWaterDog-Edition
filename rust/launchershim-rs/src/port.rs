@@ -1300,3 +1300,282 @@ pub fn get_head_tail_lines(
     }
     Ok(result)
 }
+
+// ---------------------------------------------------------------------------
+// ResourceProject / McLibEntry / ModSecret 的纯逻辑
+// ---------------------------------------------------------------------------
+
+fn dotnet_upper(s: &str) -> String {
+    s.chars().map(dotnet_upper_char).collect()
+}
+
+fn utf16_len(s: &str) -> usize {
+    s.encode_utf16().count()
+}
+
+/// .NET `String.Split(string[], StringSplitOptions.RemoveEmptyEntries)`。
+fn split_remove_empty(input: &str, separators: &[&str]) -> Vec<String> {
+    let mut parts: Vec<String> = Vec::new();
+    let mut pos = 0usize;
+    while pos <= input.len() {
+        let mut found: Option<(usize, usize)> = None; // (位置, 分隔符长度)
+        for sep in separators {
+            if let Some(offset) = input[pos..].find(sep) {
+                let at = pos + offset;
+                if found.is_none_or(|(best, _)| at < best) {
+                    found = Some((at, sep.len()));
+                }
+            }
+        }
+        let Some((at, len)) = found else {
+            let tail = &input[pos..];
+            if !tail.is_empty() {
+                parts.push(tail.to_string());
+            }
+            break;
+        };
+        if at > pos {
+            parts.push(input[pos..at].to_string());
+        }
+        pos = at + len;
+    }
+    parts
+}
+
+fn trim_chars(s: &str, chars: &[char]) -> String {
+    s.trim_matches(|c| chars.contains(&c)).to_string()
+}
+
+fn before_first(s: &str, text: &str) -> String {
+    if text.is_empty() {
+        return s.to_string();
+    }
+    match s.find(text) {
+        Some(pos) => s[..pos].to_string(),
+        None => s.to_string(),
+    }
+}
+
+fn before_last(s: &str, text: &str) -> String {
+    if text.is_empty() {
+        return s.to_string();
+    }
+    match s.rfind(text) {
+        Some(pos) => s[..pos].to_string(),
+        None => s.to_string(),
+    }
+}
+
+fn after_last(s: &str, text: &str) -> String {
+    if text.is_empty() {
+        return s.to_string();
+    }
+    match s.rfind(text) {
+        Some(pos) => s[pos + text.len()..].to_string(),
+        None => s.to_string(),
+    }
+}
+
+/// `StringExtensions.RegexCheck("[a-z]+")`：是否包含任意 ASCII 小写字母。
+fn has_ascii_lower(s: &str) -> bool {
+    s.chars().any(|c| c.is_ascii_lowercase())
+}
+
+/// .NET `String.Replace(oldValue, newValue)`；`oldValue` 为空抛 ArgumentException。
+fn dotnet_replace(s: &str, old: &str, new: &str) -> Result<String, String> {
+    if old.is_empty() {
+        return Err(
+            "System.ArgumentException: The value cannot be an empty string. (Parameter 'oldValue')"
+                .to_string(),
+        );
+    }
+    Ok(s.replace(old, new))
+}
+
+/// `StringExtensions.Capitalize`：首字符大写，其余小写。
+fn capitalize(word: &str) -> String {
+    if word.is_empty() {
+        return String::new();
+    }
+    let mut chars = word.chars();
+    let first = chars.next().unwrap_or('\0');
+    let mut out = String::new();
+    out.push(dotnet_upper_char(first));
+    for c in chars {
+        out.push(dotnet_lower_char(c));
+    }
+    out
+}
+
+const TITLE_SEPARATORS: &[&str] = &[" | ", " - ", "(", ")", "[", "]", "{", "}"];
+
+/// Port of `GetProjectTitle` (`rust/vb-shim/LauncherShim.cs:234`).
+pub fn get_project_title(
+    raw_name: Option<String>,
+    translated_name: Option<String>,
+    has_mod_loader_description: bool,
+) -> Result<Vec<String>, String> {
+    // TranslatedName = If(WikiEntry?.ChineseName, RawName)（两参数 If 为 null 合并）
+    let translated = match translated_name {
+        Some(value) => Some(value),
+        None => raw_name.clone(),
+    };
+    let same_name = match (&translated, &raw_name) {
+        (None, None) => true,
+        (Some(a), Some(b)) => a == b,
+        _ => false,
+    };
+    let no_subtitle = |title: Option<String>| vec![title.unwrap_or_default(), String::new()];
+
+    let mut title = raw_name.clone();
+    let mut subtitle_list: Vec<String>;
+    if same_name {
+        let Some(translated_str) = translated.as_deref() else {
+            return Err(err_null_ref());
+        };
+        let name_lists: Vec<String> = split_remove_empty(translated_str, TITLE_SEPARATORS)
+            .iter()
+            .map(|s| trim_chars(s, &[' ', '/', '\\']))
+            .filter(|w| !w.is_empty())
+            .collect();
+        if name_lists.len() == 1 {
+            return Ok(no_subtitle(title));
+        }
+        subtitle_list = Vec::new();
+        let mut normal_name_list: Vec<String> = Vec::new();
+        for name in &name_lists {
+            let lower_name = dotnet_lower(name);
+            let is_all_upper =
+                name.as_str() == dotnet_upper(name).as_str() && name != "FPS" && name != "HUD";
+            let is_loader_token = ["neoforge", "forge", "fabric", "quilt"]
+                .iter()
+                .any(|l| lower_name.contains(l))
+                && !has_ascii_lower(
+                    &lower_name
+                        .replace("neoforge", "")
+                        .replace("forge", "")
+                        .replace("fabric", "")
+                        .replace("quilt", ""),
+                );
+            if is_all_upper || is_loader_token {
+                subtitle_list.push(name.clone());
+            } else {
+                normal_name_list.push(name.clone());
+            }
+        }
+        if normal_name_list.is_empty() || subtitle_list.is_empty() {
+            return Ok(no_subtitle(title));
+        }
+        title = Some(normal_name_list.join(" - "));
+    } else {
+        let Some(translated_str) = translated.as_deref() else {
+            return Err(err_null_ref());
+        };
+        let title_str = if translated_str.contains(" (") {
+            before_first(translated_str, " (")
+        } else {
+            before_last(translated_str, " - ")
+        };
+        let mut suffix = String::new();
+        let after_paren = after_last(translated_str, ")");
+        if after_paren.contains(" - ") {
+            suffix = after_last(&after_paren, " - ");
+        }
+        let mut english_name = translated_str.to_string();
+        if !suffix.is_empty() {
+            english_name = dotnet_replace(&english_name, &format!(" - {}", suffix), "")?;
+        }
+        english_name = dotnet_replace(&english_name, &title_str, "")?;
+        english_name = trim_chars(&english_name, &['(', ')', ' ']);
+        subtitle_list = split_remove_empty(&english_name, TITLE_SEPARATORS)
+            .iter()
+            .map(|s| trim_chars(s, &[' ', '/']))
+            .filter(|w| !w.is_empty())
+            .collect();
+        if subtitle_list.len() > 1
+            && !subtitle_list.iter().any(|s| {
+                let lower = dotnet_lower(s);
+                lower.contains("forge") || lower.contains("fabric") || lower.contains("quilt")
+            })
+            && !(subtitle_list.len() == 2
+                && subtitle_list
+                    .last()
+                    .is_some_and(|last| dotnet_upper(last) == *last))
+        {
+            subtitle_list = vec![english_name];
+        }
+        if !suffix.is_empty() {
+            subtitle_list.push(suffix);
+        }
+        title = Some(title_str);
+    }
+
+    let mut unique: Vec<String> = Vec::new();
+    for item in subtitle_list {
+        if !unique.contains(&item) {
+            unique.push(item);
+        }
+    }
+    let mut subtitle = String::new();
+    for ex in &mut unique {
+        let lower_ex = dotnet_lower(ex);
+        let is_loader_description = lower_ex.contains("neoforge")
+            || lower_ex.contains("forge")
+            || lower_ex.contains("fabric")
+            || lower_ex.contains("quilt");
+        if !has_mod_loader_description && is_loader_description {
+            continue;
+        }
+        if utf16_len(ex) < 16 && lower_ex.contains("fabric") && lower_ex.contains("forge") {
+            continue;
+        }
+        if is_loader_description && !ex.contains("版") {
+            let stripped = lower_ex
+                .replace("neoforge", "")
+                .replace("forge", "")
+                .replace("fabric", "")
+                .replace("quilt", "");
+            if utf16_len(&stripped) <= 3 {
+                let replaced = ex.replace("Edition", "").replace("edition", "");
+                let trimmed = replaced.trim();
+                *ex = format!("{} 版", capitalize(trimmed));
+            }
+        }
+        *ex = ex
+            .replace("neoforge", "NeoForge")
+            .replace("forge", "Forge")
+            .replace("neo", "Neo")
+            .replace("fabric", "Fabric")
+            .replace("quilt", "Quilt");
+        subtitle.push_str("  |  ");
+        subtitle.push_str(ex.trim());
+    }
+    Ok(vec![title.unwrap_or_default(), subtitle])
+}
+
+/// Port of `McLibName` (`rust/vb-shim/LauncherShim.cs:254`).
+pub fn mc_lib_name(original_name: Option<String>) -> Result<Option<String>, String> {
+    let Some(original) = original_name else {
+        return Ok(None);
+    };
+    let mut parts: Vec<String> = original.split(':').map(ToString::to_string).collect();
+    if parts.len() <= 2 {
+        return Err(
+            "System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')"
+                .to_string(),
+        );
+    }
+    parts.remove(2);
+    Ok(Some(parts.join(":")))
+}
+
+/// Port of `SecretCdnSign` (`rust/vb-shim/LauncherShim.cs:261`).
+pub fn secret_cdn_sign(url_with_mark: Option<String>) -> Result<Option<String>, String> {
+    let Some(url) = url_with_mark else {
+        return Ok(None);
+    };
+    if !url.ends_with("{CDN}") {
+        return Ok(Some(url));
+    }
+    Ok(Some(url.replace("{CDN}", "").replace(" ", "%20")))
+}

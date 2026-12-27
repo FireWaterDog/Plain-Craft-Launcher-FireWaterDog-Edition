@@ -2590,3 +2590,133 @@
 {"fn": "GetHeadTailLines", "args": [["a", "b", "a", "b", "a", "b", "a"], 3, 3]}
 {"fn": "GetHeadTailLines", "args": [["one"], 5, 5]}
 {"fn": "GetHeadTailLines", "args": [["one", "two"], 5, 5]}
+{"fn": "GetProjectTitle", "args": ["Sodium", "Sodium", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium", "Sodium", false]}
+{"fn": "GetProjectTitle", "args": ["Sodium Extra | XZY", "Sodium Extra | XZY", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium (XZY)", "Sodium (XZY)", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Forge 1.20", "Sodium - Forge 1.20", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Fabric", "Sodium - Fabric", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Fabric", "Sodium - Fabric", false]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Forge", "Sodium - Forge", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - NeoForge", "Sodium - NeoForge", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Quilt", "Sodium - Quilt", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Forge Fabric", "Sodium - Forge Fabric", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - HUD", "Sodium - HUD", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium FPS | ABC", "Sodium FPS | ABC", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - ABC - FPS", "Sodium - ABC - FPS", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - X", "Sodium - X", true]}
+{"fn": "GetProjectTitle", "args": ["  /Sodium/  ", "  /Sodium/  ", true]}
+{"fn": "GetProjectTitle", "args": ["a | b", "a | b", true]}
+{"fn": "GetProjectTitle", "args": ["Mod [ABC] {DEF}", "Mod [ABC] {DEF}", true]}
+{"fn": "GetProjectTitle", "args": ["ABC", "ABC", true]}
+{"fn": "GetProjectTitle", "args": ["中文名字 | ABC", "中文名字 | ABC", true]}
+{"fn": "GetProjectTitle", "args": ["😀 | Xyz", "😀 | Xyz", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium　X", "Sodium　X", true]}
+{"fn": "GetProjectTitle", "args": ["a(Fabric)", "a(Fabric)", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - ABC - DEF", "Sodium - ABC - DEF", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - ABC - ABC", "Sodium - ABC - ABC", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Forge - Forge", "Sodium - Forge - Forge", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - QuiltedX", "Sodium - QuiltedX", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - NEO", "Sodium - NEO", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - neo", "Sodium - neo", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - forge", "Sodium - forge", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - forgecraft", "Sodium - forgecraft", true]}
+{"fn": "GetProjectTitle", "args": ["Beta | Alpha | Gamma", "Beta | Alpha | Gamma", true]}
+{"fn": "GetProjectTitle", "args": ["A | B", "A | B", true]}
+{"fn": "GetProjectTitle", "args": ["Forge | Xyz", "Forge | Xyz", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Fabric1234567890Forge", "Sodium - Fabric1234567890Forge", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - Fabric And Forge", "Sodium - Fabric And Forge", true]}
+{"fn": "GetProjectTitle", "args": ["a\\b | Xyz", "a\\b | Xyz", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium - 1 2 3 4", "Sodium - 1 2 3 4", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium\t- Xyz", "Sodium\t- Xyz", true]}
+{"fn": "GetProjectTitle", "args": ["RawName", "钠 · 附加 [XZY]", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium Extra", "钠 · 附加 [Fabric] (Sodium Extra) - 优化", true]}
+{"fn": "GetProjectTitle", "args": ["Sodium Extra", "钠 · 附加 [Fabric] (Sodium Extra) - 优化", false]}
+{"fn": "GetProjectTitle", "args": ["Sodium Extra", "钠 (Sodium Extra) - 优化", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Mod) - Fabric", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Mod) - Fabric", false]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Forge)", false]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Forge)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (NeoForge)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Quilt)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Fabric API)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (MyForgeThing)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (forge)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Fabric2) - 优化", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (ABC) - DEF", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Some Mod) - X", false]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 a - b - c", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (X) (Y) - Z", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Abc) (Def) - Z", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (a,b)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Forge) (Fabric)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (FPS) - HUD", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Forge) - Fabric Edition", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Abc) (Def) (Ghi)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (ABC) (DEF)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Neo) (Fabric)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (neoforge) (quilt)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Forge) - Forge", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 - Fabric - X", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Fabric)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Fabric Edition)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Edition)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (NeoForge Edition)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Quilt Edition)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Forge) (Forge)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (Mod) (Mod)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (ABC) (abc)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (/ abc /) (X)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (中文) (DEF)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", "译名 (😀) (DEF)", true]}
+{"fn": "GetProjectTitle", "args": ["Raw", " (Something)", true]}
+{"fn": "GetProjectTitle", "args": ["abc", "", true]}
+{"fn": "GetProjectTitle", "args": ["", "", true]}
+{"fn": "GetProjectTitle", "args": ["", "", false]}
+{"fn": "GetProjectTitle", "args": [null, null, true]}
+{"fn": "GetProjectTitle", "args": [null, null, false]}
+{"fn": "GetProjectTitle", "args": [null, "名字", true]}
+{"fn": "GetProjectTitle", "args": [null, "名字 (Forge)", true]}
+{"fn": "GetProjectTitle", "args": ["Name", null, true]}
+{"fn": "GetProjectTitle", "args": ["Name (ABC)", null, true]}
+{"fn": "GetProjectTitle", "args": ["Name (ABC)", null, false]}
+{"fn": "McLibName", "args": ["com.mojang:authlib:1.5.21"]}
+{"fn": "McLibName", "args": ["net.minecraftforge:forge:1.21.4-54.0.34:client"]}
+{"fn": "McLibName", "args": ["a:b:c"]}
+{"fn": "McLibName", "args": ["a:b"]}
+{"fn": "McLibName", "args": ["abc"]}
+{"fn": "McLibName", "args": [""]}
+{"fn": "McLibName", "args": ["a:b:c:d:e"]}
+{"fn": "McLibName", "args": [":::"]}
+{"fn": "McLibName", "args": ["::"]}
+{"fn": "McLibName", "args": ["a::b::c"]}
+{"fn": "McLibName", "args": ["组:件:1.0"]}
+{"fn": "McLibName", "args": ["x:y:z:"]}
+{"fn": "McLibName", "args": [":a:b:c:"]}
+{"fn": "McLibName", "args": ["a:b:c:d"]}
+{"fn": "McLibName", "args": [null]}
+{"fn": "McLibName", "args": ["😀:😀:😀"]}
+{"fn": "McLibName", "args": ["a-b:c-d:e-f"]}
+{"fn": "McLibName", "args": ["a:b:1.0-SNAPSHOT"]}
+{"fn": "McLibName", "args": ["org.ow2.asm:asm:9.6"]}
+{"fn": "McLibName", "args": ["a:b:c "]}
+{"fn": "McLibName", "args": ["a.b.c:d.e:f.g"]}
+{"fn": "McLibName", "args": ["a:b:c;d:e"]}
+{"fn": "SecretCdnSign", "args": [null]}
+{"fn": "SecretCdnSign", "args": [""]}
+{"fn": "SecretCdnSign", "args": ["https://a/b.jar"]}
+{"fn": "SecretCdnSign", "args": ["https://a/b c.jar{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["https://a/{CDN} b.jar"]}
+{"fn": "SecretCdnSign", "args": ["https://a/{CDN}{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["https://a/b.jar "]}
+{"fn": "SecretCdnSign", "args": ["https://a/b.jar{cdn}"]}
+{"fn": "SecretCdnSign", "args": ["https://a/b  c{CDN}"]}
+{"fn": "SecretCdnSign", "args": [" {CDN}"]}
+{"fn": "SecretCdnSign", "args": ["中文 路径{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["a\tb{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["http://x/?q=1 2{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["https://a/{CDN}/{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["[{CDN}]"]}
+{"fn": "SecretCdnSign", "args": [" https://x/{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["https://a/b%20c{CDN}"]}
+{"fn": "SecretCdnSign", "args": ["https://a/b+c{CDN}"]}

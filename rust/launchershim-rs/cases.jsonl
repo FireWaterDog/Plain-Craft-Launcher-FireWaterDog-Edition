@@ -5063,6 +5063,662 @@
 {"fn":"GetHeadTailLines","args":[["\uD83D\uDE00","HELLO",""],0,-1],"ok":"\uD83D\uDE00\n","post":true}
 {"fn":"GetHeadTailLines","args":[["\uD83D\uDE00","HELLO",""],-100,-7],"ok":"\uD83D\uDE00\n","post":true}
 {"fn":"GetHeadTailLines","args":[["\uD83D\uDE00","HELLO",""],-100,0],"ok":"\uD83D\uDE00\n","post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ\uFEFFbom","Σ",false],"ok":["Σ",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00a..b","ab",false],"ok":["ab",""],"post":true}
+{"fn":"GetProjectTitle","args":["./x/**/*.json","{name} has {count} items",true],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["ns:key.path","a.b.c",false],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","",false],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true}
+{"fn":"GetProjectTitle","args":["abc","bc",false],"ok":["bc",""],"post":true}
+{"fn":"GetProjectTitle","args":["tab\tseparated",":",true],"ok":[":",""],"post":true}
+{"fn":"GetProjectTitle","args":["straßestraße","emoji \uD83D\uDC4D\uD83C\uDFFD mix",true],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","abcemoji \uD83D\uDC4D\uD83C\uDFFD mix",false],"ok":["abcemoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00","emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c",false],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c",""],"post":true}
+{"fn":"GetProjectTitle","args":["ト","日本語のテキスト",false],"ok":["日本語のテキスト",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello","a:b:c",false],"ok":["a:b:c",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello world","abc",true],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.ca\uD83D\uDE00b\uD83D\uDE00c","akey_name-1",false],"ok":["akey_name-1",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé{name} has {count} items","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["key_name-1","_nam",false],"ok":["_nam",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","{name} has {count} items",true],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["a..bemoji \uD83D\uDC4D\uD83C\uDFFD mix","abcline1\nline2",false],"ok":["abcline1\nline2",""],"post":true}
+{"fn":"GetProjectTitle","args":["abns:key.path","src/a/b.ts",true],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["ab","ns:key.path",true],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","a\uD83D\uDE00b\uD83D\uDE00c",false],"ok":["a\uD83D\uDE00b\uD83D\uDE00c",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","trailing.",true],"ok":["trailing.",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","İstanb",true],"ok":["İstanb",""],"post":true}
+{"fn":"GetProjectTitle","args":["HELLO","HEL",true],"ok":["HEL",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","ünïcödé",false],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["ATED","tab\tseparated",true],"ok":["tab\tseparated",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","trailing.",true],"ok":["trailing.",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","abc",true],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["a:b:c","\uFEFFbomsrc/a/b.ts",false],"ok":["\uFEFFbomsrc/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","ödé",true],"ok":["ödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["tab\tseparated","src/a/b.ts",true],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["trailing.","hello world",true],"ok":["hello world",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","straße",true],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":["a","ns:key.path",true],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["HELLO./x/**/*.json","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c","\uD83D\uDE00",false],"ok":["\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["straße","straße",true],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa.b.c","src/a/b.ts",true],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2","a",true],"ok":["a",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello","é",true],"ok":["é",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello world","a..bsrc/a/b.ts",false],"ok":["a..bsrc/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello worldstraße","ab",false],"ok":["ab",""],"post":true}
+{"fn":"GetProjectTitle","args":["{name} has {count} items\uFEFFbom","é",false],"ok":["é",""],"post":true}
+{"fn":"GetProjectTitle","args":["ns:key.path","tab\tseparated",true],"ok":["tab\tseparated",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","abchello",true],"ok":["abchello",""],"post":true}
+{"fn":"GetProjectTitle","args":["tra","straße",true],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","src/a/b.ts",true],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["Hello World","a.b.c",false],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","C",false],"ok":["C",""],"post":true}
+{"fn":"GetProjectTitle","args":["abc","hello",false],"ok":["hello",""],"post":true}
+{"fn":"GetProjectTitle","args":["src/a/b.ts","ünïcödéa.b.c",true],"ok":["ünïcödéa.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a","straße",false],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa.b.c","HELLOHELLO",false],"ok":["HELLOHELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","  padded  ",false],"ok":["  padded  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["a","tab\tseparated",true],"ok":["tab\tseparated",""],"post":true}
+{"fn":"GetProjectTitle","args":["straßeHELLO","\uFEFFbom",false],"ok":["\uFEFFbom",""],"post":true}
+{"fn":"GetProjectTitle","args":["  padded  ","PADDED  ",false],"ok":["PADDED  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["","src/a/b.ts",false],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2","2",false],"ok":["2",""],"post":true}
+{"fn":"GetProjectTitle","args":["ns:key.path","{name} has {count} items",false],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["d ","  padded  ",false],"ok":["  padded  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["ns:key.path","a\uD83D\uDE00b\uD83D\uDE00c",false],"ok":["a\uD83D\uDE00b\uD83D\uDE00c",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2./x/**/*.json","n",false],"ok":["n",""],"post":true}
+{"fn":"GetProjectTitle","args":["trailing.HELLO","{name} has {count} items",false],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["  padded    padded  ","\uD83D\uDE00",true],"ok":["\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uFEFFbom","key_name-1",true],"ok":["key_name-1",""],"post":true}
+{"fn":"GetProjectTitle","args":["a","key_name-1",false],"ok":["key_name-1",""],"post":true}
+{"fn":"GetProjectTitle","args":["a","ab",false],"ok":["ab",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","Hello World",true],"ok":["Hello World",""],"post":true}
+{"fn":"GetProjectTitle","args":["straßea.b.c","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":[":","ns:key.path",true],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uFEFFbom","a",true],"ok":["a",""],"post":true}
+{"fn":"GetProjectTitle","args":["Hello World","abc",true],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2","emoji \uD83D\uDC4D\uD83C\uDFFD mix",true],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c","emoji \uD83D\uDC4D\uD83C\uDFFD mix",false],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2","{name} has {count} items",false],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00cline1\nline2",":",true],"ok":[":",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDC4D\uD83C\uDFFD mix\uFEFFbom","emoji \uD83D\uDC4D\uD83C\uDFFD mix\uFEFFbom",false],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix\uFEFFbom",""],"post":true}
+{"fn":"GetProjectTitle","args":["padd","  padded  ",false],"ok":["  padded  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["a:b:c","Hello World",false],"ok":["Hello World",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","tab\tseparated",false],"ok":["tab\tseparated",""],"post":true}
+{"fn":"GetProjectTitle","args":["  padded  ","日本語のテキスト",true],"ok":["日本語のテキスト",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00","\uD83D\uDE00",true],"ok":["\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixhello","\uD83D\uDE00",false],"ok":["\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["","{name} has {count} items",true],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixns:key.path","./x/**/*.json",true],"ok":["./x/**/*.json",""],"post":true}
+{"fn":"GetProjectTitle","args":[":","abc",false],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","src/a/b.ts",false],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["","ns:key.path",false],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["aline1\nline2","tab\tseparated\uD83D\uDE00",true],"ok":["tab\tseparated\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["abc","straße",true],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","ΣΊΣΥΦΟΣHello World",true],"ok":["ΣΊΣΥΦΟΣHello World",""],"post":true}
+{"fn":"GetProjectTitle","args":["ab","straße",true],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":["t","ns:key.path",true],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["a..b","ünïcödé",true],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2","ünïcödé",true],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["{name} has {count} items","日本語のテキスト",true],"ok":["日本語のテキスト",""],"post":true}
+{"fn":"GetProjectTitle","args":[" {count","{name} has {count} items",false],"ok":["{name} has {count} items",""],"post":true}
+{"fn":"GetProjectTitle","args":["tab\tseparated","abc",false],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["abc","abc",false],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","HELLO",false],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","ΊΣ",false],"ok":["ΊΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":["a:b:c","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["abcemoji \uD83D\uDC4D\uD83C\uDFFD mix","日本語のテキストé",false],"ok":["日本語のテキストé",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","d",true],"ok":["d",""],"post":true}
+{"fn":"GetProjectTitle","args":[":","hello world",true],"ok":["hello world",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","HELLO",false],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["  padded  ","a:b:ca\uD83D\uDE00b\uD83D\uDE00c",true],"ok":["a:b:ca\uD83D\uDE00b\uD83D\uDE00c",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul日本語のテキスト","HELLO",true],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["line1\nline2","ünïcödéΣΊΣΥΦΟΣ",true],"ok":["ünïcödéΣΊΣΥΦΟΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","ns:key.pathtrailing.",true],"ok":["ns:key.pathtrailing.",""],"post":true}
+{"fn":"GetProjectTitle","args":["Hello World","a\uD83D\uDE00b\uD83D\uDE00c",false],"ok":["a\uD83D\uDE00b\uD83D\uDE00c",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣtab\tseparated","a..b",false],"ok":["a..b",""],"post":true}
+{"fn":"GetProjectTitle","args":["日本語のテキスト","ab",true],"ok":["ab",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello worldtab\tseparated","ΣΊΣΥΦΟΣ",true],"ok":["ΣΊΣΥΦΟΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","HELLO",false],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["日本語のテキスト","abc",false],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":["a:b:cé","./x/**/*.jsona..b",true],"ok":["./x/**/*.jsona..b",""],"post":true}
+{"fn":"GetProjectTitle","args":["./x/**/*.json","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uFEFFbom","tab\tseparatedemoji \uD83D\uDC4D\uD83C\uDFFD mix",false],"ok":["tab\tseparatedemoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello world","Hello World",true],"ok":["Hello World",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbulİstanbul","./x/**/*.json",false],"ok":["./x/**/*.json",""],"post":true}
+{"fn":"GetProjectTitle","args":["テキス",".leading日本語のテキスト",false],"ok":[".leading日本語のテキスト",""],"post":true}
+{"fn":"GetProjectTitle","args":["ad",".leading",true],"ok":[".leading",""],"post":true}
+{"fn":"GetProjectTitle","args":["abc",".leading",false],"ok":[".leading",""],"post":true}
+{"fn":"GetProjectTitle","args":["./x/**/*.json","Hello Worldé",true],"ok":["Hello Worldé",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leadinga:b:c",".le",true],"ok":[".le",""],"post":true}
+{"fn":"GetProjectTitle","args":["a:b:c","é",false],"ok":["é",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","src/a/b.ts",true],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","ΣΊΣΥΦΟΣé",true],"ok":["ΣΊΣΥΦΟΣé",""],"post":true}
+{"fn":"GetProjectTitle","args":["src/a/b.ts","HELLO",true],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["tab\tseparated","a..b",true],"ok":["a..b",""],"post":true}
+{"fn":"GetProjectTitle","args":["key_name-1","",true],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true}
+{"fn":"GetProjectTitle","args":["Hello World","",false],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true}
+{"fn":"GetProjectTitle","args":["tab\tseparated","HELLO",false],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["trailing.","iling.",false],"ok":["iling.",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","ünïcödé",true],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["straße","e",true],"ok":["e",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","a",true],"ok":["a",""],"post":true}
+{"fn":"GetProjectTitle","args":["abé","a..b",false],"ok":["a..b",""],"post":true}
+{"fn":"GetProjectTitle","args":["abc./x/**/*.json","  padded  ",false],"ok":["  padded  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["HELLO","ünïcödé",false],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","é",true],"ok":["é",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00trailing.","aili",false],"ok":["aili",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c","ünïcödé",false],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["a:b:c","hello",false],"ok":["hello",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","ns:key.path",true],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödéns:key.path","\uD83D\uDE00",false],"ok":["\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["ns:key.path","İstanbul",false],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","ab",false],"ok":["ab",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c",".b.",true],"ok":[".b.",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c日本語のテキスト","c日",true],"ok":["c日",""],"post":true}
+{"fn":"GetProjectTitle","args":["trailing.ΣΊΣΥΦΟΣ","ΣΊΣΥΦΟΣ",false],"ok":["ΣΊΣΥΦΟΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":["abc","",true],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true}
+{"fn":"GetProjectTitle","args":["trailing.","key_name-1",false],"ok":["key_name-1",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","\uFEFFboma",false],"ok":["\uFEFFboma",""],"post":true}
+{"fn":"GetProjectTitle","args":["key_name-1","emoji \uD83D\uDC4D\uD83C\uDFFD mix",true],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","a:b:ca:b:c",false],"ok":["a:b:ca:b:c",""],"post":true}
+{"fn":"GetProjectTitle","args":["{name} has {count} items","hello",false],"ok":["hello",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00","emoji \uD83D\uDC4D\uD83C\uDFFD mix",false],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c\uFEFFbom","",true],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true}
+{"fn":"GetProjectTitle","args":["HELLOa.b.c","é",true],"ok":["é",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","a\uD83D\uDE00b\uD83D\uDE00c",true],"ok":["a\uD83D\uDE00b\uD83D\uDE00c",""],"post":true}
+{"fn":"GetProjectTitle","args":[":",":",false],"ok":[":",""],"post":true}
+{"fn":"GetProjectTitle","args":["straße","日本語のテキスト",true],"ok":["日本語のテキスト",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","key_name-1:",true],"ok":["key_name-1:",""],"post":true}
+{"fn":"GetProjectTitle","args":["  padded  ","Hello World",true],"ok":["Hello World",""],"post":true}
+{"fn":"GetProjectTitle","args":["j","./x/**/*.json",false],"ok":["./x/**/*.json",""],"post":true}
+{"fn":"GetProjectTitle","args":["ea",".leading",false],"ok":[".leading",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","src/a/b.ts",false],"ok":["src/a/b.ts",""],"post":true}
+{"fn":"GetProjectTitle","args":["HELLO",".leadingab",false],"ok":[".leadingab",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","HELLO",false],"ok":["HELLO",""],"post":true}
+{"fn":"GetProjectTitle","args":["hello","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["ab","emoji \uD83D\uDC4D\uD83C\uDFFD mix",false],"ok":["emoji \uD83D\uDC4D\uD83C\uDFFD mix",""],"post":true}
+{"fn":"GetProjectTitle","args":["tab\tseparated","\uD83D\uDE00",true],"ok":["\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["trailing.emoji \uD83D\uDC4D\uD83C\uDFFD mix","x",true],"ok":["x",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.cemoji \uD83D\uDC4D\uD83C\uDFFD mix","ΣΊΣΥΦΟΣ",false],"ok":["ΣΊΣΥΦΟΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","ab",false],"ok":["ab",""],"post":true}
+{"fn":"GetProjectTitle","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix","tab\tseparated\uFEFFbom",true],"ok":["tab\tseparated\uFEFFbom",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊ","ΣΊΣΥΦΟΣ",true],"ok":["ΣΊΣΥΦΟΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":["ns:key.path","./x/**/*.json",false],"ok":["./x/**/*.json",""],"post":true}
+{"fn":"GetProjectTitle","args":["trailing.","ünïcödé",true],"ok":["ünïcödé",""],"post":true}
+{"fn":"GetProjectTitle","args":["ed  ","  padded  ",true],"ok":["  padded  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","́",true],"ok":["́",""],"post":true}
+{"fn":"GetProjectTitle","args":["e1\nlin","line1\nline2",false],"ok":["line1\nline2",""],"post":true}
+{"fn":"GetProjectTitle","args":["helloa..b","\uFEFFbom\uFEFFbom",true],"ok":["\uFEFFbom\uFEFFbom",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c","  padded  ",true],"ok":["  padded  ",""],"post":true}
+{"fn":"GetProjectTitle","args":["日本語のテキスト","trailing.",false],"ok":["trailing.",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00","\uD83D\uDE00\uD83D\uDE00",true],"ok":["\uD83D\uDE00\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["ab","ns:key.path",false],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00Hello World","abc",false],"ok":["abc",""],"post":true}
+{"fn":"GetProjectTitle","args":[".leading","Hello World",true],"ok":["Hello World",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b\uD83D\uDE00c","\uD83D\uDE00b\uD83D\uDE00",true],"ok":["\uD83D\uDE00b\uD83D\uDE00",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","trailing.",false],"ok":["trailing.",""],"post":true}
+{"fn":"GetProjectTitle","args":["ul","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c","a:b:c",true],"ok":["a:b:c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a.b.c./x/**/*.json","/*.j",false],"ok":["/*.j",""],"post":true}
+{"fn":"GetProjectTitle","args":["key_name-1","ns:key.path",false],"ok":["ns:key.path",""],"post":true}
+{"fn":"GetProjectTitle","args":["héllo wörld","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["日本語","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["é","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["İstanbul","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["straße","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["ılık ırmak","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\u00A0b","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["ΣΊΣΥΦΟΣ","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD83D\uDE00b","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["\uFEFFbom","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a²b x½ y①","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["aⅠb Ⅻ","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["a\uD801\uDC00b \uD835\uDC00bc","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["कि ٣٤","a.b.c",true],"ok":["a.b.c",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","héllo wörld",true],"ok":["héllo wörld",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","\uD83D\uDC4D\uD83C\uDFFD thumbs",true],"ok":["\uD83D\uDC4D\uD83C\uDFFD thumbs",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","日本語",true],"ok":["日本語",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","",true],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","é",true],"ok":["é",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","İstanbul",true],"ok":["İstanbul",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","straße",true],"ok":["straße",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","ılık ırmak",true],"ok":["ılık ırmak",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family",true],"ok":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","a\u00A0b",true],"ok":["a\u00A0b",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","ΣΊΣΥΦΟΣ",true],"ok":["ΣΊΣΥΦΟΣ",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","a\uD83D\uDE00b",true],"ok":["a\uD83D\uDE00b",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","\uFEFFbom",true],"ok":["\uFEFFbom",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","a²b x½ y①",true],"ok":["a²b x½ y①",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","aⅠb Ⅻ",true],"ok":["aⅠb Ⅻ",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","a\uD801\uDC00b \uD835\uDC00bc",true],"ok":["a\uD801\uDC00b \uD835\uDC00bc",""],"post":true}
+{"fn":"GetProjectTitle","args":["ünïcödé","कि ٣٤",true],"ok":["कि ٣٤",""],"post":true}
+{"fn":"McLibName","args":["a"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["src/a/b.ts"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:c"],"ok":"a:b","post":true}
+{"fn":"McLibName","args":["ns:key.path"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["line1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.c  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[":"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["tab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLO  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["abc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1line1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1trailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  line1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:cns:key.path"],"ok":"a:b:key.path","post":true}
+{"fn":"McLibName","args":["./x/**/*.json"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["trailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} items"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a..b"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["日本語のテキスト"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[""],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["Hello World\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ΣΊΣΥΦΟΣ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ab"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["Hello World"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["éemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ns:key.patha\uD83D\uDE00b\uD83D\uDE00c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1İstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbulΣΊΣΥΦΟΣ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["日本語のテキストa"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  tab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello world"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["straße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["é"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.ckey_name-1"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a..babc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00HELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ns:key.pathstraße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["./x/**/*.json日本語のテキスト"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.cHello World"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ab.leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leadinghello world"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ΣΊΣΥΦΟΣa\uD83D\uDE00b\uD83D\uDE00c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["line1\nline2a"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00a\uD83D\uDE00b\uD83D\uDE00c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbulhello"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00trailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  .leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["Hello Worldstraße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  hello world"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["straßehello"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello./x/**/*.json"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} itemsns:key.path"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello world日本語のテキスト"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["Hello World  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["Hello Worldtrailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  abc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leadinga\uD83D\uDE00b\uD83D\uDE00c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ΣΊΣΥΦΟΣa:b:c"],"ok":"ΣΊΣΥΦΟΣa:b","post":true}
+{"fn":"McLibName","args":["  padded  a.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["helloİstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1:"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.cİstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leadingabc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leading.leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello worldkey_name-1"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ΣΊΣΥΦΟΣHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ns:key.path./x/**/*.json"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello world\uD83D\uDE00"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["line1\nline2abc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["abHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["日本語のテキストstraße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} items  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00İstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["./x/**/*.jsonkey_name-1"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["./x/**/*.jsoné"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ékey_name-1"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ünïcödé\uD83D\uDE00"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:cabc"],"ok":"a:b","post":true}
+{"fn":"McLibName","args":["abcünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["line1\nline2İstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aba.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uFEFFbomΣΊΣΥΦΟΣ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} itemsünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["helloline1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbulline1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["./x/**/*.jsonabc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["./x/**/*.jsonΣΊΣΥΦΟΣ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.c:"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbul:"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leadingemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uFEFFboma"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ns:key.path.leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00日本語のテキスト"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ünïcödéhello world"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.cé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLO\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aHello World"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} items日本語のテキスト"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ünïcödéünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uFEFFbomé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aa:b:c"],"ok":"aa:b","post":true}
+{"fn":"McLibName","args":["abtab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uFEFFbomab"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aabc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} itemsabc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a..btrailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["日本語のテキスト{name} has {count} items"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLOΣΊΣΥΦΟΣ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["éa:b:c"],"ok":"éa:b","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00line1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[":ns:key.path"],"ok":":ns","post":true}
+{"fn":"McLibName","args":[".leadingünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["abc日本語のテキスト"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["straßestraße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["src/a/b.tshello"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["éa"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["tab\tseparatedstraße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:csrc/a/b.ts"],"ok":"a:b","post":true}
+{"fn":"McLibName","args":["abctrailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["line1\nline2Hello World"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00cİstanbul"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["trailing.HELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixns:key.path"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a..ba:b:c"],"ok":"a..ba:b","post":true}
+{"fn":"McLibName","args":["abc./x/**/*.json"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:ctrailing."],"ok":"a:b","post":true}
+{"fn":"McLibName","args":["hello worldHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[".leadingHello World"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1ünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbultab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbula..b"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["straßeHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a..bline1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["src/a/b.tsabc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1\uD83D\uDE00"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00abc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00ab"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["{name} has {count} itemsemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.ca:b:c"],"ok":"a.b.ca:b","post":true}
+{"fn":"McLibName","args":["tab\tseparateda:b:c"],"ok":"tab\tseparateda:b","post":true}
+{"fn":"McLibName","args":["a..ba.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["line1\nline2  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hellons:key.path"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  straße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1a.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello worldé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00c  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello worldsrc/a/b.ts"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["abc  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00ca.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00cé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["tab\tseparatedns:key.path"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbula"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00a.b.c"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["straßesrc/a/b.ts"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLOkey_name-1"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["  padded  \uD83D\uDE00"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ab\uFEFFbom"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["key_name-1tab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00hello world"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLOns:key.path"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00c.leading"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["tab\tseparateda..b"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["HELLOtrailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00cHELLO"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["İstanbul  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDE00ΣΊΣΥΦΟΣ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aba"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:ckey_name-1"],"ok":"a:b","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b\uD83D\uDE00ctab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["trailing../x/**/*.json"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["src/a/b.tsstraße"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a.b.cabc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixtab\tseparated"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["hello worldtrailing."],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":[":ünïcödé"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["tab\tseparatedline1\nline2"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a:b:c{name} has {count} items"],"ok":"a:b","post":true}
+{"fn":"McLibName","args":["ünïcödé  padded  "],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["héllo wörld"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["日本語"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["ılık ırmak"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\u00A0b"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD83D\uDE00b"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a²b x½ y①"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["aⅠb Ⅻ"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["a\uD801\uDC00b \uD835\uDC00bc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"McLibName","args":["कि ٣٤"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true}
+{"fn":"SecretCdnSign","args":["ab"],"ok":"ab","post":true}
+{"fn":"SecretCdnSign","args":["straße"],"ok":"straße","post":true}
+{"fn":"SecretCdnSign","args":["a:b:c.leading"],"ok":"a:b:c.leading","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":[".leading"],"ok":".leading","post":true}
+{"fn":"SecretCdnSign","args":["line1\nline2"],"ok":"line1\nline2","post":true}
+{"fn":"SecretCdnSign","args":[""],"ok":"","post":true}
+{"fn":"SecretCdnSign","args":["hello world"],"ok":"hello world","post":true}
+{"fn":"SecretCdnSign","args":["Hello World"],"ok":"Hello World","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキスト"],"ok":"日本語のテキスト","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1Hello World"],"ok":"key_name-1Hello World","post":true}
+{"fn":"SecretCdnSign","args":["  padded  hello world"],"ok":"  padded  hello world","post":true}
+{"fn":"SecretCdnSign","args":["tab\tseparated"],"ok":"tab\tseparated","post":true}
+{"fn":"SecretCdnSign","args":["abc  padded  "],"ok":"abc  padded  ","post":true}
+{"fn":"SecretCdnSign","args":["ns:key.path"],"ok":"ns:key.path","post":true}
+{"fn":"SecretCdnSign","args":["src/a/b.tsstraße"],"ok":"src/a/b.tsstraße","post":true}
+{"fn":"SecretCdnSign","args":["a.b.c"],"ok":"a.b.c","post":true}
+{"fn":"SecretCdnSign","args":["é"],"ok":"é","post":true}
+{"fn":"SecretCdnSign","args":["İstanbul"],"ok":"İstanbul","post":true}
+{"fn":"SecretCdnSign","args":["a"],"ok":"a","post":true}
+{"fn":"SecretCdnSign","args":["ns:key.pathHELLO"],"ok":"ns:key.pathHELLO","post":true}
+{"fn":"SecretCdnSign","args":["abc"],"ok":"abc","post":true}
+{"fn":"SecretCdnSign","args":["a:b:c"],"ok":"a:b:c","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDE00"],"ok":"\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDE00\uFEFFbom"],"ok":"\uD83D\uDE00\uFEFFbom","post":true}
+{"fn":"SecretCdnSign","args":["hello"],"ok":"hello","post":true}
+{"fn":"SecretCdnSign","args":["HELLO"],"ok":"HELLO","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキストstraße"],"ok":"日本語のテキストstraße","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} items"],"ok":"{name} has {count} items","post":true}
+{"fn":"SecretCdnSign","args":["ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["  padded  "],"ok":"  padded  ","post":true}
+{"fn":"SecretCdnSign","args":["ünïcödé"],"ok":"ünïcödé","post":true}
+{"fn":"SecretCdnSign","args":["src/a/b.ts"],"ok":"src/a/b.ts","post":true}
+{"fn":"SecretCdnSign","args":["HELLOline1\nline2"],"ok":"HELLOline1\nline2","post":true}
+{"fn":"SecretCdnSign","args":["a..b"],"ok":"a..b","post":true}
+{"fn":"SecretCdnSign","args":[":hello"],"ok":":hello","post":true}
+{"fn":"SecretCdnSign","args":["./x/**/*.json"],"ok":"./x/**/*.json","post":true}
+{"fn":"SecretCdnSign","args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"ok":"ΣΊΣΥΦΟΣ{name} has {count} items","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDE00İstanbul"],"ok":"\uD83D\uDE00İstanbul","post":true}
+{"fn":"SecretCdnSign","args":["a:b:cé"],"ok":"a:b:cé","post":true}
+{"fn":"SecretCdnSign","args":["a..bhello"],"ok":"a..bhello","post":true}
+{"fn":"SecretCdnSign","args":[":"],"ok":":","post":true}
+{"fn":"SecretCdnSign","args":["Hello Worlda:b:c"],"ok":"Hello Worlda:b:c","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1ΣΊΣΥΦΟΣ"],"ok":"key_name-1ΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["a:b:ckey_name-1"],"ok":"a:b:ckey_name-1","post":true}
+{"fn":"SecretCdnSign","args":["\uFEFFbomHELLO"],"ok":"\uFEFFbomHELLO","post":true}
+{"fn":"SecretCdnSign","args":["straßeemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"straßeemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["src/a/b.tsline1\nline2"],"ok":"src/a/b.tsline1\nline2","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} items./x/**/*.json"],"ok":"{name} has {count} items./x/**/*.json","post":true}
+{"fn":"SecretCdnSign","args":["hello worldé"],"ok":"hello worldé","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} items  padded  "],"ok":"{name} has {count} items  padded  ","post":true}
+{"fn":"SecretCdnSign","args":["trailing."],"ok":"trailing.","post":true}
+{"fn":"SecretCdnSign","args":["hello worlda..b"],"ok":"hello worlda..b","post":true}
+{"fn":"SecretCdnSign","args":["İstanbulemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"İstanbulemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["\uFEFFbom"],"ok":"\uFEFFbom","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1tab\tseparated"],"ok":"key_name-1tab\tseparated","post":true}
+{"fn":"SecretCdnSign","args":["a\uD83D\uDE00"],"ok":"a\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["ΣΊΣΥΦΟΣabc"],"ok":"ΣΊΣΥΦΟΣabc","post":true}
+{"fn":"SecretCdnSign","args":["a:b:ca\uD83D\uDE00b\uD83D\uDE00c"],"ok":"a:b:ca\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1"],"ok":"key_name-1","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixHELLO"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixHELLO","post":true}
+{"fn":"SecretCdnSign","args":["a.b.ctrailing."],"ok":"a.b.ctrailing.","post":true}
+{"fn":"SecretCdnSign","args":["helloa:b:c"],"ok":"helloa:b:c","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1abc"],"ok":"key_name-1abc","post":true}
+{"fn":"SecretCdnSign","args":["helloünïcödé"],"ok":"helloünïcödé","post":true}
+{"fn":"SecretCdnSign","args":["abc.leading"],"ok":"abc.leading","post":true}
+{"fn":"SecretCdnSign","args":["Hello World.leading"],"ok":"Hello World.leading","post":true}
+{"fn":"SecretCdnSign","args":["ünïcödéa..b"],"ok":"ünïcödéa..b","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1hello world"],"ok":"key_name-1hello world","post":true}
+{"fn":"SecretCdnSign","args":["line1\nline2straße"],"ok":"line1\nline2straße","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} itemskey_name-1"],"ok":"{name} has {count} itemskey_name-1","post":true}
+{"fn":"SecretCdnSign","args":["straßeİstanbul"],"ok":"straßeİstanbul","post":true}
+{"fn":"SecretCdnSign","args":["a.b.cHELLO"],"ok":"a.b.cHELLO","post":true}
+{"fn":"SecretCdnSign","args":["straßea.b.c"],"ok":"straßea.b.c","post":true}
+{"fn":"SecretCdnSign","args":["hello worldtrailing."],"ok":"hello worldtrailing.","post":true}
+{"fn":"SecretCdnSign","args":["ΣΊΣΥΦΟΣkey_name-1"],"ok":"ΣΊΣΥΦΟΣkey_name-1","post":true}
+{"fn":"SecretCdnSign","args":[".leadingΣΊΣΥΦΟΣ"],"ok":".leadingΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["Hello World  padded  "],"ok":"Hello World  padded  ","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixstraße"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixstraße","post":true}
+{"fn":"SecretCdnSign","args":["hello worlda"],"ok":"hello worlda","post":true}
+{"fn":"SecretCdnSign","args":["a:b:cemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"a:b:cemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["a:"],"ok":"a:","post":true}
+{"fn":"SecretCdnSign","args":["ababc"],"ok":"ababc","post":true}
+{"fn":"SecretCdnSign","args":["hello world{name} has {count} items"],"ok":"hello world{name} has {count} items","post":true}
+{"fn":"SecretCdnSign","args":["a.b.cHello World"],"ok":"a.b.cHello World","post":true}
+{"fn":"SecretCdnSign","args":["ΣΊΣΥΦΟΣline1\nline2"],"ok":"ΣΊΣΥΦΟΣline1\nline2","post":true}
+{"fn":"SecretCdnSign","args":[".leadinghello"],"ok":".leadinghello","post":true}
+{"fn":"SecretCdnSign","args":["a..bHELLO"],"ok":"a..bHELLO","post":true}
+{"fn":"SecretCdnSign","args":["  padded  ns:key.path"],"ok":"  padded  ns:key.path","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1\uD83D\uDE00"],"ok":"key_name-1\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["a..b.leading"],"ok":"a..b.leading","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキストa:b:c"],"ok":"日本語のテキストa:b:c","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDE00trailing."],"ok":"\uD83D\uDE00trailing.","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix{name} has {count} items"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mix{name} has {count} items","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1HELLO"],"ok":"key_name-1HELLO","post":true}
+{"fn":"SecretCdnSign","args":["a..bünïcödé"],"ok":"a..bünïcödé","post":true}
+{"fn":"SecretCdnSign","args":["abstraße"],"ok":"abstraße","post":true}
+{"fn":"SecretCdnSign","args":["ünïcödéHello World"],"ok":"ünïcödéHello World","post":true}
+{"fn":"SecretCdnSign","args":["İstanbula..b"],"ok":"İstanbula..b","post":true}
+{"fn":"SecretCdnSign","args":["İstanbulkey_name-1"],"ok":"İstanbulkey_name-1","post":true}
+{"fn":"SecretCdnSign","args":["ünïcödékey_name-1"],"ok":"ünïcödékey_name-1","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1a:b:c"],"ok":"key_name-1a:b:c","post":true}
+{"fn":"SecretCdnSign","args":["trailing.a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"trailing.a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキストHello World"],"ok":"日本語のテキストHello World","post":true}
+{"fn":"SecretCdnSign","args":["./x/**/*.json\uD83D\uDE00"],"ok":"./x/**/*.json\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["tab\tseparated日本語のテキスト"],"ok":"tab\tseparated日本語のテキスト","post":true}
+{"fn":"SecretCdnSign","args":["\uFEFFboma:b:c"],"ok":"\uFEFFboma:b:c","post":true}
+{"fn":"SecretCdnSign","args":["hello worldΣΊΣΥΦΟΣ"],"ok":"hello worldΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["éİstanbul"],"ok":"éİstanbul","post":true}
+{"fn":"SecretCdnSign","args":["a.b.c.leading"],"ok":"a.b.c.leading","post":true}
+{"fn":"SecretCdnSign","args":["İstanbul\uFEFFbom"],"ok":"İstanbul\uFEFFbom","post":true}
+{"fn":"SecretCdnSign","args":["ns:key.pathemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"ns:key.pathemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["a:b:cstraße"],"ok":"a:b:cstraße","post":true}
+{"fn":"SecretCdnSign","args":["src/a/b.tsé"],"ok":"src/a/b.tsé","post":true}
+{"fn":"SecretCdnSign","args":["src/a/b.tsa.b.c"],"ok":"src/a/b.tsa.b.c","post":true}
+{"fn":"SecretCdnSign","args":["İstanbulΣΊΣΥΦΟΣ"],"ok":"İstanbulΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキストsrc/a/b.ts"],"ok":"日本語のテキストsrc/a/b.ts","post":true}
+{"fn":"SecretCdnSign","args":["trailing.tab\tseparated"],"ok":"trailing.tab\tseparated","post":true}
+{"fn":"SecretCdnSign","args":["Hello WorldHELLO"],"ok":"Hello WorldHELLO","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixé"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixé","post":true}
+{"fn":"SecretCdnSign","args":["straße:"],"ok":"straße:","post":true}
+{"fn":"SecretCdnSign","args":["HELLOab"],"ok":"HELLOab","post":true}
+{"fn":"SecretCdnSign","args":["a..ba"],"ok":"a..ba","post":true}
+{"fn":"SecretCdnSign","args":[":日本語のテキスト"],"ok":":日本語のテキスト","post":true}
+{"fn":"SecretCdnSign","args":["\uFEFFbomns:key.path"],"ok":"\uFEFFbomns:key.path","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} itemsline1\nline2"],"ok":"{name} has {count} itemsline1\nline2","post":true}
+{"fn":"SecretCdnSign","args":["HELLOΣΊΣΥΦΟΣ"],"ok":"HELLOΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["a.b.ca..b"],"ok":"a.b.ca..b","post":true}
+{"fn":"SecretCdnSign","args":[".leading日本語のテキスト"],"ok":".leading日本語のテキスト","post":true}
+{"fn":"SecretCdnSign","args":["trailing.hello"],"ok":"trailing.hello","post":true}
+{"fn":"SecretCdnSign","args":["é./x/**/*.json"],"ok":"é./x/**/*.json","post":true}
+{"fn":"SecretCdnSign","args":["aé"],"ok":"aé","post":true}
+{"fn":"SecretCdnSign","args":["./x/**/*.json.leading"],"ok":"./x/**/*.json.leading","post":true}
+{"fn":"SecretCdnSign","args":["tab\tseparateda\uD83D\uDE00b\uD83D\uDE00c"],"ok":"tab\tseparateda\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["a:b:ctrailing."],"ok":"a:b:ctrailing.","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["aba\uD83D\uDE00b\uD83D\uDE00c"],"ok":"aba\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["ns:key.pathstraße"],"ok":"ns:key.pathstraße","post":true}
+{"fn":"SecretCdnSign","args":["  padded  a"],"ok":"  padded  a","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} items\uD83D\uDE00"],"ok":"{name} has {count} items\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["ab日本語のテキスト"],"ok":"ab日本語のテキスト","post":true}
+{"fn":"SecretCdnSign","args":["a:b:ca.b.c"],"ok":"a:b:ca.b.c","post":true}
+{"fn":"SecretCdnSign","args":["éΣΊΣΥΦΟΣ"],"ok":"éΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキストa"],"ok":"日本語のテキストa","post":true}
+{"fn":"SecretCdnSign","args":["abcab"],"ok":"abcab","post":true}
+{"fn":"SecretCdnSign","args":[".leading:"],"ok":".leading:","post":true}
+{"fn":"SecretCdnSign","args":["abcns:key.path"],"ok":"abcns:key.path","post":true}
+{"fn":"SecretCdnSign","args":["straßestraße"],"ok":"straßestraße","post":true}
+{"fn":"SecretCdnSign","args":["abc\uD83D\uDE00"],"ok":"abc\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["aline1\nline2"],"ok":"aline1\nline2","post":true}
+{"fn":"SecretCdnSign","args":["HELLOünïcödé"],"ok":"HELLOünïcödé","post":true}
+{"fn":"SecretCdnSign","args":["a:b:cns:key.path"],"ok":"a:b:cns:key.path","post":true}
+{"fn":"SecretCdnSign","args":["straße  padded  "],"ok":"straße  padded  ","post":true}
+{"fn":"SecretCdnSign","args":["a\uFEFFbom"],"ok":"a\uFEFFbom","post":true}
+{"fn":"SecretCdnSign","args":["a\uD83D\uDE00b\uD83D\uDE00cHello World"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cHello World","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDE00:"],"ok":"\uD83D\uDE00:","post":true}
+{"fn":"SecretCdnSign","args":["a.b.c{name} has {count} items"],"ok":"a.b.c{name} has {count} items","post":true}
+{"fn":"SecretCdnSign","args":["trailing.é"],"ok":"trailing.é","post":true}
+{"fn":"SecretCdnSign","args":["line1\nline2line1\nline2"],"ok":"line1\nline2line1\nline2","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixabc"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixabc","post":true}
+{"fn":"SecretCdnSign","args":[":Hello World"],"ok":":Hello World","post":true}
+{"fn":"SecretCdnSign","args":["a..b./x/**/*.json"],"ok":"a..b./x/**/*.json","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキストtrailing."],"ok":"日本語のテキストtrailing.","post":true}
+{"fn":"SecretCdnSign","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c"],"ok":"emoji \uD83D\uDC4D\uD83C\uDFFD mixa:b:c","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1hello"],"ok":"key_name-1hello","post":true}
+{"fn":"SecretCdnSign","args":["a.b.cline1\nline2"],"ok":"a.b.cline1\nline2","post":true}
+{"fn":"SecretCdnSign","args":["abctab\tseparated"],"ok":"abctab\tseparated","post":true}
+{"fn":"SecretCdnSign","args":["日本語のテキスト\uD83D\uDE00"],"ok":"日本語のテキスト\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["helloemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"helloemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["line1\nline2a.b.c"],"ok":"line1\nline2a.b.c","post":true}
+{"fn":"SecretCdnSign","args":["straßea..b"],"ok":"straßea..b","post":true}
+{"fn":"SecretCdnSign","args":["ns:key.path\uD83D\uDE00"],"ok":"ns:key.path\uD83D\uDE00","post":true}
+{"fn":"SecretCdnSign","args":["straßea:b:c"],"ok":"straßea:b:c","post":true}
+{"fn":"SecretCdnSign","args":[":hello world"],"ok":":hello world","post":true}
+{"fn":"SecretCdnSign","args":["hellons:key.path"],"ok":"hellons:key.path","post":true}
+{"fn":"SecretCdnSign","args":["a..bsrc/a/b.ts"],"ok":"a..bsrc/a/b.ts","post":true}
+{"fn":"SecretCdnSign","args":["a.b.ca\uD83D\uDE00b\uD83D\uDE00c"],"ok":"a.b.ca\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["abca..b"],"ok":"abca..b","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDE00HELLO"],"ok":"\uD83D\uDE00HELLO","post":true}
+{"fn":"SecretCdnSign","args":["aba.b.c"],"ok":"aba.b.c","post":true}
+{"fn":"SecretCdnSign","args":["hello\uFEFFbom"],"ok":"hello\uFEFFbom","post":true}
+{"fn":"SecretCdnSign","args":["abns:key.path"],"ok":"abns:key.path","post":true}
+{"fn":"SecretCdnSign","args":[".leadinghello world"],"ok":".leadinghello world","post":true}
+{"fn":"SecretCdnSign","args":["./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["a\uD83D\uDE00b\uD83D\uDE00cΣΊΣΥΦΟΣ"],"ok":"a\uD83D\uDE00b\uD83D\uDE00cΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["line1\nline2key_name-1"],"ok":"line1\nline2key_name-1","post":true}
+{"fn":"SecretCdnSign","args":["a..ba\uD83D\uDE00b\uD83D\uDE00c"],"ok":"a..ba\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["abcé"],"ok":"abcé","post":true}
+{"fn":"SecretCdnSign","args":["key_name-1trailing."],"ok":"key_name-1trailing.","post":true}
+{"fn":"SecretCdnSign","args":["line1\nline2a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"line1\nline2a\uD83D\uDE00b\uD83D\uDE00c","post":true}
+{"fn":"SecretCdnSign","args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"ok":"{name} has {count} itemsΣΊΣΥΦΟΣ","post":true}
+{"fn":"SecretCdnSign","args":["a..b{name} has {count} items"],"ok":"a..b{name} has {count} items","post":true}
+{"fn":"SecretCdnSign","args":["trailing.a"],"ok":"trailing.a","post":true}
+{"fn":"SecretCdnSign","args":["src/a/b.tsemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"src/a/b.tsemoji \uD83D\uDC4D\uD83C\uDFFD mix","post":true}
+{"fn":"SecretCdnSign","args":["Hello Worldünïcödé"],"ok":"Hello Worldünïcödé","post":true}
+{"fn":"SecretCdnSign","args":["HELLOtrailing."],"ok":"HELLOtrailing.","post":true}
+{"fn":"SecretCdnSign","args":["./x/**/*.jsona.b.c"],"ok":"./x/**/*.jsona.b.c","post":true}
+{"fn":"SecretCdnSign","args":["  padded  日本語のテキスト"],"ok":"  padded  日本語のテキスト","post":true}
+{"fn":"SecretCdnSign","args":["  padded  a..b"],"ok":"  padded  a..b","post":true}
+{"fn":"SecretCdnSign","args":["héllo wörld"],"ok":"héllo wörld","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"ok":"\uD83D\uDC4D\uD83C\uDFFD thumbs","post":true}
+{"fn":"SecretCdnSign","args":["日本語"],"ok":"日本語","post":true}
+{"fn":"SecretCdnSign","args":["ılık ırmak"],"ok":"ılık ırmak","post":true}
+{"fn":"SecretCdnSign","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"ok":"\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family","post":true}
+{"fn":"SecretCdnSign","args":["a\u00A0b"],"ok":"a\u00A0b","post":true}
+{"fn":"SecretCdnSign","args":["a\uD83D\uDE00b"],"ok":"a\uD83D\uDE00b","post":true}
+{"fn":"SecretCdnSign","args":["a²b x½ y①"],"ok":"a²b x½ y①","post":true}
+{"fn":"SecretCdnSign","args":["aⅠb Ⅻ"],"ok":"aⅠb Ⅻ","post":true}
+{"fn":"SecretCdnSign","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":"a\uD801\uDC00b \uD835\uDC00bc","post":true}
+{"fn":"SecretCdnSign","args":["कि ٣٤"],"ok":"कि ٣٤","post":true}
 {"fn":"Val","args":["  -12.5abc"],"ok":-12.5,"post":true,"from":{"source":"inputs","line":1,"file":"extra-inputs.jsonl"}}
 {"fn":"Val","args":["1,234"],"ok":1,"post":true,"from":{"source":"inputs","line":2,"file":"extra-inputs.jsonl"}}
 {"fn":"Val","args":["1 2"],"ok":12,"post":true,"from":{"source":"inputs","line":3,"file":"extra-inputs.jsonl"}}
@@ -7655,3 +8311,133 @@
 {"fn":"GetHeadTailLines","args":[["a","b","a","b","a","b","a"],3,3],"ok":"a\nb\n","post":true,"from":{"source":"inputs","line":2590,"file":"extra-inputs.jsonl"}}
 {"fn":"GetHeadTailLines","args":[["one"],5,5],"ok":"one","post":true,"from":{"source":"inputs","line":2591,"file":"extra-inputs.jsonl"}}
 {"fn":"GetHeadTailLines","args":[["one","two"],5,5],"ok":"one\ntwo","post":true,"from":{"source":"inputs","line":2592,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium","Sodium",true],"ok":["Sodium",""],"post":true,"from":{"source":"inputs","line":2593,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium","Sodium",false],"ok":["Sodium",""],"post":true,"from":{"source":"inputs","line":2594,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium Extra | XZY","Sodium Extra | XZY",true],"ok":["Sodium Extra","  |  XZY"],"post":true,"from":{"source":"inputs","line":2595,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium (XZY)","Sodium (XZY)",true],"ok":["Sodium","  |  XZY"],"post":true,"from":{"source":"inputs","line":2596,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Forge 1.20","Sodium - Forge 1.20",true],"ok":["Sodium","  |  Forge 1.20"],"post":true,"from":{"source":"inputs","line":2597,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Fabric","Sodium - Fabric",true],"ok":["Sodium","  |  Fabric 版"],"post":true,"from":{"source":"inputs","line":2598,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Fabric","Sodium - Fabric",false],"ok":["Sodium",""],"post":true,"from":{"source":"inputs","line":2599,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Forge","Sodium - Forge",true],"ok":["Sodium","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2600,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - NeoForge","Sodium - NeoForge",true],"ok":["Sodium","  |  NeoForge 版"],"post":true,"from":{"source":"inputs","line":2601,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Quilt","Sodium - Quilt",true],"ok":["Sodium","  |  Quilt 版"],"post":true,"from":{"source":"inputs","line":2602,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Forge Fabric","Sodium - Forge Fabric",true],"ok":["Sodium",""],"post":true,"from":{"source":"inputs","line":2603,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - HUD","Sodium - HUD",true],"ok":["Sodium - HUD",""],"post":true,"from":{"source":"inputs","line":2604,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium FPS | ABC","Sodium FPS | ABC",true],"ok":["Sodium FPS","  |  ABC"],"post":true,"from":{"source":"inputs","line":2605,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - ABC - FPS","Sodium - ABC - FPS",true],"ok":["Sodium - FPS","  |  ABC"],"post":true,"from":{"source":"inputs","line":2606,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - X","Sodium - X",true],"ok":["Sodium","  |  X"],"post":true,"from":{"source":"inputs","line":2607,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["  /Sodium/  ","  /Sodium/  ",true],"ok":["  /Sodium/  ",""],"post":true,"from":{"source":"inputs","line":2608,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["a | b","a | b",true],"ok":["a | b",""],"post":true,"from":{"source":"inputs","line":2609,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Mod [ABC] {DEF}","Mod [ABC] {DEF}",true],"ok":["Mod","  |  ABC  |  DEF"],"post":true,"from":{"source":"inputs","line":2610,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["ABC","ABC",true],"ok":["ABC",""],"post":true,"from":{"source":"inputs","line":2611,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["中文名字 | ABC","中文名字 | ABC",true],"ok":["中文名字 | ABC",""],"post":true,"from":{"source":"inputs","line":2612,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["\uD83D\uDE00 | Xyz","\uD83D\uDE00 | Xyz",true],"ok":["Xyz","  |  \uD83D\uDE00"],"post":true,"from":{"source":"inputs","line":2613,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium\u3000X","Sodium\u3000X",true],"ok":["Sodium\u3000X",""],"post":true,"from":{"source":"inputs","line":2614,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["a(Fabric)","a(Fabric)",true],"ok":["a","  |  Fabric 版"],"post":true,"from":{"source":"inputs","line":2615,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - ABC - DEF","Sodium - ABC - DEF",true],"ok":["Sodium","  |  ABC  |  DEF"],"post":true,"from":{"source":"inputs","line":2616,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - ABC - ABC","Sodium - ABC - ABC",true],"ok":["Sodium","  |  ABC"],"post":true,"from":{"source":"inputs","line":2617,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Forge - Forge","Sodium - Forge - Forge",true],"ok":["Sodium","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2618,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - QuiltedX","Sodium - QuiltedX",true],"ok":["Sodium - QuiltedX",""],"post":true,"from":{"source":"inputs","line":2619,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - NEO","Sodium - NEO",true],"ok":["Sodium","  |  NEO"],"post":true,"from":{"source":"inputs","line":2620,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - neo","Sodium - neo",true],"ok":["Sodium - neo",""],"post":true,"from":{"source":"inputs","line":2621,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - forge","Sodium - forge",true],"ok":["Sodium","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2622,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - forgecraft","Sodium - forgecraft",true],"ok":["Sodium - forgecraft",""],"post":true,"from":{"source":"inputs","line":2623,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Beta | Alpha | Gamma","Beta | Alpha | Gamma",true],"ok":["Beta | Alpha | Gamma",""],"post":true,"from":{"source":"inputs","line":2624,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["A | B","A | B",true],"ok":["A | B",""],"post":true,"from":{"source":"inputs","line":2625,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Forge | Xyz","Forge | Xyz",true],"ok":["Xyz","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2626,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Fabric1234567890Forge","Sodium - Fabric1234567890Forge",true],"ok":["Sodium","  |  Fabric1234567890Forge"],"post":true,"from":{"source":"inputs","line":2627,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - Fabric And Forge","Sodium - Fabric And Forge",true],"ok":["Sodium - Fabric And Forge",""],"post":true,"from":{"source":"inputs","line":2628,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["a\\b | Xyz","a\\b | Xyz",true],"ok":["a\\b | Xyz",""],"post":true,"from":{"source":"inputs","line":2629,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium - 1 2 3 4","Sodium - 1 2 3 4",true],"ok":["Sodium","  |  1 2 3 4"],"post":true,"from":{"source":"inputs","line":2630,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium\t- Xyz","Sodium\t- Xyz",true],"ok":["Sodium\t- Xyz",""],"post":true,"from":{"source":"inputs","line":2631,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["RawName","钠 · 附加 [XZY]",true],"ok":["钠 · 附加 [XZY]",""],"post":true,"from":{"source":"inputs","line":2632,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium Extra","钠 · 附加 [Fabric] (Sodium Extra) - 优化",true],"ok":["钠 · 附加 [Fabric]","  |  Sodium Extra  |  优化"],"post":true,"from":{"source":"inputs","line":2633,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium Extra","钠 · 附加 [Fabric] (Sodium Extra) - 优化",false],"ok":["钠 · 附加 [Fabric]","  |  Sodium Extra  |  优化"],"post":true,"from":{"source":"inputs","line":2634,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Sodium Extra","钠 (Sodium Extra) - 优化",true],"ok":["钠","  |  Sodium Extra  |  优化"],"post":true,"from":{"source":"inputs","line":2635,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Mod) - Fabric",true],"ok":["译名","  |  Mod  |  Fabric 版"],"post":true,"from":{"source":"inputs","line":2636,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Mod) - Fabric",false],"ok":["译名","  |  Mod"],"post":true,"from":{"source":"inputs","line":2637,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Forge)",false],"ok":["译名",""],"post":true,"from":{"source":"inputs","line":2638,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Forge)",true],"ok":["译名","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2639,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (NeoForge)",true],"ok":["译名","  |  NeoForge 版"],"post":true,"from":{"source":"inputs","line":2640,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Quilt)",true],"ok":["译名","  |  Quilt 版"],"post":true,"from":{"source":"inputs","line":2641,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Fabric API)",true],"ok":["译名","  |  Fabric API"],"post":true,"from":{"source":"inputs","line":2642,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (MyForgeThing)",true],"ok":["译名","  |  MyForgeThing"],"post":true,"from":{"source":"inputs","line":2643,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (forge)",true],"ok":["译名","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2644,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Fabric2) - 优化",true],"ok":["译名","  |  Fabric2 版  |  优化"],"post":true,"from":{"source":"inputs","line":2645,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (ABC) - DEF",true],"ok":["译名","  |  ABC  |  DEF"],"post":true,"from":{"source":"inputs","line":2646,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Some Mod) - X",false],"ok":["译名","  |  Some Mod  |  X"],"post":true,"from":{"source":"inputs","line":2647,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 a - b - c",true],"ok":["译名 a - b","  |  c"],"post":true,"from":{"source":"inputs","line":2648,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (X) (Y) - Z",true],"ok":["译名","  |  X  |  Y  |  Z"],"post":true,"from":{"source":"inputs","line":2649,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Abc) (Def) - Z",true],"ok":["译名","  |  Abc) (Def  |  Z"],"post":true,"from":{"source":"inputs","line":2650,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (a,b)",true],"ok":["译名","  |  a,b"],"post":true,"from":{"source":"inputs","line":2651,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Forge) (Fabric)",true],"ok":["译名","  |  Forge 版  |  Fabric 版"],"post":true,"from":{"source":"inputs","line":2652,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (FPS) - HUD",true],"ok":["译名","  |  FPS  |  HUD"],"post":true,"from":{"source":"inputs","line":2653,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Forge) - Fabric Edition",true],"ok":["译名","  |  Forge 版  |  Fabric Edition"],"post":true,"from":{"source":"inputs","line":2654,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Abc) (Def) (Ghi)",true],"ok":["译名","  |  Abc) (Def) (Ghi"],"post":true,"from":{"source":"inputs","line":2655,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (ABC) (DEF)",true],"ok":["译名","  |  ABC  |  DEF"],"post":true,"from":{"source":"inputs","line":2656,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Neo) (Fabric)",true],"ok":["译名","  |  Neo  |  Fabric 版"],"post":true,"from":{"source":"inputs","line":2657,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (neoforge) (quilt)",true],"ok":["译名","  |  NeoForge 版  |  Quilt 版"],"post":true,"from":{"source":"inputs","line":2658,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Forge) - Forge",true],"ok":["译名","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2659,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 - Fabric - X",true],"ok":["译名 - Fabric","  |  X"],"post":true,"from":{"source":"inputs","line":2660,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Fabric)",true],"ok":["译名","  |  Fabric 版"],"post":true,"from":{"source":"inputs","line":2661,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Fabric Edition)",true],"ok":["译名","  |  Fabric Edition"],"post":true,"from":{"source":"inputs","line":2662,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Edition)",true],"ok":["译名","  |  Edition"],"post":true,"from":{"source":"inputs","line":2663,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (NeoForge Edition)",true],"ok":["译名","  |  NeoForge Edition"],"post":true,"from":{"source":"inputs","line":2664,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Quilt Edition)",true],"ok":["译名","  |  Quilt Edition"],"post":true,"from":{"source":"inputs","line":2665,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Forge) (Forge)",true],"ok":["译名","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2666,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (Mod) (Mod)",true],"ok":["译名","  |  Mod) (Mod"],"post":true,"from":{"source":"inputs","line":2667,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (ABC) (abc)",true],"ok":["译名","  |  ABC) (abc"],"post":true,"from":{"source":"inputs","line":2668,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (/ abc /) (X)",true],"ok":["译名","  |  abc  |  X"],"post":true,"from":{"source":"inputs","line":2669,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (中文) (DEF)",true],"ok":["译名","  |  中文  |  DEF"],"post":true,"from":{"source":"inputs","line":2670,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw","译名 (\uD83D\uDE00) (DEF)",true],"ok":["译名","  |  \uD83D\uDE00  |  DEF"],"post":true,"from":{"source":"inputs","line":2671,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Raw"," (Something)",true],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":2672,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["abc","",true],"error":"The value cannot be an empty string. (Parameter 'oldValue')","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":2673,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["","",true],"ok":["",""],"post":true,"from":{"source":"inputs","line":2674,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["","",false],"ok":["",""],"post":true,"from":{"source":"inputs","line":2675,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":[null,null,true],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":2676,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":[null,null,false],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":2677,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":[null,"名字",true],"ok":["名字",""],"post":true,"from":{"source":"inputs","line":2678,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":[null,"名字 (Forge)",true],"ok":["名字","  |  Forge 版"],"post":true,"from":{"source":"inputs","line":2679,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Name",null,true],"ok":["Name",""],"post":true,"from":{"source":"inputs","line":2680,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Name (ABC)",null,true],"ok":["Name","  |  ABC"],"post":true,"from":{"source":"inputs","line":2681,"file":"extra-inputs.jsonl"}}
+{"fn":"GetProjectTitle","args":["Name (ABC)",null,false],"ok":["Name","  |  ABC"],"post":true,"from":{"source":"inputs","line":2682,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["com.mojang:authlib:1.5.21"],"ok":"com.mojang:authlib","post":true,"from":{"source":"inputs","line":2683,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["net.minecraftforge:forge:1.21.4-54.0.34:client"],"ok":"net.minecraftforge:forge:client","post":true,"from":{"source":"inputs","line":2684,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b:c"],"ok":"a:b","post":true,"from":{"source":"inputs","line":2685,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true,"from":{"source":"inputs","line":2686,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["abc"],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true,"from":{"source":"inputs","line":2687,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":[""],"error":"Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')","error_type":"System.ArgumentOutOfRangeException","post":true,"from":{"source":"inputs","line":2688,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b:c:d:e"],"ok":"a:b:d:e","post":true,"from":{"source":"inputs","line":2689,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":[":::"],"ok":"::","post":true,"from":{"source":"inputs","line":2690,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["::"],"ok":":","post":true,"from":{"source":"inputs","line":2691,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a::b::c"],"ok":"a:::c","post":true,"from":{"source":"inputs","line":2692,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["组:件:1.0"],"ok":"组:件","post":true,"from":{"source":"inputs","line":2693,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["x:y:z:"],"ok":"x:y:","post":true,"from":{"source":"inputs","line":2694,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":[":a:b:c:"],"ok":":a:c:","post":true,"from":{"source":"inputs","line":2695,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b:c:d"],"ok":"a:b:d","post":true,"from":{"source":"inputs","line":2696,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":[null],"ok":null,"post":true,"from":{"source":"inputs","line":2697,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["\uD83D\uDE00:\uD83D\uDE00:\uD83D\uDE00"],"ok":"\uD83D\uDE00:\uD83D\uDE00","post":true,"from":{"source":"inputs","line":2698,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a-b:c-d:e-f"],"ok":"a-b:c-d","post":true,"from":{"source":"inputs","line":2699,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b:1.0-SNAPSHOT"],"ok":"a:b","post":true,"from":{"source":"inputs","line":2700,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["org.ow2.asm:asm:9.6"],"ok":"org.ow2.asm:asm","post":true,"from":{"source":"inputs","line":2701,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b:c "],"ok":"a:b","post":true,"from":{"source":"inputs","line":2702,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a.b.c:d.e:f.g"],"ok":"a.b.c:d.e","post":true,"from":{"source":"inputs","line":2703,"file":"extra-inputs.jsonl"}}
+{"fn":"McLibName","args":["a:b:c;d:e"],"ok":"a:b:e","post":true,"from":{"source":"inputs","line":2704,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":[null],"ok":null,"post":true,"from":{"source":"inputs","line":2705,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":[""],"ok":"","post":true,"from":{"source":"inputs","line":2706,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b.jar"],"ok":"https://a/b.jar","post":true,"from":{"source":"inputs","line":2707,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b c.jar{CDN}"],"ok":"https://a/b%20c.jar","post":true,"from":{"source":"inputs","line":2708,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/{CDN} b.jar"],"ok":"https://a/{CDN} b.jar","post":true,"from":{"source":"inputs","line":2709,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/{CDN}{CDN}"],"ok":"https://a/","post":true,"from":{"source":"inputs","line":2710,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b.jar "],"ok":"https://a/b.jar ","post":true,"from":{"source":"inputs","line":2711,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b.jar{cdn}"],"ok":"https://a/b.jar{cdn}","post":true,"from":{"source":"inputs","line":2712,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b  c{CDN}"],"ok":"https://a/b%20%20c","post":true,"from":{"source":"inputs","line":2713,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":[" {CDN}"],"ok":"%20","post":true,"from":{"source":"inputs","line":2714,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["中文 路径{CDN}"],"ok":"中文%20路径","post":true,"from":{"source":"inputs","line":2715,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["a\tb{CDN}"],"ok":"a\tb","post":true,"from":{"source":"inputs","line":2716,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["http://x/?q=1 2{CDN}"],"ok":"http://x/?q=1%202","post":true,"from":{"source":"inputs","line":2717,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/{CDN}/{CDN}"],"ok":"https://a//","post":true,"from":{"source":"inputs","line":2718,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["[{CDN}]"],"ok":"[{CDN}]","post":true,"from":{"source":"inputs","line":2719,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":[" https://x/{CDN}"],"ok":"%20https://x/","post":true,"from":{"source":"inputs","line":2720,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b%20c{CDN}"],"ok":"https://a/b%20c","post":true,"from":{"source":"inputs","line":2721,"file":"extra-inputs.jsonl"}}
+{"fn":"SecretCdnSign","args":["https://a/b+c{CDN}"],"ok":"https://a/b+c","post":true,"from":{"source":"inputs","line":2722,"file":"extra-inputs.jsonl"}}

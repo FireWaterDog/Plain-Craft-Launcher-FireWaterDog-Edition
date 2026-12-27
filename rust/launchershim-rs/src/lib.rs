@@ -193,6 +193,18 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
             let out = port::get_head_tail_lines(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "GetProjectTitle" => {
+            let out = port::get_project_title(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "McLibName" => {
+            let out = port::mc_lib_name(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "SecretCdnSign" => {
+            let out = port::secret_cdn_sign(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }

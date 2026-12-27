@@ -7,6 +7,7 @@
 
 using System;
 using System.Reflection;
+using System.Runtime.ExceptionServices;
 using System.Runtime.Serialization;
 
 namespace RustAnything
@@ -483,5 +484,14 @@ namespace PclVbShim.Rust
 
         public static string GetHeadTailLines(string[] raw, int headLines, int tailLines) =>
             global::RustAnything.LaunchershimRsNative.Call<string>("GetHeadTailLines", new object?[] { raw, headLines, tailLines });
+
+        public static string[] GetProjectTitle(string rawName, string translatedName, bool hasModLoaderDescription) =>
+            global::RustAnything.LaunchershimRsNative.Call<string[]>("GetProjectTitle", new object?[] { rawName, translatedName, hasModLoaderDescription });
+
+        public static string McLibName(string originalName) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("McLibName", new object?[] { originalName });
+
+        public static string SecretCdnSign(string urlWithMark) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("SecretCdnSign", new object?[] { urlWithMark });
     }
 }

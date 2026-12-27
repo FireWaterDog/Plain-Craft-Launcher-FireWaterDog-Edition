@@ -214,4 +214,54 @@ public static class LauncherShim
             throw;
         }
     }
+
+    // ---------------- ResourceProject / McLibEntry / ModSecret 的纯逻辑 ----------------
+
+    private static object InvokeUnwrapped(MethodInfo method, object target, params object[] args)
+    {
+        try
+        {
+            return method.Invoke(target, args);
+        }
+        catch (TargetInvocationException ex) when (ex.InnerException != null)
+        {
+            ExceptionDispatchInfo.Capture(ex.InnerException).Throw();
+            throw;
+        }
+    }
+
+    /// <summary>VB <c>ResourceProject.GetControlTitle</c>：由工程原名与中文译名推导标题与副标题。</summary>
+    public static string[] GetProjectTitle(string rawName, string translatedName, bool hasModLoaderDescription)
+    {
+        var type = typeof(PCL.ResourceProject);
+        var project = FormatterServices.GetUninitializedObject(type);
+        type.GetField("RawName", BindingFlags.Public | BindingFlags.Instance).SetValue(project, rawName);
+        // 通过私有 WikiEntry 属性注入译名，避免触发内置百科数据库的懒加载。
+        var wikiProperty = type.GetProperty("WikiEntry", BindingFlags.NonPublic | BindingFlags.Instance);
+        var wiki = Activator.CreateInstance(wikiProperty.PropertyType);
+        wikiProperty.PropertyType.GetField("ChineseName").SetValue(wiki, translatedName);
+        wikiProperty.SetValue(project, wiki);
+        var tuple = InvokeUnwrapped(
+            type.GetMethod("GetControlTitle"), project, new object[] { hasModLoaderDescription });
+        return new[]
+        {
+            (string)tuple.GetType().GetField("Item1").GetValue(tuple),
+            (string)tuple.GetType().GetField("Item2").GetValue(tuple),
+        };
+    }
+
+    /// <summary>VB <c>McLibEntry.Name</c>：去掉 Maven 坐标的版本段后拼回名称。</summary>
+    public static string McLibName(string originalName)
+    {
+        var entry = new PCL.ModMinecraft.McLibEntry { OriginalName = originalName };
+        return entry.Name;
+    }
+
+    /// <summary>VB <c>ModSecret.SecretCdnSign</c>：去掉末尾 CDN 标记并把空格转义为 %20。</summary>
+    public static string SecretCdnSign(string urlWithMark)
+    {
+        var method = typeof(PCL.ModBase).Assembly.GetType("PCL.ModSecret").GetMethod(
+            "SecretCdnSign", BindingFlags.NonPublic | BindingFlags.Static);
+        return (string)method.Invoke(null, new object[] { urlWithMark });
+    }
 }
