@@ -3,6 +3,7 @@
 //! 子命令：
 //! - `validate <rule> <text> [参数...]`：调用 `validate` crate 的输入验证规则；
 //! - `glass <宽> <高> <输出.ppm>`：调用 `glass` crate 生成液态玻璃背景并写为 PPM 图像；
+//! - `launch <版本.json> [选项]`：调用 `launcher` 核心，从版本 JSON 组装 Minecraft 启动命令行；
 //! - `selftest`：运行一组内置自检示例。
 
 use std::env;
@@ -22,6 +23,10 @@ fn usage() {
          用法:\n\
            pcl-rs validate <rule> <text> [参数...]\n\
            pcl-rs glass <宽> <高> <输出.ppm>\n\
+           pcl-rs launch <版本.json> [--parent <父版本.json> ...] [--player <名>] [--uuid <UUID>]\n\
+                      [--java <java.exe>] [--classpath <CP>] [--game-dir <目录>]\n\
+                      [--jvm <额外JVM参数>] [--game <额外游戏参数>] [--server <IP>]\n\
+                      [--width <W>] [--height <H>] [--fullscreen] [--run]\n\
            pcl-rs selftest\n\
          \n\
          validate 规则:\n\
@@ -210,11 +215,121 @@ fn run_selftest() {
     }
 }
 
+fn run_launch(args: &[String]) -> Result<(), String> {
+    let version_path = args.first().ok_or("launch 需要 <版本.json>")?;
+    let version_json = fs::read_to_string(version_path)
+        .map_err(|e| format!("读取版本 JSON {} 失败：{e}", version_path))?;
+    let mut parents: Vec<String> = Vec::new();
+    let mut opts = launcher::LaunchOptions::default();
+    let mut do_run = false;
+    let mut i = 1usize;
+    while i < args.len() {
+        let key = args[i].as_str();
+        let val = args.get(i + 1).map(|s| s.as_str());
+        match key {
+            "--parent" => {
+                let p = val.ok_or("--parent 需要路径")?;
+                parents.push(fs::read_to_string(p).map_err(|e| format!("读取 {p} 失败：{e}"))?);
+                i += 2;
+            }
+            "--player" => {
+                opts.player_name = val.ok_or("--player 需要值")?.into();
+                i += 2;
+            }
+            "--uuid" => {
+                opts.uuid = val.ok_or("--uuid 需要值")?.into();
+                i += 2;
+            }
+            "--java" => {
+                opts.java_exe = val.ok_or("--java 需要值")?.into();
+                i += 2;
+            }
+            "--classpath" => {
+                opts.classpath = val.ok_or("--classpath 需要值")?.into();
+                i += 2;
+            }
+            "--game-dir" => {
+                opts.game_directory = val.ok_or("--game-dir 需要值")?.into();
+                i += 2;
+            }
+            "--natives" => {
+                opts.natives_directory = val.ok_or("--natives 需要值")?.into();
+                i += 2;
+            }
+            "--assets" => {
+                opts.assets_root = val.ok_or("--assets 需要值")?.into();
+                i += 2;
+            }
+            "--asset-index" => {
+                opts.assets_index_name = val.ok_or("--asset-index 需要值")?.into();
+                i += 2;
+            }
+            "--jvm" => {
+                opts.extra_jvm_args = val.ok_or("--jvm 需要值")?.into();
+                i += 2;
+            }
+            "--game" => {
+                opts.extra_game_args = val.ok_or("--game 需要值")?.into();
+                i += 2;
+            }
+            "--server" => {
+                opts.server_ip = Some(val.ok_or("--server 需要值")?.into());
+                i += 2;
+            }
+            "--width" => {
+                opts.resolution_width = val
+                    .ok_or("--width 需要值")?
+                    .parse()
+                    .map_err(|_| "width 不是整数")?;
+                i += 2;
+            }
+            "--height" => {
+                opts.resolution_height = val
+                    .ok_or("--height 需要值")?
+                    .parse()
+                    .map_err(|_| "height 不是整数")?;
+                i += 2;
+            }
+            "--fullscreen" => {
+                opts.fullscreen = true;
+                i += 1;
+            }
+            "--run" => {
+                do_run = true;
+                i += 1;
+            }
+            other => return Err(format!("未知 launch 选项：{other}")),
+        }
+    }
+    if opts.uuid.is_empty() {
+        opts.uuid = launcher::legacy_uuid(&opts.player_name);
+    }
+    let parent_refs: Vec<&str> = parents.iter().map(|s| s.as_str()).collect();
+    let cmd = launcher::assemble_command(
+        &version_json,
+        &parent_refs,
+        &opts,
+        &launcher::OsInfo::default(),
+    )?;
+    println!("{cmd}");
+    if do_run {
+        // 用 shell 拆分命令行执行（Windows 下 cmd /C），保持与启动器参数加引号规则一致
+        let status = std::process::Command::new("cmd")
+            .arg("/C")
+            .arg(&cmd)
+            .status()
+            .map_err(|e| format!("启动进程失败：{e}"))?;
+        println!("进程退出码：{status}");
+    }
+    Ok(())
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = env::args().collect();
     let result = match args.get(1).map(|s| s.as_str()) {
         Some("validate") => run_validate(&args[2..]),
         Some("glass") => run_glass(&args[2..]),
+        Some("launch") => run_launch(&args[2..]),
         Some("selftest") => {
             run_selftest();
             Ok(())

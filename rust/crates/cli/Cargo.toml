@@ -12,3 +12,4 @@ path = "src/main.rs"
 [dependencies]
 validate = { path = "../validate" }
 glass = { path = "../glass" }
+launcher = { path = "../launcher" }
