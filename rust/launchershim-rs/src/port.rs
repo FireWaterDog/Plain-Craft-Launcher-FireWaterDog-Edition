@@ -1086,3 +1086,217 @@ pub fn mc_skin_sex(uuid: Option<String>) -> Result<String, String> {
         "Steve".to_string()
     })
 }
+
+// ---------------------------------------------------------------------------
+// ModLaunch / ModMinecraft / CrashAnalyzer 的其它纯逻辑
+// ---------------------------------------------------------------------------
+
+fn err_arg_null_input() -> String {
+    "System.ArgumentNullException: Value cannot be null. (Parameter 'input')".to_string()
+}
+
+fn err_arg_null_custom_mc_folder() -> String {
+    "System.ArgumentNullException: Value cannot be null. (Parameter 'customMcFolder')".to_string()
+}
+
+/// `StringExtensions.EnsureLength(char, int)`：过短左侧补零，过长截左段。
+fn ensure_length_zero_pad(value: u64, length: usize) -> String {
+    let mut text = format!("{:X}", value);
+    if text.len() > length {
+        text.truncate(length);
+    } else if text.len() < length {
+        text = format!("{:0>width$}", text, width = length);
+    }
+    text
+}
+
+/// Port of `McLoginLegacyUuid` (`rust/vb-shim/LauncherShim.cs:180`).
+pub fn mc_login_legacy_uuid(name: Option<String>) -> Result<String, String> {
+    let name = name.ok_or_else(err_null_ref)?;
+    let units: Vec<u16> = name.encode_utf16().collect();
+    let length_hex = ensure_length_zero_pad(units.len() as u64, 16);
+    // `StringExtensions.GetStableHashCode`：5381 初值，逐 UTF-16 码元 (h << 5) ^ h ^ v。
+    let mut hash: u64 = 5381;
+    for unit in &units {
+        hash = (hash << 5) ^ hash ^ (*unit as u64);
+    }
+    hash ^= 0xA98F_501B_C684_032F;
+    let hash_hex = ensure_length_zero_pad(hash, 16);
+    let full: Vec<char> = format!("{}{}", length_hex, hash_hex).chars().collect();
+    let mut result = String::with_capacity(32);
+    result.extend(&full[0..12]);
+    result.push('3');
+    result.extend(&full[13..16]);
+    result.push('9');
+    result.extend(&full[17..32]);
+    Ok(result)
+}
+
+/// Port of `McLibGet` (`rust/vb-shim/LauncherShim.cs:183`).
+pub fn mc_lib_get(
+    original: Option<String>,
+    with_head: bool,
+    custom_mc_folder: Option<String>,
+) -> Result<String, String> {
+    let original = original.ok_or_else(err_null_ref)?;
+    let custom = custom_mc_folder.ok_or_else(err_arg_null_custom_mc_folder)?;
+    let parts: Vec<&str> = original.split(':').collect();
+    if parts.len() < 3 {
+        return Err(err_index());
+    }
+    let mut result = String::new();
+    if with_head {
+        result.push_str(&custom);
+        result.push_str("libraries\\");
+    }
+    result.push_str(&parts[0].replace('.', "\\"));
+    result.push('\\');
+    result.push_str(parts[1]);
+    result.push('\\');
+    result.push_str(parts[2]);
+    result.push('\\');
+    result.push_str(&parts[1..].join("-"));
+    result.push_str(".jar");
+    Ok(result)
+}
+
+/// 判断一个字符是否属于 `ReplaceLineEndings` 正则里的换行符集合。
+fn is_line_ending_char(c: char) -> bool {
+    matches!(
+        c,
+        '\n' | '\r' | '\u{000C}' | '\u{0085}' | '\u{2028}' | '\u{2029}'
+    )
+}
+
+/// `StringExtensions.ReplaceLineEndings(newValue, mergeMultiple: true)`：
+/// 等价于正则 `(?:\r\n|[\n\r\f\u0085\u2028\u2029])+` 整体替换。
+fn replace_line_endings_merge(input: &str, new_value: &str) -> String {
+    let chars: Vec<char> = input.chars().collect();
+    let mut out = String::with_capacity(input.len());
+    let mut i = 0usize;
+    while i < chars.len() {
+        if is_line_ending_char(chars[i]) {
+            while i < chars.len() && is_line_ending_char(chars[i]) {
+                i += 1;
+            }
+            out.push_str(new_value);
+        } else {
+            out.push(chars[i]);
+            i += 1;
+        }
+    }
+    out
+}
+
+/// Port of `SplitJavaArguments` (`rust/vb-shim/LauncherShim.cs:190`).
+pub fn split_java_arguments(arg: Option<String>) -> Result<Vec<String>, String> {
+    let arg = arg.ok_or_else(err_arg_null_input)?;
+    let normalized = replace_line_endings_merge(&arg, " ");
+    let trimmed = normalized.trim();
+    if trimmed.is_empty() {
+        return Ok(Vec::new());
+    }
+    let chars: Vec<char> = trimmed.chars().collect();
+    let mut result: Vec<String> = Vec::new();
+    let mut current = String::new();
+    let mut in_quotes = false;
+    let mut i = 0usize;
+    while i < chars.len() {
+        let c = chars[i];
+        if c == '\\' && i + 1 < chars.len() && chars[i + 1] == '"' {
+            // 转义的双引号：原样保留反斜杠与引号，不切换 in_quotes。
+            current.push('\\');
+            current.push('"');
+            i += 1;
+        } else if c == '"' {
+            in_quotes = !in_quotes;
+            current.push(c);
+        } else if c == ' ' && !in_quotes {
+            if !current.is_empty() {
+                result.push(std::mem::take(&mut current));
+            }
+        } else {
+            current.push(c);
+        }
+        i += 1;
+    }
+    if !current.is_empty() {
+        result.push(current);
+    }
+    Ok(result)
+}
+
+/// Port of `GetHeadTailLines` (`rust/vb-shim/LauncherShim.cs:201`).
+pub fn get_head_tail_lines(
+    raw: Option<Vec<String>>,
+    head_lines: i64,
+    tail_lines: i64,
+) -> Result<String, String> {
+    let raw = raw.ok_or_else(err_null_ref)?;
+    let head_lines = head_lines as i32;
+    let tail_lines = tail_lines as i32;
+    let total = head_lines
+        .checked_add(tail_lines)
+        .ok_or_else(err_overflow)?;
+    let n = raw.len();
+    if n as i64 <= total as i64 {
+        let mut seen: Vec<&str> = Vec::new();
+        let mut parts: Vec<&str> = Vec::new();
+        for line in &raw {
+            if !seen.contains(&line.as_str()) {
+                seen.push(line.as_str());
+                parts.push(line.as_str());
+            }
+        }
+        return Ok(parts.join("\n"));
+    }
+    let mut lines: Vec<String> = Vec::new();
+    let mut real_head: i32 = 0;
+    let mut viewed: usize = 0;
+    if n > 0 {
+        let mut idx = 0usize;
+        loop {
+            if !lines.contains(&raw[idx]) {
+                real_head += 1;
+                lines.push(raw[idx].clone());
+                if real_head >= head_lines {
+                    break;
+                }
+            }
+            idx += 1;
+            if idx >= n {
+                break;
+            }
+        }
+        viewed = if idx >= n { n - 1 } else { idx };
+    }
+    let mut real_tail: i32 = 0;
+    if n > 0 {
+        let mut i = n - 1;
+        loop {
+            if i < viewed {
+                break;
+            }
+            if !lines.contains(&raw[i]) {
+                real_tail += 1;
+                lines.insert(real_head as usize, raw[i].clone());
+                if real_tail >= tail_lines {
+                    break;
+                }
+            }
+            if i == 0 {
+                break;
+            }
+            i -= 1;
+        }
+    }
+    let mut result = String::new();
+    for line in &lines {
+        if line.is_empty() {
+            continue;
+        }
+        result.push_str(line);
+        result.push('\n');
+    }
+    Ok(result)
+}

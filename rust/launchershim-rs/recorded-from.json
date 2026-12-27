@@ -1,9 +1,9 @@
 {
   "unit": "rust/vb-shim/LauncherShim.cs",
   "files": 1,
-  "fingerprint": "199793467c20e912",
+  "fingerprint": "33e85768e28783cb",
   "file_sha256": {
-    "rust/vb-shim/LauncherShim.cs": "b9b4d7e4cb9669007a48ed9d51fe687ab2c34025322fdfb2cefd0b37860ddc65"
+    "rust/vb-shim/LauncherShim.cs": "c28a5a5d05923a2464b4561764cc8de02af1c1ab064962ddf6abc467d8c1e2aa"
   },
   "closure": 2,
   "producer": {
@@ -26,11 +26,11 @@
     "LC_MESSAGES": null,
     "LANG": "C.UTF-8"
   },
-  "cases": 6655,
-  "cases_hash": "e482a1314754b4f7",
-  "generated": 6953,
+  "cases": 7657,
+  "cases_hash": "f0a69d32829c4ebf",
+  "generated": 7988,
   "dropped": 0,
-  "inapplicable": 298,
+  "inapplicable": 331,
   "explored": [],
   "sources": true,
   "runtime": {
@@ -40,10 +40,10 @@
   "invocation": {
     "args": [
       "record",
-      "D:\\PCL-FE\\rust\\launchershim-rs",
+      ".",
       "--inputs",
-      "D:\\PCL-FE\\rust\\launchershim-rs\\extra-inputs.jsonl"
+      "extra-inputs.jsonl"
     ],
-    "cwd": "../.."
+    "cwd": "."
   }
 }

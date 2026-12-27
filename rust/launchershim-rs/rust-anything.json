@@ -9,7 +9,7 @@
     {
       "name": "Val",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 36,
+      "line": 38,
       "params": [
         {
           "name": "text",
@@ -30,7 +30,7 @@
     {
       "name": "ClampToByte",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 39,
+      "line": 41,
       "params": [
         {
           "name": "value",
@@ -51,7 +51,7 @@
     {
       "name": "ColorFromHsl",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 42,
+      "line": 44,
       "params": [
         {
           "name": "h",
@@ -86,7 +86,7 @@
     {
       "name": "ColorFromHsl2",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 50,
+      "line": 52,
       "params": [
         {
           "name": "h",
@@ -121,7 +121,7 @@
     {
       "name": "DlSourceModGet",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 58,
+      "line": 60,
       "params": [
         {
           "name": "original",
@@ -142,7 +142,7 @@
     {
       "name": "ColorHue",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 67,
+      "line": 69,
       "params": [
         {
           "name": "v1",
@@ -177,7 +177,7 @@
     {
       "name": "ColorLerp",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 71,
+      "line": 73,
       "params": [
         {
           "name": "aA",
@@ -254,7 +254,7 @@
     {
       "name": "ColorRound",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 78,
+      "line": 80,
       "params": [
         {
           "name": "a",
@@ -303,7 +303,7 @@
     {
       "name": "SearchText",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 82,
+      "line": 84,
       "params": [
         {
           "name": "entries",
@@ -345,7 +345,7 @@
     {
       "name": "EaseLinear",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 117,
+      "line": 119,
       "params": [
         {
           "name": "t",
@@ -366,7 +366,7 @@
     {
       "name": "EaseInFluent",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 121,
+      "line": 123,
       "params": [
         {
           "name": "t",
@@ -394,7 +394,7 @@
     {
       "name": "EaseOutFluent",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 125,
+      "line": 127,
       "params": [
         {
           "name": "t",
@@ -422,7 +422,7 @@
     {
       "name": "EaseInoutFluent",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 129,
+      "line": 131,
       "params": [
         {
           "name": "t",
@@ -457,7 +457,7 @@
     {
       "name": "EaseOutFluentWithInitial",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 133,
+      "line": 135,
       "params": [
         {
           "name": "percent",
@@ -499,7 +499,7 @@
     {
       "name": "EaseInBack",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 139,
+      "line": 141,
       "params": [
         {
           "name": "t",
@@ -527,7 +527,7 @@
     {
       "name": "EaseOutBack",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 143,
+      "line": 145,
       "params": [
         {
           "name": "t",
@@ -555,7 +555,7 @@
     {
       "name": "EaseInCar",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 147,
+      "line": 149,
       "params": [
         {
           "name": "t",
@@ -590,7 +590,7 @@
     {
       "name": "EaseOutCar",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 151,
+      "line": 153,
       "params": [
         {
           "name": "t",
@@ -625,7 +625,7 @@
     {
       "name": "EaseInElastic",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 155,
+      "line": 157,
       "params": [
         {
           "name": "t",
@@ -653,7 +653,7 @@
     {
       "name": "EaseOutElastic",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 159,
+      "line": 161,
       "params": [
         {
           "name": "t",
@@ -681,7 +681,7 @@
     {
       "name": "FilterUserName",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 165,
+      "line": 167,
       "params": [
         {
           "name": "raw",
@@ -709,7 +709,7 @@
     {
       "name": "McSkinSex",
       "file": "rust/vb-shim/LauncherShim.cs",
-      "line": 173,
+      "line": 175,
       "params": [
         {
           "name": "uuid",
@@ -726,6 +726,118 @@
       "uses_instanceof": false,
       "native_return": "string",
       "prototype": "PclVbShim.LauncherShim.McSkinSex(string uuid)"
+    },
+    {
+      "name": "McLoginLegacyUuid",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 180,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.McLoginLegacyUuid(string name)"
+    },
+    {
+      "name": "McLibGet",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 183,
+      "params": [
+        {
+          "name": "original",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "withHead",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "customMcFolder",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.McLibGet(string original, bool withHead, string customMcFolder)"
+    },
+    {
+      "name": "SplitJavaArguments",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 190,
+      "params": [
+        {
+          "name": "arg",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string[]",
+      "prototype": "PclVbShim.LauncherShim.SplitJavaArguments(string arg)"
+    },
+    {
+      "name": "GetHeadTailLines",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 201,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "string[]"
+        },
+        {
+          "name": "headLines",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        },
+        {
+          "name": "tailLines",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.GetHeadTailLines(string[] raw, int headLines, int tailLines)"
     }
   ],
   "classes": [],

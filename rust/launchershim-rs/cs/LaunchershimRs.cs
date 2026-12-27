@@ -6,6 +6,8 @@
 #nullable enable
 
 using System;
+using System.Reflection;
+using System.Runtime.Serialization;
 
 namespace RustAnything
 {
@@ -469,5 +471,17 @@ namespace PclVbShim.Rust
 
         public static string McSkinSex(string uuid) =>
             global::RustAnything.LaunchershimRsNative.Call<string>("McSkinSex", new object?[] { uuid });
+
+        public static string McLoginLegacyUuid(string name) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("McLoginLegacyUuid", new object?[] { name });
+
+        public static string McLibGet(string original, bool withHead, string customMcFolder) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("McLibGet", new object?[] { original, withHead, customMcFolder });
+
+        public static string[] SplitJavaArguments(string arg) =>
+            global::RustAnything.LaunchershimRsNative.Call<string[]>("SplitJavaArguments", new object?[] { arg });
+
+        public static string GetHeadTailLines(string[] raw, int headLines, int tailLines) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("GetHeadTailLines", new object?[] { raw, headLines, tailLines });
     }
 }

@@ -177,6 +177,22 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
             let out = port::mc_skin_sex(arg(args, 0)?)?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "McLoginLegacyUuid" => {
+            let out = port::mc_login_legacy_uuid(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "McLibGet" => {
+            let out = port::mc_lib_get(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "SplitJavaArguments" => {
+            let out = port::split_java_arguments(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "GetHeadTailLines" => {
+            let out = port::get_head_tail_lines(arg(args, 0)?, arg(args, 1)?, arg(args, 2)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }

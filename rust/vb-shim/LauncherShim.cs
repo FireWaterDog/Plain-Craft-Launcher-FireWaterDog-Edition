@@ -1,4 +1,7 @@
 using System;
+using System.Reflection;
+using System.Runtime.ExceptionServices;
+using System.Runtime.Serialization;
 
 namespace PclVbShim;
 
@@ -171,4 +174,44 @@ public static class LauncherShim
 
     /// <summary>VB <c>ModMinecraft.McSkinSex</c>：按 UUID 推导 Steve / Alex。</summary>
     public static string McSkinSex(string uuid) => PCL.ModMinecraft.McSkinSex(uuid);
+
+    // ---------------- ModLaunch / ModMinecraft / CrashAnalyzer 的纯逻辑 ----------------
+
+    /// <summary>VB <c>ModLaunch.McLoginLegacyUuid</c>：离线登录使用的旧版 UUID。</summary>
+    public static string McLoginLegacyUuid(string name) => (string)PCL.ModLaunch.McLoginLegacyUuid(name);
+
+    /// <summary>VB <c>ModMinecraft.McLibGet</c>：由 Maven 坐标拼出支持库文件路径。</summary>
+    public static string McLibGet(string original, bool withHead, string customMcFolder)
+    {
+        if (customMcFolder == null) throw new ArgumentNullException(nameof(customMcFolder));
+        return PCL.ModMinecraft.McLibGet(original, withHead, false, customMcFolder);
+    }
+
+    /// <summary>VB <c>ModLaunch.SplitJavaArguments</c>：按双引号与空格切分 Java 参数。</summary>
+    public static string[] SplitJavaArguments(string arg)
+    {
+        var method = typeof(PCL.ModLaunch).GetMethod(
+            "SplitJavaArguments", BindingFlags.NonPublic | BindingFlags.Static);
+        var parts = new List<string>();
+        foreach (string part in (IEnumerable<string>)method.Invoke(null, new object[] { arg }))
+            parts.Add(part);
+        return parts.ToArray();
+    }
+
+    /// <summary>VB <c>CrashAnalyzer.GetHeadTailLines</c>：截取日志首尾若干行并去空行去重。</summary>
+    public static string GetHeadTailLines(string[] raw, int headLines, int tailLines)
+    {
+        var method = typeof(PCL.CrashAnalyzer).GetMethod(
+            "GetHeadTailLines", BindingFlags.NonPublic | BindingFlags.Instance);
+        var analyzer = FormatterServices.GetUninitializedObject(typeof(PCL.CrashAnalyzer));
+        try
+        {
+            return (string)method.Invoke(analyzer, new object[] { raw, headLines, tailLines });
+        }
+        catch (TargetInvocationException ex) when (ex.InnerException != null)
+        {
+            ExceptionDispatchInfo.Capture(ex.InnerException).Throw();
+            throw;
+        }
+    }
 }

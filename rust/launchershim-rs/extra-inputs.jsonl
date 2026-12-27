@@ -2426,3 +2426,167 @@
 {"fn": "McSkinSex", "args": ["0123456中0123456中0123456中0123456中"]}
 {"fn": "McSkinSex", "args": ["0 234567 01234567 01234567 0123456 "]}
 {"fn": "McSkinSex", "args": [null]}
+{"fn": "McLoginLegacyUuid", "args": [""]}
+{"fn": "McLoginLegacyUuid", "args": ["a"]}
+{"fn": "McLoginLegacyUuid", "args": ["ab"]}
+{"fn": "McLoginLegacyUuid", "args": ["Steve"]}
+{"fn": "McLoginLegacyUuid", "args": ["Alex"]}
+{"fn": "McLoginLegacyUuid", "args": ["Notch"]}
+{"fn": "McLoginLegacyUuid", "args": ["Player123"]}
+{"fn": "McLoginLegacyUuid", "args": ["test"]}
+{"fn": "McLoginLegacyUuid", "args": ["中文玩家"]}
+{"fn": "McLoginLegacyUuid", "args": ["日本語"]}
+{"fn": "McLoginLegacyUuid", "args": ["😀"]}
+{"fn": "McLoginLegacyUuid", "args": ["😀😀"]}
+{"fn": "McLoginLegacyUuid", "args": ["a b"]}
+{"fn": "McLoginLegacyUuid", "args": [" a "]}
+{"fn": "McLoginLegacyUuid", "args": ["a\tb"]}
+{"fn": "McLoginLegacyUuid", "args": ["XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]}
+{"fn": "McLoginLegacyUuid", "args": ["0"]}
+{"fn": "McLoginLegacyUuid", "args": ["0000000000000000"]}
+{"fn": "McLoginLegacyUuid", "args": ["-"]}
+{"fn": "McLoginLegacyUuid", "args": ["_"]}
+{"fn": "McLoginLegacyUuid", "args": ["über"]}
+{"fn": "McLoginLegacyUuid", "args": ["ΣΊΣΥΦΟΣ"]}
+{"fn": "McLoginLegacyUuid", "args": ["İstanbul"]}
+{"fn": "McLoginLegacyUuid", "args": ["🎮 player"]}
+{"fn": "McLoginLegacyUuid", "args": ["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn": "McLoginLegacyUuid", "args": [null]}
+{"fn": "McLibGet", "args": ["com.mojang:authlib:1.5.21", true, "C:\\mc\\"]}
+{"fn": "McLibGet", "args": ["com.mojang:authlib:1.5.21", false, "C:\\mc\\"]}
+{"fn": "McLibGet", "args": ["net.minecraftforge:forge:1.21.4-54.0.34:client", true, "D:\\game\\.minecraft\\"]}
+{"fn": "McLibGet", "args": ["net.minecraftforge:forge:1.21.4-54.0.34:client", false, "D:\\"]}
+{"fn": "McLibGet", "args": ["a:b:c", true, ""]}
+{"fn": "McLibGet", "args": ["a:b:c", true, " "]}
+{"fn": "McLibGet", "args": ["a:b:c", true, "X:\\"]}
+{"fn": "McLibGet", "args": ["a::b::c", false, "x"]}
+{"fn": "McLibGet", "args": [":::", false, ""]}
+{"fn": "McLibGet", "args": ["a:b", true, "C:\\"]}
+{"fn": "McLibGet", "args": ["", true, "C:\\"]}
+{"fn": "McLibGet", "args": ["abc", false, "z"]}
+{"fn": "McLibGet", "args": ["a:b:c:d:e", true, "C:\\mc\\"]}
+{"fn": "McLibGet", "args": ["a:b:c:d:e", false, ""]}
+{"fn": "McLibGet", "args": ["com.example:lib:1.0:classifier", true, "D:\\mc\\"]}
+{"fn": "McLibGet", "args": ["a.b.c:d:e.f", true, "C:\\"]}
+{"fn": "McLibGet", "args": ["a:b:c.d", false, "C:\\"]}
+{"fn": "McLibGet", "args": ["::", true, "C:\\mc\\"]}
+{"fn": "McLibGet", "args": ["a.b:c:d", true, "C:/mc/"]}
+{"fn": "McLibGet", "args": ["org.ow2.asm:asm:9.6", true, "C:\\Program Files\\MC\\"]}
+{"fn": "McLibGet", "args": [null, true, "C:\\"]}
+{"fn": "McLibGet", "args": ["a:b:c", true, null]}
+{"fn": "McLibGet", "args": ["中文.库:模块:1.0", true, "D:\\"]}
+{"fn": "McLibGet", "args": ["com.mojang:brigadier:1.0.18", true, "Z:\\very\\long\\path\\to\\game\\.minecraft\\"]}
+{"fn": "SplitJavaArguments", "args": [null]}
+{"fn": "SplitJavaArguments", "args": [""]}
+{"fn": "SplitJavaArguments", "args": [" "]}
+{"fn": "SplitJavaArguments", "args": ["   "]}
+{"fn": "SplitJavaArguments", "args": ["\t"]}
+{"fn": "SplitJavaArguments", "args": ["\n"]}
+{"fn": "SplitJavaArguments", "args": ["\r\n"]}
+{"fn": "SplitJavaArguments", "args": [" \t\n "]}
+{"fn": "SplitJavaArguments", "args": ["-Xmx2G -Xms512M"]}
+{"fn": "SplitJavaArguments", "args": ["-Xmx2G   -Xms512M"]}
+{"fn": "SplitJavaArguments", "args": ["  -Xmx2G  "]}
+{"fn": "SplitJavaArguments", "args": ["-Xmx2G\t-Xms512M -XX:+UseG1GC"]}
+{"fn": "SplitJavaArguments", "args": ["a\r\nb\n\nc\rd"]}
+{"fn": "SplitJavaArguments", "args": ["a\r\n\r\nb"]}
+{"fn": "SplitJavaArguments", "args": [" ab\fc d"]}
+{"fn": "SplitJavaArguments", "args": ["-Dfoo=\"bar baz\" \"quoted arg\" tail"]}
+{"fn": "SplitJavaArguments", "args": ["a=\"x\\\" y\" b"]}
+{"fn": "SplitJavaArguments", "args": ["a\\b c"]}
+{"fn": "SplitJavaArguments", "args": ["a\\\\ b"]}
+{"fn": "SplitJavaArguments", "args": ["a\\\\\\\"b c"]}
+{"fn": "SplitJavaArguments", "args": ["\"\""]}
+{"fn": "SplitJavaArguments", "args": ["\"\"\"\""]}
+{"fn": "SplitJavaArguments", "args": ["a \"b c"]}
+{"fn": "SplitJavaArguments", "args": ["a\"b c\"d"]}
+{"fn": "SplitJavaArguments", "args": ["\"a b\"c\"d e\""]}
+{"fn": "SplitJavaArguments", "args": ["\"C:\\Program Files\\Java\\bin\\java.exe\" -jar x.jar"]}
+{"fn": "SplitJavaArguments", "args": ["\"C:\\dir\\\" x"]}
+{"fn": "SplitJavaArguments", "args": ["-Dfile=\"C:\\Program Files\\Java\" ok"]}
+{"fn": "SplitJavaArguments", "args": ["\"a\\\"b\" c"]}
+{"fn": "SplitJavaArguments", "args": ["a\\\"b c"]}
+{"fn": "SplitJavaArguments", "args": ["\\\" quoted"]}
+{"fn": "SplitJavaArguments", "args": ["\"  spaced  \" x"]}
+{"fn": "SplitJavaArguments", "args": ["中文 \"空格 参数\" 结束"]}
+{"fn": "SplitJavaArguments", "args": ["😀 \"😀 😀\" 😀"]}
+{"fn": "SplitJavaArguments", "args": ["a b c"]}
+{"fn": "SplitJavaArguments", "args": ["café naïve"]}
+{"fn": "SplitJavaArguments", "args": ["  \"a\"  \"b\"  "]}
+{"fn": "SplitJavaArguments", "args": ["a\rb\rc"]}
+{"fn": "SplitJavaArguments", "args": ["a\r\r"]}
+{"fn": "SplitJavaArguments", "args": ["-Dline=a\nb\" c"]}
+{"fn": "SplitJavaArguments", "args": ["\"\" empty"]}
+{"fn": "SplitJavaArguments", "args": ["empty \"\""]}
+{"fn": "SplitJavaArguments", "args": ["\\ \"x\""]}
+{"fn": "SplitJavaArguments", "args": ["a\\"]}
+{"fn": "SplitJavaArguments", "args": ["\\\\\\\"x"]}
+{"fn": "SplitJavaArguments", "args": ["--"]}
+{"fn": "SplitJavaArguments", "args": ["\"a\tb\" c\td"]}
+{"fn": "SplitJavaArguments", "args": ["　quoted　a"]}
+{"fn": "SplitJavaArguments", "args": ["a b"]}
+{"fn": "SplitJavaArguments", "args": ["a\\\"b\\\"c"]}
+{"fn": "SplitJavaArguments", "args": ["x\\\\\" y"]}
+{"fn": "SplitJavaArguments", "args": ["\"x\\\\\" y"]}
+{"fn": "GetHeadTailLines", "args": [null, 2, 2]}
+{"fn": "GetHeadTailLines", "args": [[], 0, 0]}
+{"fn": "GetHeadTailLines", "args": [[], -1, -1]}
+{"fn": "GetHeadTailLines", "args": [[], 2, 2]}
+{"fn": "GetHeadTailLines", "args": [["a"], 0, 0]}
+{"fn": "GetHeadTailLines", "args": [["a"], 1, 0]}
+{"fn": "GetHeadTailLines", "args": [["a"], 0, 1]}
+{"fn": "GetHeadTailLines", "args": [["a"], -1, -1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b"], 1, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b"], 0, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b"], 2, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c"], 1, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c"], 0, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], 2, 2]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], 0, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], 2, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], -1, -1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], -1, 2]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], 2, -1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e"], -5, -5]}
+{"fn": "GetHeadTailLines", "args": [["a", "a", "a", "a"], 1, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "a", "a", "a"], 0, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "a", "a", "a"], 3, 3]}
+{"fn": "GetHeadTailLines", "args": [["", "a", "", "b", "", "c", ""], 1, 1]}
+{"fn": "GetHeadTailLines", "args": [["", "a", "", "b", "", "c", ""], 2, 2]}
+{"fn": "GetHeadTailLines", "args": [["", "a", "", "b", "", "c", ""], 0, 0]}
+{"fn": "GetHeadTailLines", "args": [["", "a", "", "b", "", "c", ""], -1, 1]}
+{"fn": "GetHeadTailLines", "args": [["", "a", "", "b", "", "c", ""], 3, 3]}
+{"fn": "GetHeadTailLines", "args": [["", "", "", ""], 1, 1]}
+{"fn": "GetHeadTailLines", "args": [["", "", "", ""], 5, 5]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "f"], 0, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "f"], 2, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "f"], 3, 3]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "f"], 3, 2]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "f"], 4, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "f"], 10, 10]}
+{"fn": "GetHeadTailLines", "args": [["x", "y", "", "x"], 2, 2]}
+{"fn": "GetHeadTailLines", "args": [["x", "y", "", "x"], 1, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "b", "e"], 1, 3]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "c", "b", "d", "e"], 1, 3]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d", "e", "d", "c", "b", "a"], 2, 3]}
+{"fn": "GetHeadTailLines", "args": [["", "", "a", "b", "c"], 2, 1]}
+{"fn": "GetHeadTailLines", "args": [["line1", "line2", "line3", "line1", "line4", "line2"], 2, 2]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c"], 2147483647, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c"], 2147483647, 2147483647]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c"], -2147483648, -1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c"], -2147483648, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b"], 2147483647, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], 100, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], 100, 100]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], 0, 100]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], 2147483646, 1]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], 2147483647, 0]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], 1, 2147483647]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], -1, 2147483647]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "c", "d"], -2147483648, 2147483647]}
+{"fn": "GetHeadTailLines", "args": [["x"], 0, 2147483647]}
+{"fn": "GetHeadTailLines", "args": [["中文", "日本語", "😀", "中文", "end"], 1, 2]}
+{"fn": "GetHeadTailLines", "args": [["same", "other", "same", "other", "same"], 2, 2]}
+{"fn": "GetHeadTailLines", "args": [["a", "b", "a", "b", "a", "b", "a"], 3, 3]}
+{"fn": "GetHeadTailLines", "args": [["one"], 5, 5]}
+{"fn": "GetHeadTailLines", "args": [["one", "two"], 5, 5]}
