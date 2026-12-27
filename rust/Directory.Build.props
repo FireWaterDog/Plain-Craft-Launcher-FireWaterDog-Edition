@@ -26,6 +26,8 @@
   <ItemGroup>
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <ProjectReference Include="$(MSBuildThisFileDirectory)..\MeloongCore\Shared\MeloongCore.csproj" />
+    <!-- 预加载 Newtonsoft.Json，供 rs 侧异常类型还原使用 -->
+    <Compile Include="$(MSBuildThisFileDirectory)vb-shim\Preload.cs" Condition="Exists('$(MSBuildThisFileDirectory)vb-shim\Preload.cs')" />
   </ItemGroup>
   <ItemGroup>
     <Using Include="System.Diagnostics.CodeAnalysis" />

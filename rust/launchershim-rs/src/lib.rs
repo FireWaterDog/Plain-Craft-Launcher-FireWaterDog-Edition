@@ -205,6 +205,18 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
             let out = port::secret_cdn_sign(arg(args, 0)?)?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "McJsonRuleCheck" => {
+            let out = port::mc_json_rule_check(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "GetKindName" => {
+            let out = port::get_kind_name(arg(args, 0)?, arg(args, 1)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
+        "AnalyzeStackKeyword" => {
+            let out = port::analyze_stack_keyword(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }

@@ -2720,3 +2720,193 @@
 {"fn": "SecretCdnSign", "args": [" https://x/{CDN}"]}
 {"fn": "SecretCdnSign", "args": ["https://a/b%20c{CDN}"]}
 {"fn": "SecretCdnSign", "args": ["https://a/b+c{CDN}"]}
+{"fn": "GetKindName", "args": [false, -5]}
+{"fn": "GetKindName", "args": [false, -1]}
+{"fn": "GetKindName", "args": [false, 0]}
+{"fn": "GetKindName", "args": [false, 1]}
+{"fn": "GetKindName", "args": [false, 2]}
+{"fn": "GetKindName", "args": [false, 3]}
+{"fn": "GetKindName", "args": [false, 4]}
+{"fn": "GetKindName", "args": [false, 5]}
+{"fn": "GetKindName", "args": [false, 99]}
+{"fn": "GetKindName", "args": [false, 2147483647]}
+{"fn": "GetKindName", "args": [false, -2147483648]}
+{"fn": "GetKindName", "args": [true, -5]}
+{"fn": "GetKindName", "args": [true, -1]}
+{"fn": "GetKindName", "args": [true, 0]}
+{"fn": "GetKindName", "args": [true, 1]}
+{"fn": "GetKindName", "args": [true, 2]}
+{"fn": "GetKindName", "args": [true, 3]}
+{"fn": "GetKindName", "args": [true, 4]}
+{"fn": "GetKindName", "args": [true, 5]}
+{"fn": "GetKindName", "args": [true, 99]}
+{"fn": "GetKindName", "args": [true, 2147483647]}
+{"fn": "GetKindName", "args": [true, -2147483648]}
+{"fn": "McJsonRuleCheck", "args": [null]}
+{"fn": "McJsonRuleCheck", "args": [""]}
+{"fn": "McJsonRuleCheck", "args": ["   "]}
+{"fn": "McJsonRuleCheck", "args": ["null"]}
+{"fn": "McJsonRuleCheck", "args": ["true"]}
+{"fn": "McJsonRuleCheck", "args": ["false"]}
+{"fn": "McJsonRuleCheck", "args": ["123"]}
+{"fn": "McJsonRuleCheck", "args": ["-1.5"]}
+{"fn": "McJsonRuleCheck", "args": ["\"x\""]}
+{"fn": "McJsonRuleCheck", "args": ["[]"]}
+{"fn": "McJsonRuleCheck", "args": ["[null]"]}
+{"fn": "McJsonRuleCheck", "args": ["[1]"]}
+{"fn": "McJsonRuleCheck", "args": ["[\"x\"]"]}
+{"fn": "McJsonRuleCheck", "args": ["[[]]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[true]"]}
+{"fn": "McJsonRuleCheck", "args": ["{}"]}
+{"fn": "McJsonRuleCheck", "args": ["{\"action\":\"allow\"}"]}
+{"fn": "McJsonRuleCheck", "args": ["{\"action\":null}"]}
+{"fn": "McJsonRuleCheck", "args": ["{\"action\":\"allow\",}"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"} , ]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"/*x*/}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\" // c\n}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"ALLOW\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allowx\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":null}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":1}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":true}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":{}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":[]}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\",\"action\":\"allow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"action\":\"disallow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"},{\"action\":\"disallow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\"},{\"action\":\"allow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"},{\"os\":{\"name\":\"linux\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":null}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":1}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":\"windows\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":[]}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"osx\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"unknown\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":null}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":123}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":{}}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":[]}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"Windows\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"x86\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"x64\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"arm64\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"ARM64\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"x86_arm\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":null}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":123}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":{}}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":[]}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"10\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"^10\\\\.\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":null}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":0}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":false}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":{}}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":[]}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\",\"version\":\"1\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"unknown\",\"version\":\"1\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"osx\",\"version\":\"1\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"arch\":\"x64\",\"version\":\"1\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"x86\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\",\"arch\":\"x64\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":null}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":1}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":\"x\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":[]}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":false}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":true}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":null}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":0}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"quick_play\":true}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"quick_play\":false}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"quick_play\":null}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"my_quick_play\":1}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"QUICK_PLAY\":1}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"other\":1}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":false,\"quick_play\":true}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\",\"features\":{\"is_demo_user\":false}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\",\"os\":{\"name\":\"linux\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\",\"os\":{\"name\":\"windows\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"disallow\",\"os\":{\"name\":\"windows\",\"arch\":\"x64\",\"features\":{\"is_demo_user\":false}}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"x86\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"arm\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"},{\"action\":\"allow\",\"os\":{\"name\":\"linux\"}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"},{\"action\":\"allow\",\"os\":{\"name\":\"unknown\"},\"arch\":\"x64\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"os\":{\"name\":\"linux\"},\"action\":\"allow\"}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\"},\"features\":{\"is_demo_user\":true}}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":}]"]}
+{"fn": "McJsonRuleCheck", "args": ["{\"action\":\"allow\""]}
+{"fn": "McJsonRuleCheck", "args": ["[{'action':'allow'}]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"}]]"]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\"}] trailing"]}
+{"fn": "McJsonRuleCheck", "args": [" [ { \"action\" : \"allow\" } ] "]}
+{"fn": "McJsonRuleCheck", "args": ["[{\"action\":\"allow\",\"note\":\"中文 😀\"}]"]}
+{"fn": "AnalyzeStackKeyword", "args": [null]}
+{"fn": "AnalyzeStackKeyword", "args": [""]}
+{"fn": "AnalyzeStackKeyword", "args": ["   "]}
+{"fn": "AnalyzeStackKeyword", "args": ["no stack here"]}
+{"fn": "AnalyzeStackKeyword", "args": ["java.lang.NullPointerException"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["java.lang.NullPointerException\n\tat net.minecraft.client.Minecraft.run(Minecraft.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat net.minecraft.client.Main.main(Main.java:1)\n\tat my.mod.Thing.run(Thing.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat net.examplemod.core.Handler.handle(Handler.java:2)\n\tat org.example.other.Stuff.go(Stuff.java:3)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mod.MyClass.myMethod(MyClass.java:10)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.cd.ef.Gh(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.Cd.ef.Gh(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.Cd.e.Fg.Hi(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.Cd.E.fg.hi(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["foo.Bar.baz$qux$Quux.quux$inner$Call(Call.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at a.b.c$d$e$f$g(x:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at something.ReallyLongClassName.outer$inner$MixinClass.method$injected$1(MixinClass.java:5)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at a.b.cd$ef$gh$ij(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod$core$Handler.handle$wrap$1(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["line with { brace\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Other.work(Other.java:3)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Other.work(Other.java:3)\n\tat com.example.mymod.core.Third.third(Third.java:4)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.c$d$e$k(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.c$d$e$qq(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.c.d.e(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.c.d.e.f.g.h.i.j(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at a.b.c.d.e(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["xx at a.b.c$d$e$f$g(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at  a.b.c$d$e$f$g(x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at a.b.c$d$e$f$g( x)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at java.lang.Thread.run(Thread.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat org.lwjgl.system.Foo.bar(Foo.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat net.minecraftforge.foo.Bar.baz(Bar.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat net.fabricmc.loader.Foo.bar(Foo.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump(Foo.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.mojang.blaze3d.Foo.bar(Foo.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.func_12345.run(Foo.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.func_12345.run(Foo.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.func_1.x(y)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.a.bc.de.fg.hi(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.ab.cd.ef.gh(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.abc.de.fg.hi(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.abc.def.ghi.jkl(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.abc.def.ghi.jkl.mno(File.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\t at com.example.mymod.core.Handler.handle(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["at com.example.mymod.core.Handler.handle(Handler.java:2)\r\n\tat com.example.mymod.other.Thing.go(Thing.java:3)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat misc.中文.测试.run(Test.java:1)\n\tat com.example.中文Mod.Handler.处理(Handler.java:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat a.b.c$d$e$f$g(h:1)\n\tat a.b.x$y$z$1$2(q:2)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat ool.loo.Mod.run(Mod.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat oolloo.mod.Mod.run(Mod.java:1)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Handler.inner$sub$Deep.run(Handler.java:3)"]}
+{"fn": "AnalyzeStackKeyword", "args": ["\tat x.y.z.A.b(B.java:1)\n\tat x.y.z.C.d(D.java:1)\n\tat x.y.z.E.f(F.java:1)\n\tat x.y.z.G.h(H.java:1)\n\tat x.y.z.I.j(J.java:1)\n\tat x.y.z.K.l(K.java:1)\n\tat x.y.z.M.n(M.java:1)\n\tat x.y.z.O.p(O.java:1)\n\tat x.y.z.Q.r(R.java:1)\n\tat x.y.z.S.t(T.java:1)\n\tat x.y.z.U.v(U.java:1)\n\tat x.y.z.W.x(W.java:1)"]}

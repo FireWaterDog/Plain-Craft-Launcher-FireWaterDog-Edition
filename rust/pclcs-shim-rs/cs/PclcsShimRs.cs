@@ -420,5 +420,8 @@ namespace PclCsBridge.Rust
 
         public static bool McComponentsEquivalent(string minecraftVersion1, string optiFineInstanceName1, string fabricApiVersion1, string optiFabricVersion1, int[] modLoaderKeys1, string[] modLoaderValues1, string minecraftVersion2, string optiFineInstanceName2, string fabricApiVersion2, string optiFabricVersion2, int[] modLoaderKeys2, string[] modLoaderValues2) =>
             global::RustAnything.PclcsShimRsNative.Call<bool>("McComponentsEquivalent", new object?[] { minecraftVersion1, optiFineInstanceName1, fabricApiVersion1, optiFabricVersion1, modLoaderKeys1, modLoaderValues1, minecraftVersion2, optiFineInstanceName2, fabricApiVersion2, optiFabricVersion2, modLoaderKeys2, modLoaderValues2 });
+
+        public static string NameToVersionText(string name) =>
+            global::RustAnything.PclcsShimRsNative.Call<string>("NameToVersionText", new object?[] { name });
     }
 }

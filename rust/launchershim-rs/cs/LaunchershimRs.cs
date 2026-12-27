@@ -493,5 +493,14 @@ namespace PclVbShim.Rust
 
         public static string SecretCdnSign(string urlWithMark) =>
             global::RustAnything.LaunchershimRsNative.Call<string>("SecretCdnSign", new object?[] { urlWithMark });
+
+        public static bool McJsonRuleCheck(string ruleJson) =>
+            global::RustAnything.LaunchershimRsNative.Call<bool>("McJsonRuleCheck", new object?[] { ruleJson });
+
+        public static string GetKindName(bool isBuiltIn, int kind) =>
+            global::RustAnything.LaunchershimRsNative.Call<string>("GetKindName", new object?[] { isBuiltIn, kind });
+
+        public static string[] AnalyzeStackKeyword(string errorStack) =>
+            global::RustAnything.LaunchershimRsNative.Call<string[]>("AnalyzeStackKeyword", new object?[] { errorStack });
     }
 }

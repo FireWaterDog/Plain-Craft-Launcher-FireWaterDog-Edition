@@ -1,9 +1,9 @@
 {
   "unit": "rust/cs-shim/PclCsShim.cs",
   "files": 1,
-  "fingerprint": "7552a94deea53d9e",
+  "fingerprint": "94093870d7502932",
   "file_sha256": {
-    "rust/cs-shim/PclCsShim.cs": "df0c07e23f11ed9f93d84843c16420058d4e2a8b8d2e4a3bda0c4aa074280e29"
+    "rust/cs-shim/PclCsShim.cs": "57cf7187358a462b8527b4add5575ccc7de2540e1ce3c86aa70945fd8b01293c"
   },
   "closure": 2,
   "producer": {
@@ -26,9 +26,9 @@
     "LC_MESSAGES": null,
     "LANG": "C.UTF-8"
   },
-  "cases": 1037,
-  "cases_hash": "8e97eaa7ee9157ff",
-  "generated": 1129,
+  "cases": 1337,
+  "cases_hash": "e7a639c5c086778f",
+  "generated": 1429,
   "dropped": 0,
   "inapplicable": 92,
   "explored": [],

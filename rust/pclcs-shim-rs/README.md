@@ -9,6 +9,7 @@ Rust port of `rust/cs-shim/PclCsShim.cs`, bridged with a JSON dispatcher. Genera
 - `WikiEntryText` (`rust/cs-shim/PclCsShim.cs:23`)
 - `OptiFineVersion` (`rust/cs-shim/PclCsShim.cs:32`)
 - `McComponentsEquivalent` (`rust/cs-shim/PclCsShim.cs:50`)
+- `NameToVersionText` (`rust/cs-shim/PclCsShim.cs:59`)
 
 ## Loop
 
@@ -30,5 +31,5 @@ C# has no shadow module: once `diff` passes, compile `cs/PclcsShimRs.cs` into th
 额外边界用例在 `extra-inputs.jsonl`：
 
 ```sh
-rust-anything record . --inputs extra-inputs.jsonl
+rust-anything record . --inputs extra-inputs.jsonl --messages
 ```

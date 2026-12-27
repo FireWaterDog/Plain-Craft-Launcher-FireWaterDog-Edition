@@ -106,6 +106,10 @@ fn dispatch(name: &str, args: &[Value]) -> Result<Value, String> {
             )?;
             Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
         }
+        "NameToVersionText" => {
+            let out = port::name_to_version_text(arg(args, 0)?)?;
+            Ok(serde_json::to_value(out).map_err(|e| e.to_string())?)
+        }
         _ => Err(format!("no function `{name}`")),
     }
 }

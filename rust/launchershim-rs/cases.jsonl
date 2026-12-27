@@ -5719,6 +5719,451 @@
 {"fn":"SecretCdnSign","args":["aⅠb Ⅻ"],"ok":"aⅠb Ⅻ","post":true}
 {"fn":"SecretCdnSign","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":"a\uD801\uDC00b \uD835\uDC00bc","post":true}
 {"fn":"SecretCdnSign","args":["कि ٣٤"],"ok":"कि ٣٤","post":true}
+{"fn":"McJsonRuleCheck","args":["trailing."],"error":"Error parsing boolean value. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abchello"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparated"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["key_name-1"],"error":"Unexpected character encountered while parsing value: k. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödé"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worldé"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.path{name} has {count} items"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abc"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDE00"],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbom"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leadingline1\nline2"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["é"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[""],"error":"Error reading JToken from JsonReader. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a..b"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  hello"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[":"],"error":"Unexpected character encountered while parsing value: :. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparated{name} has {count} items"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} items"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["日本語のテキストkey_name-1"],"error":"Unexpected character encountered while parsing value: 日. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello world"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbomHELLO"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  ΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["日本語のテキスト"],"error":"Unexpected character encountered while parsing value: 日. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worlda:b:c"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["./x/**/*.json"],"error":"Input string '.' is not a valid number. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a:b:ctrailing."],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparateda..b"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.path"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["HELLO"],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hellokey_name-1"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a..bemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["src/a/b.ts"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ab"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödé\uD83D\uDE00"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: Σ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[":hello"],"error":"Unexpected character encountered while parsing value: :. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a:b:c"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ΣΊΣΥΦΟΣé"],"error":"Unexpected character encountered while parsing value: Σ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDE00ΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a.b.c"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a..btrailing."],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDE00trailing."],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straße"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  "],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["HELLOline1\nline2"],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leading"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a:b:c:"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abchello world"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hellotab\tseparated"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparatedns:key.path"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbomtrailing."],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparateda.b.c"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparated.leading"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["İstanbul.leading"],"error":"Unexpected character encountered while parsing value: İ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["Hello Worlda..b"],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["İstanbul"],"error":"Unexpected character encountered while parsing value: İ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straße.leading"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["é.leading"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["Hello World"],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["src/a/b.tsa"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straße  padded  "],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.path日本語のテキスト"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["key_name-1.leading"],"error":"Unexpected character encountered while parsing value: k. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[":a\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: :. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00cünïcödé"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} itemsa.b.c"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straßeab"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00ckey_name-1"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödé日本語のテキスト"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worlda\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straßehello world"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worldHello World"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["trailing.emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Error parsing boolean value. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straßesrc/a/b.ts"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aa\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2ab"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödé\uFEFFbom"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödéa"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aba:b:c"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  日本語のテキスト"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2ünïcödé"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.patha\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["日本語のテキスト.leading"],"error":"Unexpected character encountered while parsing value: 日. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["./x/**/*.jsonline1\nline2"],"error":"Input string '.' is not a valid number. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödé./x/**/*.json"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbomΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[":key_name-1"],"error":"Unexpected character encountered while parsing value: :. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["src/a/b.ts.leading"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} itemssrc/a/b.ts"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["Hello Worldabc"],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.pathemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["key_name-1\uD83D\uDE00"],"error":"Unexpected character encountered while parsing value: k. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worldstraße"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  line1\nline2"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worldhello"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["./x/**/*.jsonHello World"],"error":"Input string '.' is not a valid number. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFboma"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[":.leading"],"error":"Unexpected character encountered while parsing value: :. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leadinga..b"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worldns:key.path"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.pathİstanbul"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} itemsemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödékey_name-1"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ab./x/**/*.json"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00chello"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDE00emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a./x/**/*.json"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  trailing."],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aba..b"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparatedstraße"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödé.leading"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.pathé"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abcünïcödé"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2./x/**/*.json"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leading./x/**/*.json"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00chello world"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straße\uD83D\uDE00"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["éline1\nline2"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["key_name-1ns:key.path"],"error":"Unexpected character encountered while parsing value: k. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["key_name-1./x/**/*.json"],"error":"Unexpected character encountered while parsing value: k. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["éΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["éa"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leading  padded  "],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leadingİstanbul"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödéΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixa\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leadingstraße"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abtrailing."],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  hello world"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2tab\tseparated"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparated\uFEFFbom"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["tab\tseparated:"],"error":"Error parsing boolean value. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixHello World"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aHello World"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix  padded  "],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbom\uFEFFbom"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a.b.c  padded  "],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a:b:cé"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["./x/**/*.json  padded  "],"error":"Input string '.' is not a valid number. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00c.leading"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbomstraße"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["日本語のテキストhello world"],"error":"Unexpected character encountered while parsing value: 日. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["./x/**/*.jsonhello"],"error":"Input string '.' is not a valid number. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2key_name-1"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  src/a/b.ts"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["src/a/b.tshello world"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aline1\nline2"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} items\uFEFFbom"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a:b:c{name} has {count} items"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abca:b:c"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ns:key.path.leading"],"error":"Unexpected character encountered while parsing value: n. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["Hello World\uD83D\uDE00"],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00cé"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[":abc"],"error":"Unexpected character encountered while parsing value: :. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello world\uFEFFbom"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a.b.c.leading"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["é./x/**/*.json"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["日本語のテキストa.b.c"],"error":"Unexpected character encountered while parsing value: 日. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2.leading"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abcsrc/a/b.ts"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello worldab"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aba"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["trailing.Hello World"],"error":"Error parsing boolean value. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} itemsabc"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straßeHello World"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a..bΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00cΣΊΣΥΦΟΣ"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["helloa..b"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbomhello world"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["İstanbul  padded  "],"error":"Unexpected character encountered while parsing value: İ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["./x/**/*.jsoné"],"error":"Input string '.' is not a valid number. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ΣΊΣΥΦΟΣHello World"],"error":"Unexpected character encountered while parsing value: Σ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["helloHELLO"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["étrailing."],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["helloab"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Unexpected character encountered while parsing value: e. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["line1\nline2straße"],"error":"Unexpected character encountered while parsing value: l. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straßeHELLO"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b\uD83D\uDE00c\uFEFFbom"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ΣΊΣΥΦΟΣhello"],"error":"Unexpected character encountered while parsing value: Σ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["İstanbulhello"],"error":"Unexpected character encountered while parsing value: İ. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödéab"],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  é"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leadingünïcödé"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["hello  padded  "],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDE00key_name-1"],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["abca"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["key_name-1a\uD83D\uDE00b\uD83D\uDE00c"],"error":"Unexpected character encountered while parsing value: k. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["  padded  :"],"error":"Unexpected character encountered while parsing value: p. Path '', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":[".leading\uFEFFbom"],"error":"Unexpected character encountered while parsing number: l. Path '', line 1, position 1.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uFEFFbomtab\tseparated"],"error":"Unexpected character encountered while parsing value: \uFEFF. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["straßeemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"error":"Unexpected character encountered while parsing value: s. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"error":"Invalid JavaScript property identifier character: }. Path '', line 1, position 5.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["Hello World  padded  "],"error":"Unexpected character encountered while parsing value: H. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ünïcödétrailing."],"error":"Unexpected character encountered while parsing value: ü. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["héllo wörld"],"error":"Unexpected character encountered while parsing value: h. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["日本語"],"error":"Unexpected character encountered while parsing value: 日. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["ılık ırmak"],"error":"Unexpected character encountered while parsing value: ı. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"error":"Unexpected character encountered while parsing value: \uFFFD. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\u00A0b"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD83D\uDE00b"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a²b x½ y①"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["aⅠb Ⅻ"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["a\uD801\uDC00b \uD835\uDC00bc"],"error":"Unexpected character encountered while parsing value: a. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"McJsonRuleCheck","args":["कि ٣٤"],"error":"Unexpected character encountered while parsing value: क. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true}
+{"fn":"GetKindName","args":[false,255],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[false,1],"ok":"Python（旧版）","post":true}
+{"fn":"GetKindName","args":[true,42],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,-100],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[false,2147483647],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[true,255],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[false,42],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[false,100],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[true,1],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,-1],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,100],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,0],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,2],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,7],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[false,7],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[false,0],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[false,-2147483648],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[false,2],"ok":"VB.NET","post":true}
+{"fn":"GetKindName","args":[false,-100],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[false,-1],"ok":"声明式","post":true}
+{"fn":"GetKindName","args":[true,2147483647],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[true,-2147483648],"ok":"内置","post":true}
+{"fn":"GetKindName","args":[false,-7],"ok":"声明式","post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparated"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["é"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worldemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["straße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello World"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..b:"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ns:key.path"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["{name} has {count} items"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing."],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":hello"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFbom.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ns:key.pathhello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["key_name-1"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.ts"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["HELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["éa:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFbomline1\nline2"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["İstanbul"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing.\uFEFFbom"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.ts日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDE00"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["aΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["straßeabc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparatedab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["hello"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.cünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a:b:ca\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worldline1\nline2"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDE00  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["./x/**/*.json"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[""],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFbom"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["hello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abckey_name-1"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abcünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leadingé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["HELLOtab\tseparated"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello World日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ΣΊΣΥΦΟΣns:key.path"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ab.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abchello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキストabc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ns:key.pathHELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["helloΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..ba\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparatedstraße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFboma:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["  padded  src/a/b.ts"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2Hello World"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparatedhello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worldtab\tseparated"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abİstanbul"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing.日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.cé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["./x/**/*.json.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["HELLO日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":./x/**/*.json"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worldtrailing."],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödéab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix:"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsline1\nline2"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello World.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ns:key.patha\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2tab\tseparated"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2a\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..ba.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["straßeünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worldstraße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix./x/**/*.json"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["{name} has {count} itemssrc/a/b.ts"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a:b:cline1\nline2"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödéhello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uD83D\uDE00b\uD83D\uDE00c:"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキストline1\nline2"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing.:"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.cHELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leading  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["hello{name} has {count} items"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uD83D\uDE00b\uD83D\uDE00cΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello World:"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worlda..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["helloHello World"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":straße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["  padded  hello"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["hello worlda\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["  padded  Hello World"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2hello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a:b:c.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparateda..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparateda.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abHELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leadingtrailing."],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["  padded  HELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["helloab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDE00\uFEFFbom"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["./x/**/*.jsonhello"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキストab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["éstraße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing.HELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["aİstanbul"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキストsrc/a/b.ts"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello Worldİstanbul"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDE00straße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFbomstraße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["hello worldΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello World  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing.a\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2abc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..b\uD83D\uDE00"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödé.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["key_name-1ΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..bhello world"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["HELLOa.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["key_name-1İstanbul"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["é\uD83D\uDE00"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.chello"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.ca.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödékey_name-1"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDE00日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["aa:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödéa:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["éHELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["aa.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..ba"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":trailing."],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsa\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2straße"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparatedabc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leadingünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uFEFFbom"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["{name} has {count} itemsHello World"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["hello worldünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["trailing.  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leading日本語のテキスト"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsa"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキストa..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparateda:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":a..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFboma..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ab\uD83D\uDE00"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキスト  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["İstanbulünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ΣΊΣΥΦΟΣİstanbul"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["  padded  tab\tseparated"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ΣΊΣΥΦΟΣé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["é  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ΣΊΣΥΦΟΣtrailing."],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a..ba:b:c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDE00ünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["./x/**/*.json./x/**/*.json"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["tab\tseparated  padded  "],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uD83D\uDE00b\uD83D\uDE00ca\uD83D\uDE00b\uD83D\uDE00c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["abcHello World"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["éns:key.path"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["{name} has {count} items:"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[".leading./x/**/*.json"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["src/a/b.tsHELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキスト{name} has {count} items"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語のテキストemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":[":ünïcödé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["./x/**/*.jsonkey_name-1"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uFEFFbomé"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["éabc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a:b:c\uD83D\uDE00"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.ckey_name-1"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["İstanbultab\tseparated"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["helloa.b.c"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a.b.c.leading"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["line1\nline2a..b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["İstanbulab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["Hello WorldHELLO"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["İstanbulΣΊΣΥΦΟΣ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ünïcödétrailing."],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a:b:csrc/a/b.ts"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ns:key.pathab"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["héllo wörld"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["日本語"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["ılık ırmak"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\u00A0b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uD83D\uDE00b"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a²b x½ y①"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["aⅠb Ⅻ"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":[],"post":true}
+{"fn":"AnalyzeStackKeyword","args":["कि ٣٤"],"ok":[],"post":true}
 {"fn":"Val","args":["  -12.5abc"],"ok":-12.5,"post":true,"from":{"source":"inputs","line":1,"file":"extra-inputs.jsonl"}}
 {"fn":"Val","args":["1,234"],"ok":1,"post":true,"from":{"source":"inputs","line":2,"file":"extra-inputs.jsonl"}}
 {"fn":"Val","args":["1 2"],"ok":12,"post":true,"from":{"source":"inputs","line":3,"file":"extra-inputs.jsonl"}}
@@ -8441,3 +8886,393 @@
 {"fn":"SecretCdnSign","args":[" https://x/{CDN}"],"ok":"%20https://x/","post":true,"from":{"source":"inputs","line":2720,"file":"extra-inputs.jsonl"}}
 {"fn":"SecretCdnSign","args":["https://a/b%20c{CDN}"],"ok":"https://a/b%20c","post":true,"from":{"source":"inputs","line":2721,"file":"extra-inputs.jsonl"}}
 {"fn":"SecretCdnSign","args":["https://a/b+c{CDN}"],"ok":"https://a/b+c","post":true,"from":{"source":"inputs","line":2722,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,-5],"ok":"声明式","post":true,"from":{"source":"inputs","line":2723,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,-1],"ok":"声明式","post":true,"from":{"source":"inputs","line":2724,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,0],"ok":"声明式","post":true,"from":{"source":"inputs","line":2725,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,1],"ok":"Python（旧版）","post":true,"from":{"source":"inputs","line":2726,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,2],"ok":"VB.NET","post":true,"from":{"source":"inputs","line":2727,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,3],"ok":"声明式","post":true,"from":{"source":"inputs","line":2728,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,4],"ok":"声明式","post":true,"from":{"source":"inputs","line":2729,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,5],"ok":"声明式","post":true,"from":{"source":"inputs","line":2730,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,99],"ok":"声明式","post":true,"from":{"source":"inputs","line":2731,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,2147483647],"ok":"声明式","post":true,"from":{"source":"inputs","line":2732,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[false,-2147483648],"ok":"声明式","post":true,"from":{"source":"inputs","line":2733,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,-5],"ok":"内置","post":true,"from":{"source":"inputs","line":2734,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,-1],"ok":"内置","post":true,"from":{"source":"inputs","line":2735,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,0],"ok":"内置","post":true,"from":{"source":"inputs","line":2736,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,1],"ok":"内置","post":true,"from":{"source":"inputs","line":2737,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,2],"ok":"内置","post":true,"from":{"source":"inputs","line":2738,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,3],"ok":"内置","post":true,"from":{"source":"inputs","line":2739,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,4],"ok":"内置","post":true,"from":{"source":"inputs","line":2740,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,5],"ok":"内置","post":true,"from":{"source":"inputs","line":2741,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,99],"ok":"内置","post":true,"from":{"source":"inputs","line":2742,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,2147483647],"ok":"内置","post":true,"from":{"source":"inputs","line":2743,"file":"extra-inputs.jsonl"}}
+{"fn":"GetKindName","args":[true,-2147483648],"ok":"内置","post":true,"from":{"source":"inputs","line":2744,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":[null],"ok":true,"post":true,"from":{"source":"inputs","line":2745,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":[""],"error":"Error reading JToken from JsonReader. Path '', line 0, position 0.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2746,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["   "],"error":"Error reading JToken from JsonReader. Path '', line 1, position 3.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2747,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["null"],"ok":false,"post":true,"from":{"source":"inputs","line":2748,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["true"],"ok":false,"post":true,"from":{"source":"inputs","line":2749,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["false"],"ok":false,"post":true,"from":{"source":"inputs","line":2750,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["123"],"ok":false,"post":true,"from":{"source":"inputs","line":2751,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["-1.5"],"ok":false,"post":true,"from":{"source":"inputs","line":2752,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["\"x\""],"ok":false,"post":true,"from":{"source":"inputs","line":2753,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[]"],"ok":false,"post":true,"from":{"source":"inputs","line":2754,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[null]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2755,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[1]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2756,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[\"x\"]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2757,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[[]]"],"error":"Accessed JArray values with invalid key value: \"os\". Int32 array index expected.","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":2758,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{}]"],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":2759,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[true]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2760,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["{}"],"ok":false,"post":true,"from":{"source":"inputs","line":2761,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"allow\"}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2762,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["{\"action\":null}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2763,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"allow\",}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2764,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2765,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2766,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"} , ]"],"ok":true,"post":true,"from":{"source":"inputs","line":2767,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2768,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"/*x*/}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2769,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\" // c\n}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2770,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\"}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2771,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"ALLOW\"}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2772,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allowx\"}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2773,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{}]"],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":2774,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":null}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2775,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":1}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2776,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":true}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2777,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":{}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2778,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":[]}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2779,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"action\":\"allow\"}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2780,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"action\":\"disallow\"}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2781,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"action\":\"disallow\"}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2782,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\"},{\"action\":\"allow\"}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2783,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"os\":{\"name\":\"linux\"}}]"],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true,"from":{"source":"inputs","line":2784,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":null}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2785,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":1}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2786,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":\"windows\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2787,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":[]}]"],"error":"Accessed JArray values with invalid key value: \"name\". Int32 array index expected.","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":2788,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2789,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2790,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2791,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"osx\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2792,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"unknown\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2793,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2794,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":null}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2795,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":123}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2796,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":{}}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2797,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":[]}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2798,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"Windows\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2799,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"x86\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2800,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"x64\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2801,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"arm64\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2802,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"ARM64\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2803,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"x86_arm\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2804,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2805,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":null}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2806,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":123}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2807,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":{}}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2808,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":[]}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2809,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2810,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"10\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2811,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"^10\\\\.\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2812,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":null}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2813,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":0}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2814,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":false}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2815,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":{}}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2816,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":[]}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true,"from":{"source":"inputs","line":2817,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\",\"version\":\"1\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2818,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"unknown\",\"version\":\"1\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2819,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"osx\",\"version\":\"1\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2820,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"x64\",\"version\":\"1\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2821,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2822,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"x86\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2823,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\",\"arch\":\"x64\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2824,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":null}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2825,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":1}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2826,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":\"x\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true,"from":{"source":"inputs","line":2827,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":[]}]"],"error":"Accessed JArray values with invalid key value: \"is_demo_user\". Int32 array index expected.","error_type":"System.ArgumentException","post":true,"from":{"source":"inputs","line":2828,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2829,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":false}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2830,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2831,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":null}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2832,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":0}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2833,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"quick_play\":true}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2834,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"quick_play\":false}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2835,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"quick_play\":null}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2836,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"my_quick_play\":1}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2837,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"QUICK_PLAY\":1}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2838,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"other\":1}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2839,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":false,\"quick_play\":true}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2840,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"features\":{\"is_demo_user\":false}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2841,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"os\":{\"name\":\"linux\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2842,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"os\":{\"name\":\"windows\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2843,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"os\":{\"name\":\"windows\",\"arch\":\"x64\",\"features\":{\"is_demo_user\":false}}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2844,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"x86\"}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2845,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"arm\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2846,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"action\":\"allow\",\"os\":{\"name\":\"linux\"}}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2847,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"action\":\"allow\",\"os\":{\"name\":\"unknown\"},\"arch\":\"x64\"}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2848,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"os\":{\"name\":\"linux\"},\"action\":\"allow\"}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2849,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\"},\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true,"from":{"source":"inputs","line":2850,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{"],"error":"Unexpected end of content while loading JArray. Path '[0]', line 1, position 2.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2851,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":}]"],"error":"Unexpected character encountered while parsing value: }. Path '[0].action', line 1, position 11.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2852,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"allow\""],"error":"Unexpected end of content while loading JObject. Path 'action', line 1, position 17.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2853,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{'action':'allow'}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2854,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"}]]"],"error":"Additional text encountered after finished reading JSON content: ]. Path '', line 1, position 20.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2855,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"}] trailing"],"error":"Additional text encountered after finished reading JSON content: t. Path '', line 1, position 21.","error_type":"Newtonsoft.Json.JsonReaderException","post":true,"from":{"source":"inputs","line":2856,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":[" [ { \"action\" : \"allow\" } ] "],"ok":true,"post":true,"from":{"source":"inputs","line":2857,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"note\":\"中文 \uD83D\uDE00\"}]"],"ok":true,"post":true,"from":{"source":"inputs","line":2858,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":[null],"ok":[],"post":true,"from":{"source":"inputs","line":2859,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":[""],"ok":[],"post":true,"from":{"source":"inputs","line":2860,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["   "],"ok":[],"post":true,"from":{"source":"inputs","line":2861,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["no stack here"],"ok":[],"post":true,"from":{"source":"inputs","line":2862,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["java.lang.NullPointerException"],"ok":[],"post":true,"from":{"source":"inputs","line":2863,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2864,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2865,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["java.lang.NullPointerException\n\tat net.minecraft.client.Minecraft.run(Minecraft.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2866,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat net.minecraft.client.Main.main(Main.java:1)\n\tat my.mod.Thing.run(Thing.java:2)"],"ok":[],"post":true,"from":{"source":"inputs","line":2867,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat net.examplemod.core.Handler.handle(Handler.java:2)\n\tat org.example.other.Stuff.go(Stuff.java:3)"],"ok":["examplemod","example","other"],"post":true,"from":{"source":"inputs","line":2868,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mod.MyClass.myMethod(MyClass.java:10)"],"ok":["example"],"post":true,"from":{"source":"inputs","line":2869,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.cd.ef.Gh(File.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2870,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.Cd.ef.Gh(File.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2871,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.Cd.e.Fg.Hi(File.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2872,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.Cd.E.fg.hi(File.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2873,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["foo.Bar.baz$qux$Quux.quux$inner$Call(Call.java:1)"],"ok":["Bar"],"post":true,"from":{"source":"inputs","line":2874,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at a.b.c$d$e$f$g(x:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2875,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at something.ReallyLongClassName.outer$inner$MixinClass.method$injected$1(MixinClass.java:5)"],"ok":["something","ReallyLongClassName"],"post":true,"from":{"source":"inputs","line":2876,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at a.b.cd$ef$gh$ij(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2877,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod$core$Handler.handle$wrap$1(Handler.java:2)"],"ok":["example"],"post":true,"from":{"source":"inputs","line":2878,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["line with { brace\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2879,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2880,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Other.work(Other.java:3)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2881,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Other.work(Other.java:3)\n\tat com.example.mymod.core.Third.third(Third.java:4)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2882,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.c$d$e$k(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2883,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.c$d$e$qq(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2884,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.c.d.e(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2885,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.c.d.e.f.g.h.i.j(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2886,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at a.b.c.d.e(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2887,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["xx at a.b.c$d$e$f$g(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2888,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at  a.b.c$d$e$f$g(x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2889,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at a.b.c$d$e$f$g( x)"],"ok":[],"post":true,"from":{"source":"inputs","line":2890,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at java.lang.Thread.run(Thread.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2891,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat org.lwjgl.system.Foo.bar(Foo.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2892,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat net.minecraftforge.foo.Bar.baz(Bar.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2893,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat net.fabricmc.loader.Foo.bar(Foo.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2894,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump(Foo.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2895,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.mojang.blaze3d.Foo.bar(Foo.java:1)\n\tat com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2896,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.func_12345.run(Foo.java:1)"],"ok":["example"],"post":true,"from":{"source":"inputs","line":2897,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.func_12345.run(Foo.java:1)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2898,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.func_1.x(y)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2899,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.a.bc.de.fg.hi(File.java:1)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2900,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.ab.cd.ef.gh(File.java:1)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2901,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.abc.de.fg.hi(File.java:1)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2902,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.abc.def.ghi.jkl(File.java:1)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2903,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.abc.def.ghi.jkl.mno(File.java:1)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2904,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\t at com.example.mymod.core.Handler.handle(Handler.java:2)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2905,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["at com.example.mymod.core.Handler.handle(Handler.java:2)\r\n\tat com.example.mymod.other.Thing.go(Thing.java:3)"],"ok":["example","mymod","other"],"post":true,"from":{"source":"inputs","line":2906,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat misc.中文.测试.run(Test.java:1)\n\tat com.example.中文Mod.Handler.处理(Handler.java:2)"],"ok":["example","中文Mod"],"post":true,"from":{"source":"inputs","line":2907,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat a.b.c$d$e$f$g(h:1)\n\tat a.b.x$y$z$1$2(q:2)"],"ok":[],"post":true,"from":{"source":"inputs","line":2908,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat ool.loo.Mod.run(Mod.java:1)"],"ok":["ool","loo"],"post":true,"from":{"source":"inputs","line":2909,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat oolloo.mod.Mod.run(Mod.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2910,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat com.example.mymod.core.Handler.handle(Handler.java:2)\n\tat com.example.mymod.core.Handler.inner$sub$Deep.run(Handler.java:3)"],"ok":["example","mymod"],"post":true,"from":{"source":"inputs","line":2911,"file":"extra-inputs.jsonl"}}
+{"fn":"AnalyzeStackKeyword","args":["\tat x.y.z.A.b(B.java:1)\n\tat x.y.z.C.d(D.java:1)\n\tat x.y.z.E.f(F.java:1)\n\tat x.y.z.G.h(H.java:1)\n\tat x.y.z.I.j(J.java:1)\n\tat x.y.z.K.l(K.java:1)\n\tat x.y.z.M.n(M.java:1)\n\tat x.y.z.O.p(O.java:1)\n\tat x.y.z.Q.r(R.java:1)\n\tat x.y.z.S.t(T.java:1)\n\tat x.y.z.U.v(U.java:1)\n\tat x.y.z.W.x(W.java:1)"],"ok":[],"post":true,"from":{"source":"inputs","line":2912,"file":"extra-inputs.jsonl"}}
+{"fn":"McJsonRuleCheck","args":["[true]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[-7]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[\"héllo wörld\"]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[false]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"héllo wörld\"}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["{\"action\":true}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":true}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":-7}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":false}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\"},{\"action\":\"disallow\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\"},{\"action\":\"allow\"}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\"},{\"os\":{\"name\":\"linux\"}}]"],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":null}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":1}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":\"windows\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":[]}]"],"error":"Accessed JArray values with invalid key value: \"name\". Int32 array index expected.","error_type":"System.ArgumentException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"linux\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"osx\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"unknown\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":123}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"Windows\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"x86\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"x64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"arm64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"ARM64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"x86_arm\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":123}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":\"\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":\"10\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":\"^10\\\\.\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":null}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":0}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":false}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":{}}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"version\":[]}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"linux\",\"version\":\"1\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"unknown\",\"version\":\"1\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"osx\",\"version\":\"1\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"arch\":\"x64\",\"version\":\"1\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"arch\":\"x86\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"linux\",\"arch\":\"x64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":null}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":1}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":\"x\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":[]}]"],"error":"Accessed JArray values with invalid key value: \"is_demo_user\". Int32 array index expected.","error_type":"System.ArgumentException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"is_demo_user\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"is_demo_user\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"is_demo_user\":0}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"quick_play\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"quick_play\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"quick_play\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"my_quick_play\":1}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"QUICK_PLAY\":1}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"other\":1}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"features\":{\"is_demo_user\":false,\"quick_play\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"arch\":\"x64\",\"features\":{\"is_demo_user\":false}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"windows\",\"arch\":\"arm\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\"},{\"action\":\"allow\",\"os\":{\"name\":\"linux\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\"},{\"action\":\"allow\",\"os\":{\"name\":\"unknown\"},\"arch\":\"x64\"}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"os\":{\"name\":\"héllo wörld\"},\"action\":\"allow\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"os\":{\"name\":\"linux\"},\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"héllo wörld\",\"note\":\"中文 \uD83D\uDE00\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[0]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[-1]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[\"\uD83D\uDC4D\uD83C\uDFFD thumbs\"]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[null]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\"}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["{\"action\":0}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":0}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":-1}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":null}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"action\":\"héllo wörld\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\"},{\"action\":\"héllo wörld\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"os\":{\"name\":\"héllo wörld\"}}]"],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":true}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":-7}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":\"héllo wörld\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":[]}]"],"error":"Accessed JArray values with invalid key value: \"name\". Int32 array index expected.","error_type":"System.ArgumentException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":-7}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"héllo wörld\"}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":true}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":-7}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":\"\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":\"10\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":\"^10\\\\.\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":0}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"version\":\"1\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"héllo wörld\",\"version\":\"1\"}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"arch\":\"x86\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"arch\":\"x64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":true}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":-7}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":\"héllo wörld\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":[]}]"],"error":"Accessed JArray values with invalid key value: \"is_demo_user\". Int32 array index expected.","error_type":"System.ArgumentException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":-7}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"quick_play\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"quick_play\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"my_quick_play\":-7}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"QUICK_PLAY\":-7}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"other\":-7}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":true,\"quick_play\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"os\":{\"name\":\"héllo wörld\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"os\":{\"name\":\"héllo wörld\",\"arch\":\"x64\",\"features\":{\"is_demo_user\":false}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\",\"arch\":\"arm\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"action\":\"héllo wörld\",\"os\":{\"name\":\"linux\"}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\"},{\"action\":\"héllo wörld\",\"os\":{\"name\":\"unknown\"},\"arch\":\"x64\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"os\":{\"name\":\"linux\"},\"action\":\"héllo wörld\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"héllo wörld\"},\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"note\":\"héllo wörld\"}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[\"x\"]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[\"日本語\"]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"日本語\"}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["{\"action\":\"x\"}"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JProperty.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"x\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\"},{\"action\":\"disallow\"}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\"},{\"action\":\"allow\"}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\"},{\"os\":{\"name\":\"linux\"}}]"],"error":"Object reference not set to an instance of an object.","error_type":"System.NullReferenceException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":null}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":1}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":\"windows\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"os\":[]}]"],"error":"Accessed JArray values with invalid key value: \"name\". Int32 array index expected.","error_type":"System.ArgumentException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"os\":{}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"windows\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"linux\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"osx\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"unknown\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":123}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"os\":{\"name\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"os\":{\"name\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"Windows\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":\"x86\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":\"x64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":\"arm64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":\"ARM64\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":\"x86_arm\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":\"\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"arch\":123}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"os\":{\"arch\":{}}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"os\":{\"arch\":[]}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":\"héllo wörld\"}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":true}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"version\":-7}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"windows\",\"version\":{}}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"os\":{\"name\":\"windows\",\"version\":[]}}]"],"error":"The type initializer for 'PCL.ModMinecraft' threw an exception.","error_type":"System.TypeInitializationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\",\"version\":\"héllo wörld\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"unknown\",\"version\":\"héllo wörld\"}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"osx\",\"version\":\"héllo wörld\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"arch\":\"x64\",\"version\":\"héllo wörld\"}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"windows\",\"arch\":\"héllo wörld\"}}]"],"ok":true,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"os\":{\"name\":\"linux\",\"arch\":\"héllo wörld\"}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":null}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":1}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":\"x\"}]"],"error":"Cannot access child value on Newtonsoft.Json.Linq.JValue.","error_type":"System.InvalidOperationException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"features\":[]}]"],"error":"Accessed JArray values with invalid key value: \"is_demo_user\". Int32 array index expected.","error_type":"System.ArgumentException","post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"日本語\",\"features\":{}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"is_demo_user\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"is_demo_user\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"is_demo_user\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"is_demo_user\":0}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"quick_play\":true}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"quick_play\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"quick_play\":null}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"my_quick_play\":1}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"QUICK_PLAY\":1}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"\uD83D\uDC4D\uD83C\uDFFD thumbs\",\"features\":{\"other\":1}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"allow\",\"features\":{\"is_demo_user\":false,\"quick_play\":false}}]"],"ok":false,"post":true}
+{"fn":"McJsonRuleCheck","args":["[{\"action\":\"disallow\",\"os\":{\"name\":\"windows\",\"arch\":\"héllo wörld\",\"features\":{\"is_demo_user\":false}}}]"],"ok":false,"post":true}

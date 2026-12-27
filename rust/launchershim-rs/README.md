@@ -33,6 +33,9 @@ Rust port of `rust/vb-shim/LauncherShim.cs`, bridged with a JSON dispatcher. Gen
 - `GetProjectTitle` (`rust/vb-shim/LauncherShim.cs:234`)
 - `McLibName` (`rust/vb-shim/LauncherShim.cs:254`)
 - `SecretCdnSign` (`rust/vb-shim/LauncherShim.cs:261`)
+- `McJsonRuleCheck` (`rust/vb-shim/LauncherShim.cs:271`)
+- `GetKindName` (`rust/vb-shim/LauncherShim.cs:275`)
+- `AnalyzeStackKeyword` (`rust/vb-shim/LauncherShim.cs:286`)
 
 ## Loop
 
@@ -48,7 +51,8 @@ C# has no shadow module: once `diff` passes, compile `cs/LaunchershimRs.cs` into
 ## Re-record
 
 录制依赖仓库里已构建的 `Plain Craft Launcher 2/bin/Plain Craft Launcher 2.exe`（或 CI 产物 `obj/Release/Plain Craft Launcher 2.exe`），
-由 `rust/Directory.Build.props` 以 net48 程序集引用的方式接入。额外边界用例在 `extra-inputs.jsonl`：
+由 `rust/Directory.Build.props` 以 net48 程序集引用的方式接入；同文件还会把 `rust/vb-shim/Preload.cs` 编入 Driver，提前加载
+Newtonsoft.Json 以便包装层还原 `Newtonsoft.Json.JsonReaderException`。额外边界用例在 `extra-inputs.jsonl`：
 
 ```sh
 rust-anything record . --inputs extra-inputs.jsonl

@@ -203,3 +203,85 @@ pub fn mc_components_equivalent(
     )?;
     Ok(left.is_equivalent_to(&right))
 }
+
+/// 无法解析时 `.NET` `Version` 的默认值（9999.0.0）。
+fn default_version() -> String {
+    format!("{}.0.0", 9999)
+}
+
+/// Port of `McVersion.NameToVersion` (`rust/cs-shim/PclCsShim.cs:59`).
+pub fn name_to_version_text(name: Option<String>) -> Result<String, String> {
+    let mut name = match name {
+        Some(n) => n.to_lowercase(),
+        None => return Ok(default_version()),
+    };
+    name = name
+        .replace("_unobfuscated", "")
+        .replace(" unobfuscated", "");
+    let fool = if name.starts_with("2.0") {
+        Some("1.5.1")
+    } else if name == "15w14a" {
+        Some("1.8.3")
+    } else if name.contains(".rv-pre") {
+        Some("1.9.2")
+    } else if name.contains("shareware") {
+        Some("1.13.2")
+    } else if name.starts_with("20w14") && name != "20w14a" {
+        Some("1.15.2")
+    } else if name.contains("oneblockatatime") {
+        Some("1.18.2")
+    } else if name.contains("23w13a") && name != "20w13a" {
+        Some("1.19.4")
+    } else if name == "24w14potato" {
+        Some("1.20.4")
+    } else if name == "25w14craftmine" {
+        Some("1.21.4")
+    } else if name == "26w14a" {
+        Some("26.1.1")
+    } else {
+        None
+    };
+    if let Some(mapped) = fool {
+        return name_to_version_text(Some(mapped.to_string()));
+    }
+
+    let segments: Vec<&str> = name.split([' ', '_', '-', '.']).collect();
+    let parse_segment = |index: usize| -> i64 {
+        let Some(segment) = segments.get(index) else {
+            return 0;
+        };
+        let mut digit_end = 0usize;
+        for (i, ch) in segment.char_indices() {
+            if ch.is_numeric() {
+                digit_end = i + ch.len_utf8();
+            } else {
+                break;
+            }
+        }
+        if digit_end == 0 {
+            return 0;
+        }
+        let digits = &segment[..digit_end];
+        if !digits.chars().all(|c| c.is_ascii_digit()) {
+            return 0;
+        }
+        digits.parse::<i32>().map(i64::from).unwrap_or(0)
+    };
+    let bytes = name.as_bytes();
+    let is_two_digit_drop = bytes.len() >= 3
+        && (b'2'..=b'9').contains(&bytes[0])
+        && bytes[1].is_ascii_digit()
+        && bytes[2] == b'.';
+    if name.starts_with("1.") {
+        Ok(format!("{}.0.{}", parse_segment(1), parse_segment(2)))
+    } else if is_two_digit_drop {
+        Ok(format!(
+            "{}.{}.{}",
+            parse_segment(0),
+            parse_segment(1),
+            parse_segment(2)
+        ))
+    } else {
+        Ok(default_version())
+    }
+}

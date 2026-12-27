@@ -915,6 +915,76 @@
       "uses_instanceof": false,
       "native_return": "string",
       "prototype": "PclVbShim.LauncherShim.SecretCdnSign(string urlWithMark)"
+    },
+    {
+      "name": "McJsonRuleCheck",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 271,
+      "params": [
+        {
+          "name": "ruleJson",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "bool",
+      "prototype": "PclVbShim.LauncherShim.McJsonRuleCheck(string ruleJson)"
+    },
+    {
+      "name": "GetKindName",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 275,
+      "params": [
+        {
+          "name": "isBuiltIn",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false,
+          "native_type": "bool"
+        },
+        {
+          "name": "kind",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclVbShim.LauncherShim.GetKindName(bool isBuiltIn, int kind)"
+    },
+    {
+      "name": "AnalyzeStackKeyword",
+      "file": "rust/vb-shim/LauncherShim.cs",
+      "line": 286,
+      "params": [
+        {
+          "name": "errorStack",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string[]",
+      "prototype": "PclVbShim.LauncherShim.AnalyzeStackKeyword(string errorStack)"
     }
   ],
   "classes": [],

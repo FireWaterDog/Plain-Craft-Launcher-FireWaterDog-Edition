@@ -264,4 +264,32 @@ public static class LauncherShim
             "SecretCdnSign", BindingFlags.NonPublic | BindingFlags.Static);
         return (string)method.Invoke(null, new object[] { urlWithMark });
     }
+
+    // ---------------- ModMinecraft / ModPlugin / CrashAnalyzer 的剩余纯逻辑 ----------------
+
+    /// <summary>VB <c>ModMinecraft.McJsonRuleCheck</c>：解析 rules JSON 并判断是否符合当前规则。</summary>
+    public static bool McJsonRuleCheck(string ruleJson)
+        => PCL.ModMinecraft.McJsonRuleCheck(ruleJson == null ? null : Newtonsoft.Json.Linq.JToken.Parse(ruleJson));
+
+    /// <summary>VB <c>ModPlugin.GetKindName</c>：按内置标记与插件类型给出显示名称。</summary>
+    public static string GetKindName(bool isBuiltIn, int kind)
+    {
+        var plugin = new PCL.ModPlugin.PluginDefinition
+        {
+            IsBuiltIn = isBuiltIn,
+            Kind = (PCL.ModPlugin.PluginKind)kind,
+        };
+        return PCL.ModPlugin.GetKindName(plugin);
+    }
+
+    /// <summary>VB <c>CrashAnalyzer.AnalyzeStackKeyword</c>：从异常堆栈中提取 Mod ID 关键词。</summary>
+    public static string[] AnalyzeStackKeyword(string errorStack)
+    {
+        var method = typeof(PCL.CrashAnalyzer).GetMethod(
+            "AnalyzeStackKeyword", BindingFlags.NonPublic | BindingFlags.Instance);
+        var analyzer = FormatterServices.GetUninitializedObject(typeof(PCL.CrashAnalyzer));
+        var list = (System.Collections.Generic.List<string>)InvokeUnwrapped(
+            method, analyzer, new object[] { errorStack });
+        return list.ToArray();
+    }
 }

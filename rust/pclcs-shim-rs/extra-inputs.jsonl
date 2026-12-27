@@ -273,3 +273,92 @@
 {"fn": "McComponentsEquivalent", "args": ["1", "abc", null, null, [], [], "1", "ABC", null, null, [], []]}
 {"fn": "McComponentsEquivalent", "args": ["1.20.1-中文", "名前-OptiFine_版本", "织物", "光", [1, 4], ["1", "2"], "1.20.1-中文", "不同的-OptiFine_版本", "织物", "光", [4, 1], ["2", "1"]]}
 {"fn": "McComponentsEquivalent", "args": ["😀", "😀-OptiFine_😀", "😀", "😀", [16], ["😀"], "😀", "x-OptiFine_😀", "😀", "😀", [16], ["😀"]]}
+{"fn": "NameToVersionText", "args": [null]}
+{"fn": "NameToVersionText", "args": [""]}
+{"fn": "NameToVersionText", "args": [" "]}
+{"fn": "NameToVersionText", "args": ["Unknown"]}
+{"fn": "NameToVersionText", "args": ["unknown"]}
+{"fn": "NameToVersionText", "args": ["1.20.1"]}
+{"fn": "NameToVersionText", "args": ["1.20"]}
+{"fn": "NameToVersionText", "args": ["1.20.3"]}
+{"fn": "NameToVersionText", "args": ["1.7.10"]}
+{"fn": "NameToVersionText", "args": ["1.0"]}
+{"fn": "NameToVersionText", "args": ["1."]}
+{"fn": "NameToVersionText", "args": ["1"]}
+{"fn": "NameToVersionText", "args": ["26.1"]}
+{"fn": "NameToVersionText", "args": ["26.1.1"]}
+{"fn": "NameToVersionText", "args": ["26.1-snapshot-1"]}
+{"fn": "NameToVersionText", "args": ["26.1.1-pre1"]}
+{"fn": "NameToVersionText", "args": ["27.0.0"]}
+{"fn": "NameToVersionText", "args": ["16w01a"]}
+{"fn": "NameToVersionText", "args": ["20w14a"]}
+{"fn": "NameToVersionText", "args": ["20w14b"]}
+{"fn": "NameToVersionText", "args": ["23w13a"]}
+{"fn": "NameToVersionText", "args": ["23w13b"]}
+{"fn": "NameToVersionText", "args": ["15w14a"]}
+{"fn": "NameToVersionText", "args": ["24w14potato"]}
+{"fn": "NameToVersionText", "args": ["25w14craftmine"]}
+{"fn": "NameToVersionText", "args": ["26w14a"]}
+{"fn": "NameToVersionText", "args": ["26w14b"]}
+{"fn": "NameToVersionText", "args": ["2.0"]}
+{"fn": "NameToVersionText", "args": ["2.0.1"]}
+{"fn": "NameToVersionText", "args": ["2.1"]}
+{"fn": "NameToVersionText", "args": ["1.5.1"]}
+{"fn": "NameToVersionText", "args": ["1.8.3"]}
+{"fn": "NameToVersionText", "args": ["1.9.2"]}
+{"fn": "NameToVersionText", "args": ["1.13.2"]}
+{"fn": "NameToVersionText", "args": ["1.15.2"]}
+{"fn": "NameToVersionText", "args": ["1.18.2"]}
+{"fn": "NameToVersionText", "args": ["1.19.4"]}
+{"fn": "NameToVersionText", "args": ["1.20.4"]}
+{"fn": "NameToVersionText", "args": ["1.21.4"]}
+{"fn": "NameToVersionText", "args": ["1.20.4.rv-pre"]}
+{"fn": "NameToVersionText", "args": ["abc.rv-pre"]}
+{"fn": "NameToVersionText", "args": ["1.20.4-SHAREWARE"]}
+{"fn": "NameToVersionText", "args": ["1.13.2_shareware"]}
+{"fn": "NameToVersionText", "args": ["23w13a_or_b"]}
+{"fn": "NameToVersionText", "args": ["23w13a-or-b"]}
+{"fn": "NameToVersionText", "args": ["23w13a_or_bx"]}
+{"fn": "NameToVersionText", "args": ["20w13a"]}
+{"fn": "NameToVersionText", "args": ["1.20.1_unobfuscated"]}
+{"fn": "NameToVersionText", "args": ["1.20.1 unobfuscated"]}
+{"fn": "NameToVersionText", "args": ["26.1_unobfuscated"]}
+{"fn": "NameToVersionText", "args": ["1.20.1-Unobfuscated"]}
+{"fn": "NameToVersionText", "args": ["1.20.1_Unobfuscated"]}
+{"fn": "NameToVersionText", "args": ["1.20.1-pre1"]}
+{"fn": "NameToVersionText", "args": ["1.20.1-rc1"]}
+{"fn": "NameToVersionText", "args": ["1.20.1 Pre-Release 1"]}
+{"fn": "NameToVersionText", "args": ["1.12.2-forge1.12.2-14.23.5.2847"]}
+{"fn": "NameToVersionText", "args": ["1.20.1-OptiFine_HD_U_I6"]}
+{"fn": "NameToVersionText", "args": ["1_20_1"]}
+{"fn": "NameToVersionText", "args": ["1-20-1"]}
+{"fn": "NameToVersionText", "args": ["20.1"]}
+{"fn": "NameToVersionText", "args": ["20.1.0"]}
+{"fn": "NameToVersionText", "args": ["20.1.2"]}
+{"fn": "NameToVersionText", "args": ["21.0.0"]}
+{"fn": "NameToVersionText", "args": ["10.0.0"]}
+{"fn": "NameToVersionText", "args": ["100.0.0"]}
+{"fn": "NameToVersionText", "args": ["9999.0.0"]}
+{"fn": "NameToVersionText", "args": ["2147483647.1.1"]}
+{"fn": "NameToVersionText", "args": ["1.2147483647"]}
+{"fn": "NameToVersionText", "args": ["1.99999999999999999999.3"]}
+{"fn": "NameToVersionText", "args": ["99999999999999999999.1.2"]}
+{"fn": "NameToVersionText", "args": ["26.999999999999999999.1"]}
+{"fn": "NameToVersionText", "args": ["1.20.1 "]}
+{"fn": "NameToVersionText", "args": [" 1.20.1"]}
+{"fn": "NameToVersionText", "args": [" 1.20.1 "]}
+{"fn": "NameToVersionText", "args": ["1..1"]}
+{"fn": "NameToVersionText", "args": ["1.20."]}
+{"fn": "NameToVersionText", "args": ["1..x"]}
+{"fn": "NameToVersionText", "args": ["V1.20.1"]}
+{"fn": "NameToVersionText", "args": ["v26.1"]}
+{"fn": "NameToVersionText", "args": ["２６.１"]}
+{"fn": "NameToVersionText", "args": ["١.٢.٣"]}
+{"fn": "NameToVersionText", "args": ["1.٢.٣"]}
+{"fn": "NameToVersionText", "args": ["26.١"]}
+{"fn": "NameToVersionText", "args": ["1.20.1+meta"]}
+{"fn": "NameToVersionText", "args": ["1.20.1(1)"]}
+{"fn": "NameToVersionText", "args": ["1.20.1\tx"]}
+{"fn": "NameToVersionText", "args": ["中文"]}
+{"fn": "NameToVersionText", "args": ["1.中文"]}
+{"fn": "NameToVersionText", "args": ["26.中文"]}

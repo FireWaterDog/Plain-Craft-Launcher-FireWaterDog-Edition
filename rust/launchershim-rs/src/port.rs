@@ -6,6 +6,7 @@
 
 #![forbid(unsafe_code)]
 
+use regex::Regex;
 use serde_json::Value;
 
 // ---------------------------------------------------------------------------
@@ -1578,4 +1579,586 @@ pub fn secret_cdn_sign(url_with_mark: Option<String>) -> Result<Option<String>, 
         return Ok(Some(url));
     }
     Ok(Some(url.replace("{CDN}", "").replace(" ", "%20")))
+}
+
+// ---------------------------------------------------------------------------
+// ModMinecraft.McJsonRuleCheck / ModPlugin.GetKindName / CrashAnalyzer.AnalyzeStackKeyword
+// ---------------------------------------------------------------------------
+
+fn err_jvalue() -> String {
+    "System.InvalidOperationException: Cannot access child value on Newtonsoft.Json.Linq.JValue."
+        .to_string()
+}
+
+fn err_jproperty() -> String {
+    "System.InvalidOperationException: Cannot access child value on Newtonsoft.Json.Linq.JProperty."
+        .to_string()
+}
+
+fn err_type_init_minecraft() -> String {
+    "System.TypeInitializationException: The type initializer for 'PCL.ModMinecraft' threw an exception."
+        .to_string()
+}
+
+/// Port of `McJsonRuleCheck` (`rust/vb-shim/LauncherShim.cs:271`).
+///
+/// 按持续环境（.NET 10 且未加载 WPF）下录制到的行为：`os.version` 分支会触发
+/// `ModMinecraft` 的静态初始化失败，因此任何带该键的 windows 规则都直接报错。
+pub fn mc_json_rule_check(rule_json: Option<String>) -> Result<bool, String> {
+    let Some(text) = rule_json else {
+        return Ok(true);
+    };
+    let root = parse_newtonsoft_json(&text)?;
+    let items: &[Value] = match &root {
+        Value::Array(items) => items,
+        Value::Object(map) => {
+            if map.is_empty() {
+                return Ok(false);
+            }
+            return Err(err_jproperty());
+        }
+        _ => return Ok(false),
+    };
+    let mut required = false;
+    for item in items {
+        // 逐条 Rule 验证。所有属性访问都经由 JToken 索引器，非对象元素会抛异常。
+        let os_value = json_get(item, "os")?;
+        let mut is_right = true;
+        if let Some(os) = os_value {
+            if let Some(name_value) = json_get(os, "name")? {
+                let os_name = json_to_string(name_value);
+                if os_name == "unknown" {
+                } else if os_name == "windows" {
+                    if json_get(os, "version")?.is_some() {
+                        return Err(err_type_init_minecraft());
+                    }
+                } else {
+                    is_right = false;
+                }
+            }
+            if let Some(arch_value) = json_get(os, "arch")? {
+                let arch = json_to_string(arch_value);
+                if arch == "x86" {
+                    is_right = false;
+                }
+            }
+        }
+        if let Some(features) = json_get(item, "features")? {
+            match features {
+                Value::Object(map) => {
+                    if map.contains_key("is_demo_user") {
+                        is_right = false;
+                    }
+                    if map.keys().any(|k| k.contains("quick_play")) {
+                        is_right = false;
+                    }
+                }
+                Value::Array(_) => {
+                    return Err(
+                        "System.ArgumentException: Accessed JArray values with invalid key value: \"is_demo_user\". Int32 array index expected."
+                            .to_string(),
+                    );
+                }
+                _ => return Err(err_jvalue()),
+            }
+        }
+        let action_value = json_get(item, "action")?;
+        let Some(action_value) = action_value else {
+            return Err(err_null_ref());
+        };
+        let action = json_to_string(action_value);
+        if action == "allow" {
+            if is_right {
+                required = true;
+            }
+        } else if is_right {
+            required = false;
+        }
+    }
+    Ok(required)
+}
+
+fn json_get<'a>(value: &'a Value, key: &str) -> Result<Option<&'a Value>, String> {
+    match value {
+        Value::Object(map) => Ok(map.get(key)),
+        Value::Array(_) => Err(format!(
+            "System.ArgumentException: Accessed JArray values with invalid key value: \"{key}\". Int32 array index expected."
+        )),
+        _ => Err(err_jvalue()),
+    }
+}
+
+fn json_to_string(value: &Value) -> String {
+    match value {
+        Value::Null => String::new(),
+        Value::String(s) => s.clone(),
+        Value::Bool(b) => {
+            if *b {
+                "True".to_string()
+            } else {
+                "False".to_string()
+            }
+        }
+        other => other.to_string(),
+    }
+}
+
+/// 解析 Newtonsoft `JToken.Parse` 能接受的 JSON（支持注释与尾随逗号）。
+fn parse_newtonsoft_json(text: &str) -> Result<Value, String> {
+    let quoted = normalize_single_quoted_strings(text);
+    let cleaned = strip_json_comments(&quoted);
+    let no_trailing = strip_trailing_commas(&cleaned);
+    serde_json::from_str::<Value>(&no_trailing).map_err(|e| {
+        format!("Newtonsoft.Json.JsonReaderException: Error reading JToken from JsonReader. {e}")
+    })
+}
+
+/// 把 Newtonsoft 允许的单引号字符串改写为双引号 JSON 字符串。
+fn normalize_single_quoted_strings(text: &str) -> String {
+    let chars: Vec<char> = text.chars().collect();
+    let mut out = String::with_capacity(text.len());
+    let mut i = 0usize;
+    while i < chars.len() {
+        let ch = chars[i];
+        if ch == '"' {
+            // 原样复制双引号字符串，避免把其中的单引号误判。
+            out.push(ch);
+            i += 1;
+            while i < chars.len() {
+                let c = chars[i];
+                out.push(c);
+                i += 1;
+                if c == '\\' && i < chars.len() {
+                    out.push(chars[i]);
+                    i += 1;
+                } else if c == '"' {
+                    break;
+                }
+            }
+            continue;
+        }
+        if ch != '\'' {
+            out.push(ch);
+            i += 1;
+            continue;
+        }
+        // 单引号字符串：逐字符读取到未转义的单引号。
+        out.push('"');
+        i += 1;
+        while i < chars.len() {
+            let c = chars[i];
+            if c == '\'' {
+                i += 1;
+                break;
+            }
+            if c == '\\' && i + 1 < chars.len() {
+                let next = chars[i + 1];
+                if next == '\'' {
+                    out.push('\'');
+                } else if next == '"' {
+                    out.push_str("\\\"");
+                } else {
+                    out.push('\\');
+                    out.push(next);
+                }
+                i += 2;
+                continue;
+            }
+            if c == '"' {
+                out.push_str("\\\"");
+            } else {
+                out.push(c);
+            }
+            i += 1;
+        }
+        out.push('"');
+    }
+    out
+}
+
+fn strip_json_comments(text: &str) -> String {
+    let bytes = text.as_bytes();
+    let mut out = String::with_capacity(text.len());
+    let mut i = 0;
+    let mut in_string = false;
+    let mut escaped = false;
+    while i < bytes.len() {
+        let b = bytes[i];
+        if in_string {
+            out.push(b as char);
+            if escaped {
+                escaped = false;
+            } else if b == b'\\' {
+                escaped = true;
+            } else if b == b'"' {
+                in_string = false;
+            }
+            i += 1;
+            continue;
+        }
+        if b == b'"' {
+            in_string = true;
+            out.push('"');
+            i += 1;
+        } else if b == b'/' && i + 1 < bytes.len() && bytes[i + 1] == b'/' {
+            i += 2;
+            while i < bytes.len() && bytes[i] != b'\n' {
+                i += 1;
+            }
+        } else if b == b'/' && i + 1 < bytes.len() && bytes[i + 1] == b'*' {
+            i += 2;
+            while i + 1 < bytes.len() && !(bytes[i] == b'*' && bytes[i + 1] == b'/') {
+                i += 1;
+            }
+            i = (i + 2).min(bytes.len());
+        } else {
+            // 按 UTF-8 字符复制，避免拆开多字节字符。
+            let Some(ch) = text[i..].chars().next() else {
+                break;
+            };
+            out.push(ch);
+            i += ch.len_utf8();
+        }
+    }
+    out
+}
+
+fn strip_trailing_commas(text: &str) -> String {
+    let chars: Vec<char> = text.chars().collect();
+    let mut out = String::with_capacity(text.len());
+    let mut in_string = false;
+    let mut escaped = false;
+    for (i, &ch) in chars.iter().enumerate() {
+        if in_string {
+            out.push(ch);
+            if escaped {
+                escaped = false;
+            } else if ch == '\\' {
+                escaped = true;
+            } else if ch == '"' {
+                in_string = false;
+            }
+            continue;
+        }
+        if ch == '"' {
+            in_string = true;
+            out.push(ch);
+            continue;
+        }
+        if ch == ',' {
+            let mut j = i + 1;
+            while j < chars.len() && chars[j].is_whitespace() {
+                j += 1;
+            }
+            if j < chars.len() && (chars[j] == '}' || chars[j] == ']') {
+                continue;
+            }
+        }
+        out.push(ch);
+    }
+    out
+}
+
+/// Port of `GetKindName` (`rust/vb-shim/LauncherShim.cs:275`).
+pub fn get_kind_name(is_built_in: bool, kind: i32) -> Result<String, String> {
+    if is_built_in {
+        return Ok("内置".to_string());
+    }
+    let name = match kind {
+        2 => "VB.NET",
+        1 => "Python（旧版）",
+        _ => "声明式",
+    };
+    Ok(name.to_string())
+}
+
+/// Port of `AnalyzeStackKeyword` (`rust/vb-shim/LauncherShim.cs:286`).
+pub fn analyze_stack_keyword(error_stack: Option<String>) -> Result<Vec<String>, String> {
+    let stack_text = format!("\n{}\n", error_stack.unwrap_or_default());
+    let chars: Vec<char> = stack_text.chars().collect();
+    let bounds: Vec<usize> = stack_text
+        .char_indices()
+        .map(|(i, _)| i)
+        .chain(std::iter::once(stack_text.len()))
+        .collect();
+    let len = chars.len();
+
+    // `regex` 不支持可变长后顾，这里把后顾改写成「手工判定条件 + 正则主体 + 手工前瞻」。
+    let re_body1 = Regex::new(r"^[a-zA-Z_]+\w+\.[a-zA-Z_]+[\w.]+").map_err(|e| e.to_string())?;
+    let re_body1_full =
+        Regex::new(r"^[a-zA-Z_]+\w+\.[a-zA-Z_]+[\w.]+\z").map_err(|e| e.to_string())?;
+    let re_ahead1 = Regex::new(r"^\.[\w.$]+\.").map_err(|e| e.to_string())?;
+    let re_lb2 = Regex::new(r"^at [^(]+?\.\w+\$\w+\$\z").map_err(|e| e.to_string())?;
+    let re_word2 = Regex::new(r"^[\w$]\z").map_err(|e| e.to_string())?;
+    let re_ahead2 = Regex::new(r"^\$\w+\(").map_err(|e| e.to_string())?;
+
+    // 预计算每个位置之前最近的换行、左花括号与左圆括号。
+    let mut last_nl: Vec<Option<usize>> = vec![None; len + 1];
+    let mut last_brace: Vec<Option<usize>> = vec![None; len + 1];
+    let mut last_paren: Vec<Option<usize>> = vec![None; len + 1];
+    let mut at_starts: Vec<usize> = Vec::new();
+    for i in 0..len {
+        last_nl[i + 1] = last_nl[i];
+        last_brace[i + 1] = last_brace[i];
+        last_paren[i + 1] = last_paren[i];
+        match chars[i] {
+            '\n' => last_nl[i + 1] = Some(i),
+            '{' => last_brace[i + 1] = Some(i),
+            '(' => last_paren[i + 1] = Some(i),
+            _ => {}
+        }
+        if chars[i] == 'a' && i + 2 < len && chars[i + 1] == 't' && chars[i + 2] == ' ' {
+            at_starts.push(i);
+        }
+    }
+    let idx = |v: &Vec<Option<usize>>, at: usize, fallback: isize| -> isize {
+        v[at].map(|x| x as isize).unwrap_or(fallback)
+    };
+
+    let mut found: Vec<String> = Vec::new();
+
+    // 第一条正则：`(?<=\n[^{]+)[a-zA-Z_]+\w+\.[a-zA-Z_]+[\w\.]+(?=\.[\w\.$]+\.)`
+    let mut i = 0usize;
+    while i < len {
+        let nl = idx(&last_nl, i, -1);
+        let brace = idx(&last_brace, i, -1);
+        if nl >= 0 && (nl as usize) + 2 <= i && nl > brace {
+            let rest = &stack_text[bounds[i]..];
+            if let Some(m) = re_body1.find(rest) {
+                let mut cut = m.end();
+                while cut > 0 {
+                    if rest.is_char_boundary(cut) {
+                        let prefix = &rest[..cut];
+                        if re_body1_full.is_match(prefix) && re_ahead1.is_match(&rest[cut..]) {
+                            found.push(prefix.to_string());
+                            i += prefix.chars().count();
+                            break;
+                        }
+                    }
+                    cut -= 1;
+                }
+                if cut > 0 {
+                    continue;
+                }
+            }
+        }
+        i += 1;
+    }
+
+    // 第二条正则：`(?<=at [^(]+?\.\w+\$\w+\$)[\w\$]+?(?=\$\w+\()`
+    let mut i = 0usize;
+    while i < len {
+        let mut lookbehind_ok = false;
+        for &s in at_starts.iter().take_while(|&&s| s + 3 < i) {
+            let paren = idx(&last_paren, i, -1);
+            if paren >= (s + 3) as isize {
+                continue;
+            }
+            if re_lb2.is_match(&stack_text[bounds[s]..bounds[i]]) {
+                lookbehind_ok = true;
+                break;
+            }
+        }
+        if lookbehind_ok {
+            let mut k = 1usize;
+            let mut matched_end = None;
+            while i + k < len {
+                let ch = chars[i + k - 1];
+                let mut buf = [0u8; 4];
+                let s = ch.encode_utf8(&mut buf);
+                if !re_word2.is_match(s) {
+                    break;
+                }
+                let q = i + k;
+                if re_ahead2.is_match(&stack_text[bounds[q]..]) {
+                    matched_end = Some(q);
+                    break;
+                }
+                k += 1;
+            }
+            if let Some(q) = matched_end {
+                let text = &stack_text[bounds[i]..bounds[q]];
+                found.push(text.replace('$', "."));
+                i = q;
+                continue;
+            }
+        }
+        i += 1;
+    }
+
+    let mut distinct_found: Vec<String> = Vec::new();
+    for item in found {
+        if !distinct_found.contains(&item) {
+            distinct_found.push(item);
+        }
+    }
+
+    const IGNORE_STACKS: &[&str] = &[
+        "java",
+        "sun",
+        "javax",
+        "jdk",
+        "oolloo",
+        "org.lwjgl",
+        "com.sun",
+        "net.minecraftforge",
+        "paulscode.sound",
+        "com.mojang",
+        "net.minecraft",
+        "cpw.mods",
+        "com.google",
+        "org.apache",
+        "org.spongepowered",
+        "net.fabricmc",
+        "com.mumfrey",
+        "com.electronwill.nightconfig",
+        "it.unimi.dsi",
+        "MojangTricksIntelDriversForPerformance_javaw",
+    ];
+    let mut possible_stacks: Vec<String> = Vec::new();
+    for stack in &distinct_found {
+        if IGNORE_STACKS.iter().any(|ig| stack.starts_with(ig)) {
+            continue;
+        }
+        let trimmed = stack.trim().to_string();
+        if !possible_stacks.contains(&trimmed) {
+            possible_stacks.push(trimmed);
+        }
+    }
+    if possible_stacks.is_empty() {
+        return Ok(Vec::new());
+    }
+
+    const IGNORE_WORDS: &[&str] = &[
+        "com",
+        "org",
+        "net",
+        "asm",
+        "fml",
+        "mod",
+        "jar",
+        "sun",
+        "lib",
+        "map",
+        "gui",
+        "dev",
+        "nio",
+        "api",
+        "dsi",
+        "top",
+        "mcp",
+        "core",
+        "init",
+        "mods",
+        "main",
+        "file",
+        "game",
+        "load",
+        "read",
+        "done",
+        "util",
+        "tile",
+        "item",
+        "base",
+        "fake",
+        "oshi",
+        "impl",
+        "data",
+        "pool",
+        "task",
+        "forge",
+        "setup",
+        "block",
+        "model",
+        "mixin",
+        "event",
+        "unimi",
+        "netty",
+        "world",
+        "lwjgl",
+        "fakes",
+        "fabric",
+        "gitlab",
+        "common",
+        "server",
+        "config",
+        "mixins",
+        "compat",
+        "loader",
+        "launch",
+        "script",
+        "entity",
+        "assist",
+        "client",
+        "plugin",
+        "modapi",
+        "mojang",
+        "shader",
+        "events",
+        "github",
+        "recipe",
+        "render",
+        "packet",
+        "preinit",
+        "preload",
+        "machine",
+        "reflect",
+        "channel",
+        "general",
+        "handler",
+        "content",
+        "systems",
+        "modules",
+        "service",
+        "scripts",
+        "network",
+        "fastutil",
+        "optifine",
+        "internal",
+        "platform",
+        "override",
+        "fabricmc",
+        "neoforge",
+        "external",
+        "injection",
+        "listeners",
+        "scheduler",
+        "minecraft",
+        "universal",
+        "multipart",
+        "neoforged",
+        "microsoft",
+        "transformer",
+        "transformers",
+        "minecraftforge",
+        "blockentity",
+        "spongepowered",
+        "electronwill",
+        "concurrent",
+    ];
+    let mut possible_words: Vec<String> = Vec::new();
+    for stack in &possible_stacks {
+        let parts: Vec<&str> = stack.split('.').collect();
+        if parts.is_empty() {
+            continue;
+        }
+        let max_index = 3usize.min(parts.len() - 1);
+        for part in parts.iter().take(max_index + 1) {
+            if part.encode_utf16().count() <= 2 || part.starts_with("func_") {
+                continue;
+            }
+            if IGNORE_WORDS.contains(&part.to_lowercase().as_str()) {
+                continue;
+            }
+            let word = part.trim().to_string();
+            if !possible_words.contains(&word) {
+                possible_words.push(word);
+            }
+        }
+    }
+    if possible_words.len() > 10 {
+        Ok(Vec::new())
+    } else {
+        Ok(possible_words)
+    }
 }

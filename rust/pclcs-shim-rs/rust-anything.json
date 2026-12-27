@@ -215,6 +215,27 @@
       "uses_instanceof": false,
       "native_return": "bool",
       "prototype": "PclCsBridge.PclCsShim.McComponentsEquivalent(string minecraftVersion1, string optiFineInstanceName1, string fabricApiVersion1, string optiFabricVersion1, int[] modLoaderKeys1, string[] modLoaderValues1, string minecraftVersion2, string optiFineInstanceName2, string fabricApiVersion2, string optiFabricVersion2, int[] modLoaderKeys2, string[] modLoaderValues2)"
+    },
+    {
+      "name": "NameToVersionText",
+      "file": "rust/cs-shim/PclCsShim.cs",
+      "line": 59,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "string",
+      "prototype": "PclCsBridge.PclCsShim.NameToVersionText(string name)"
     }
   ],
   "classes": [],

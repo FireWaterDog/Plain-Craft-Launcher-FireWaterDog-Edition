@@ -54,4 +54,8 @@ public static class PclCsShim
         int[] modLoaderKeys2, string[] modLoaderValues2)
         => MakeComponents(minecraftVersion1, optiFineInstanceName1, fabricApiVersion1, optiFabricVersion1, modLoaderKeys1, modLoaderValues1)
             .IsEquivalentTo(MakeComponents(minecraftVersion2, optiFineInstanceName2, fabricApiVersion2, optiFabricVersion2, modLoaderKeys2, modLoaderValues2));
+
+    /// <summary>PCLCS.McVersion.NameToVersion：把版本名转换为三段式可比较版本号（Major.Minor.Build）。</summary>
+    public static string NameToVersionText(string name)
+        => PCLCS.McVersion.NameToVersion(name).ToString();
 }

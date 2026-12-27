@@ -760,6 +760,217 @@
 {"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","कि ٣٤",[42,-100,-2147483648],[]],"ok":false,"post":true}
 {"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[],[]],"ok":false,"post":true}
 {"fn":"McComponentsEquivalent","args":[":","ns:key.path","a..b","HELLO",[],["tab\tseparated"],"\uD83D\uDE00","hello world","{name} has {count} items","aemoji \uD83D\uDC4D\uD83C\uDFFD mix",[42,-100,-2147483648],["b","a","B","é","10","9","a"]],"ok":false,"post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uD83D\uDE00"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["é"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[".leading"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣ"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..ba\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["trailing.Hello World"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbulHELLO"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["./x/**/*.json"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["é日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abc"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparatedİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ab"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello worlda"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uFEFFbom"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["HELLO"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[":"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["line1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello World  padded  "],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} itemsé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["  padded  "],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["trailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[""],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..ba.b.c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello World"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["éHELLO"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello world"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1hello world"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.tsab"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.cline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["helloa..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["é.leading"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straßestraße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["trailing.straße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uFEFFbom"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["HELLOa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparated"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:ctrailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["helloa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..b.leading"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uD83D\uDE00./x/**/*.json"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..bİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ésrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..bünïcödé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello worldns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abchello"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b\uD83D\uDE00cİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abhello"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["  padded  trailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparateda"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["  padded  \uFEFFbom"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語のテキスト{name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.tsa:b:c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uD83D\uDE00ünïcödé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b\uD83D\uDE00ca\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["trailing.:"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} itemsns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödéİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["./x/**/*.jsonemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.ca:b:c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.ckey_name-1"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparatedhello world"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b\uD83D\uDE00c  padded  "],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["./x/**/*.jsonsrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["HELLOab"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparated\uD83D\uDE00"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[":\uD83D\uDE00"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abc{name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["helloline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uFEFFbomstraße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣkey_name-1"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1src/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語のテキスト\uFEFFbom"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語のテキストünïcödé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello Worldé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["HELLOline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:cΣΊΣΥΦΟΣ"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uFEFFbom{name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a..bΣΊΣΥΦΟΣ"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["trailing.ab"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["éa..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["HELLOİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello Worldtab\tseparated"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} items日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["  padded  {name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbulns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödéns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[":é"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödé{name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello WorldHELLO"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello world.leading"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ns:key.pathHello World"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.tsΣΊΣΥΦΟΣ"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödéabc"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:ca"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[":ab"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixsrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uFEFFbomé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.ts:"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.cİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ns:key.path  padded  "],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[".leadingns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ns:key.pathemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.tsİstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["aba..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abctrailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["helloab"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello Worldns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödékey_name-1"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["é./x/**/*.json"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straßea.b.c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣ日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ab./x/**/*.json"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixé"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["absrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b\uD83D\uDE00cemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparated{name} has {count} items"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:ckey_name-1"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[".leadingsrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.tssrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hellostraße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1İstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello Worldstraße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uD83D\uDE00ns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbula.b.c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uFEFFbom  padded  "],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[".leadinghello world"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abc\uD83D\uDE00"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語のテキストemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["line1\nline2a.b.c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.ca"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["src/a/b.ts\uFEFFbom"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödé日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbulstraße"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["helloabc"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} itemsline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1a:b:c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["  padded  a"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} itemsa"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixHello World"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a.b.ca..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straßehello"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abcline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} itemsa\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["emoji \uD83D\uDC4D\uD83C\uDFFD mixhello world"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1  padded  "],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello worldtab\tseparated"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["line1\nline2src/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["line1\nline2line1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[":trailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straßetrailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["éabc"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ns:key.pathΣΊΣΥΦΟΣ"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparatedabc"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:ca:b:c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparated日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["Hello Worlda"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:ca.b.c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":[".leading\uD83D\uDE00"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straße:"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["tab\tseparateda\uD83D\uDE00b\uD83D\uDE00c"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣtrailing."],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbul日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["é:"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a:b:cline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["line1\nline2İstanbul"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["key_name-1a..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abc日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["abcemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["straßeHello World"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語のテキストa..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b\uD83D\uDE00c日本語のテキスト"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["line1\nline2a"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ns:key.pathline1\nline2"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["::"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ünïcödéemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["{name} has {count} itemsemoji \uD83D\uDC4D\uD83C\uDFFD mix"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["aa..b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["aHELLO"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["HELLOns:key.path"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["İstanbul.leading"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["hello worldhello"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["héllo wörld"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uD83D\uDC4D\uD83C\uDFFD thumbs"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["日本語"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["ılık ırmak"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["\uD83D\uDC68‍\uD83D\uDC69‍\uD83D\uDC67 family"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\u00A0b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD83D\uDE00b"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a²b x½ y①"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["aⅠb Ⅻ"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["a\uD801\uDC00b \uD835\uDC00bc"],"ok":"9999.0.0","post":true}
+{"fn":"NameToVersionText","args":["कि ٣٤"],"ok":"9999.0.0","post":true}
 {"fn":"FromCurseForgeModLoaderType","args":[-2147483648],"ok":0,"post":true,"from":{"source":"inputs","line":1,"file":"extra-inputs.jsonl"}}
 {"fn":"FromCurseForgeModLoaderType","args":[-1000],"ok":0,"post":true,"from":{"source":"inputs","line":2,"file":"extra-inputs.jsonl"}}
 {"fn":"FromCurseForgeModLoaderType","args":[-8],"ok":0,"post":true,"from":{"source":"inputs","line":3,"file":"extra-inputs.jsonl"}}
@@ -1035,3 +1246,92 @@
 {"fn":"McComponentsEquivalent","args":["1","abc",null,null,[],[],"1","ABC",null,null,[],[]],"ok":false,"post":true,"from":{"source":"inputs","line":273,"file":"extra-inputs.jsonl"}}
 {"fn":"McComponentsEquivalent","args":["1.20.1-中文","名前-OptiFine_版本","织物","光",[1,4],["1","2"],"1.20.1-中文","不同的-OptiFine_版本","织物","光",[4,1],["2","1"]],"ok":true,"post":true,"from":{"source":"inputs","line":274,"file":"extra-inputs.jsonl"}}
 {"fn":"McComponentsEquivalent","args":["\uD83D\uDE00","\uD83D\uDE00-OptiFine_\uD83D\uDE00","\uD83D\uDE00","\uD83D\uDE00",[16],["\uD83D\uDE00"],"\uD83D\uDE00","x-OptiFine_\uD83D\uDE00","\uD83D\uDE00","\uD83D\uDE00",[16],["\uD83D\uDE00"]],"ok":true,"post":true,"from":{"source":"inputs","line":275,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":[null],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":276,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":[""],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":277,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":[" "],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":278,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["Unknown"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":279,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["unknown"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":280,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":281,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20"],"ok":"20.0.0","post":true,"from":{"source":"inputs","line":282,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.3"],"ok":"20.0.3","post":true,"from":{"source":"inputs","line":283,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.7.10"],"ok":"7.0.10","post":true,"from":{"source":"inputs","line":284,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.0"],"ok":"0.0.0","post":true,"from":{"source":"inputs","line":285,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1."],"ok":"0.0.0","post":true,"from":{"source":"inputs","line":286,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":287,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.1"],"ok":"26.1.0","post":true,"from":{"source":"inputs","line":288,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.1.1"],"ok":"26.1.1","post":true,"from":{"source":"inputs","line":289,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.1-snapshot-1"],"ok":"26.1.0","post":true,"from":{"source":"inputs","line":290,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.1.1-pre1"],"ok":"26.1.1","post":true,"from":{"source":"inputs","line":291,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["27.0.0"],"ok":"27.0.0","post":true,"from":{"source":"inputs","line":292,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["16w01a"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":293,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["20w14a"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":294,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["20w14b"],"ok":"15.0.2","post":true,"from":{"source":"inputs","line":295,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["23w13a"],"ok":"19.0.4","post":true,"from":{"source":"inputs","line":296,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["23w13b"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":297,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["15w14a"],"ok":"8.0.3","post":true,"from":{"source":"inputs","line":298,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["24w14potato"],"ok":"20.0.4","post":true,"from":{"source":"inputs","line":299,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["25w14craftmine"],"ok":"21.0.4","post":true,"from":{"source":"inputs","line":300,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26w14a"],"ok":"26.1.1","post":true,"from":{"source":"inputs","line":301,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26w14b"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":302,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["2.0"],"ok":"5.0.1","post":true,"from":{"source":"inputs","line":303,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["2.0.1"],"ok":"5.0.1","post":true,"from":{"source":"inputs","line":304,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["2.1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":305,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.5.1"],"ok":"5.0.1","post":true,"from":{"source":"inputs","line":306,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.8.3"],"ok":"8.0.3","post":true,"from":{"source":"inputs","line":307,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.9.2"],"ok":"9.0.2","post":true,"from":{"source":"inputs","line":308,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.13.2"],"ok":"13.0.2","post":true,"from":{"source":"inputs","line":309,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.15.2"],"ok":"15.0.2","post":true,"from":{"source":"inputs","line":310,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.18.2"],"ok":"18.0.2","post":true,"from":{"source":"inputs","line":311,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.19.4"],"ok":"19.0.4","post":true,"from":{"source":"inputs","line":312,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.4"],"ok":"20.0.4","post":true,"from":{"source":"inputs","line":313,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.21.4"],"ok":"21.0.4","post":true,"from":{"source":"inputs","line":314,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.4.rv-pre"],"ok":"9.0.2","post":true,"from":{"source":"inputs","line":315,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["abc.rv-pre"],"ok":"9.0.2","post":true,"from":{"source":"inputs","line":316,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.4-SHAREWARE"],"ok":"13.0.2","post":true,"from":{"source":"inputs","line":317,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.13.2_shareware"],"ok":"13.0.2","post":true,"from":{"source":"inputs","line":318,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["23w13a_or_b"],"ok":"19.0.4","post":true,"from":{"source":"inputs","line":319,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["23w13a-or-b"],"ok":"19.0.4","post":true,"from":{"source":"inputs","line":320,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["23w13a_or_bx"],"ok":"19.0.4","post":true,"from":{"source":"inputs","line":321,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["20w13a"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":322,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1_unobfuscated"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":323,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1 unobfuscated"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":324,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.1_unobfuscated"],"ok":"26.1.0","post":true,"from":{"source":"inputs","line":325,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1-Unobfuscated"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":326,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1_Unobfuscated"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":327,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1-pre1"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":328,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1-rc1"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":329,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1 Pre-Release 1"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":330,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.12.2-forge1.12.2-14.23.5.2847"],"ok":"12.0.2","post":true,"from":{"source":"inputs","line":331,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1-OptiFine_HD_U_I6"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":332,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1_20_1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":333,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1-20-1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":334,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["20.1"],"ok":"20.1.0","post":true,"from":{"source":"inputs","line":335,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["20.1.0"],"ok":"20.1.0","post":true,"from":{"source":"inputs","line":336,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["20.1.2"],"ok":"20.1.2","post":true,"from":{"source":"inputs","line":337,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["21.0.0"],"ok":"21.0.0","post":true,"from":{"source":"inputs","line":338,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["10.0.0"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":339,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["100.0.0"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":340,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["9999.0.0"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":341,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["2147483647.1.1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":342,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.2147483647"],"ok":"2147483647.0.0","post":true,"from":{"source":"inputs","line":343,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.99999999999999999999.3"],"ok":"0.0.3","post":true,"from":{"source":"inputs","line":344,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["99999999999999999999.1.2"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":345,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.999999999999999999.1"],"ok":"26.0.1","post":true,"from":{"source":"inputs","line":346,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1 "],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":347,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":[" 1.20.1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":348,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":[" 1.20.1 "],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":349,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1..1"],"ok":"0.0.1","post":true,"from":{"source":"inputs","line":350,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20."],"ok":"20.0.0","post":true,"from":{"source":"inputs","line":351,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1..x"],"ok":"0.0.0","post":true,"from":{"source":"inputs","line":352,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["V1.20.1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":353,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["v26.1"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":354,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["２６.１"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":355,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["١.٢.٣"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":356,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.٢.٣"],"ok":"0.0.0","post":true,"from":{"source":"inputs","line":357,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.١"],"ok":"26.0.0","post":true,"from":{"source":"inputs","line":358,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1+meta"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":359,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1(1)"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":360,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.20.1\tx"],"ok":"20.0.1","post":true,"from":{"source":"inputs","line":361,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["中文"],"ok":"9999.0.0","post":true,"from":{"source":"inputs","line":362,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["1.中文"],"ok":"0.0.0","post":true,"from":{"source":"inputs","line":363,"file":"extra-inputs.jsonl"}}
+{"fn":"NameToVersionText","args":["26.中文"],"ok":"26.0.0","post":true,"from":{"source":"inputs","line":364,"file":"extra-inputs.jsonl"}}
